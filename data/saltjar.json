@@ -1,15 +1,23 @@
 {
-  "updated": "2026-11-28 20:42",
+  "updated": "2026-11-29 06:43",
   "channelId": "UCYqj-Z1LhisC9nAXMv-ZBWw",
   "channelUrl": "https://www.youtube.com/channel/UCYqj-Z1LhisC9nAXMv-ZBWw",
-  "videoId": "0VFLdRty2sI",
-  "date": "2026-11-28",
-  "label": "2026년 11월 28일연중 제34주간 토요일",
-  "title": "생활성서 듣는 #소금항아리 [2026년 11월 28일 연중 제34주간 토요일](김상태 사도 요한 신부) #매일미사#복음묵상#Gospel#Korean",
+  "videoId": "wi0pGNnLw0Y",
+  "date": "2026-11-29",
+  "label": "2026년 11월 29일대림 제1주일",
+  "title": "생활성서 듣는 #소금항아리 [2026년 11월 29일 대림 제1주일](김상태 사도 요한 신부) #매일미사#복음묵상#Gospel#Korean",
   "published": "",
-  "url": "https://www.youtube.com/watch?v=0VFLdRty2sI",
+  "url": "https://www.youtube.com/watch?v=wi0pGNnLw0Y",
   "count": 10,
   "videos": [
+    {
+      "videoId": "wi0pGNnLw0Y",
+      "date": "2026-11-29",
+      "label": "2026년 11월 29일대림 제1주일",
+      "title": "생활성서 듣는 #소금항아리 [2026년 11월 29일 대림 제1주일](김상태 사도 요한 신부) #매일미사#복음묵상#Gospel#Korean",
+      "published": "",
+      "url": "https://www.youtube.com/watch?v=wi0pGNnLw0Y"
+    },
     {
       "videoId": "0VFLdRty2sI",
       "date": "2026-11-28",
@@ -81,14 +89,6 @@
       "title": "생활성서 듣는 #소금항아리 [2026년 11월 20일 연중 제33주간 금요일](박유민 세례자요한 신부) #매일미사#복음묵상#Gospel#Korean",
       "published": "",
       "url": "https://www.youtube.com/watch?v=yG94rb0pQls"
-    },
-    {
-      "videoId": "s49LU-VlpiI",
-      "date": "2026-11-19",
-      "label": "2026년 11월 19일연중 제33주간 목요일",
-      "title": "생활성서 듣는 #소금항아리 [2026년 11월 19일 연중 제33주간 목요일](박유민 세례자요한 신부) #매일미사#복음묵상#Gospel#Korean",
-      "published": "",
-      "url": "https://www.youtube.com/watch?v=s49LU-VlpiI"
     }
   ]
 }

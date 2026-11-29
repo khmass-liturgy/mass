@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29 10:56",
+  "updated": "2026-11-29 20:45",
   "cutoff": "2026-11-28",
   "days": 2,
   "names": [
@@ -17,8 +17,28 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 10,
+  "count": 12,
   "posts": [
+    {
+      "id": "daum_catholicsb_7479",
+      "title": "전삼용 요셉 신부 / 11월30일 성 안드레아 사도 축일 - 얼음은 얼음을 녹이지 못 한다",
+      "author": "효재마리아(수풀)",
+      "date": "2026-11-29",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7479",
+      "mass_date": "2026-11-30",
+      "priest": "전삼용",
+      "excerpt": "전삼용 요셉 신부님 나해 성 안드레아 사도 축일 복음: 마태오 4,18-22…"
+    },
+    {
+      "id": "daum_bbadaking_8010",
+      "title": "﻿2026년 11월 30일 성 안드레아 사도 축일",
+      "author": "빠다킹신부",
+      "date": "2026-11-29",
+      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8010",
+      "mass_date": "2026-11-30",
+      "priest": "조명연",
+      "excerpt": "예전에 교육받으러 갔다가 어느 회사 대표님의 강의를 들은 적이 있습니다."
+    },
     {
       "id": "daum_catholicsb_7478",
       "title": "전삼용 요셉 신부 / 대림 제1주일 - 영혼의 배고픔을 느끼면 깨어있는 것입니다",

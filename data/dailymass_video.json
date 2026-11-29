@@ -1,10 +1,17 @@
 {
-  "updated": "2026-11-29 02:32",
+  "updated": "2026-11-29 11:03",
   "channel": "cpbc TV · 가톨릭평화방송",
   "playlistId": "PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "count": 14,
   "videos": [
+    {
+      "videoId": "3glUIsMSaGI",
+      "date": "2026-11-29",
+      "liturgy": "대림 제1주일",
+      "priest": "강명호 마르코 신부",
+      "url": "https://www.youtube.com/watch?v=3glUIsMSaGI&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
+    },
     {
       "videoId": "LUoInRLGqhc",
       "date": "2026-11-28",
@@ -95,13 +102,6 @@
       "liturgy": "연중 제33주간 월요일",
       "priest": "정택진 베드로 신부",
       "url": "https://www.youtube.com/watch?v=b8GoOEnma_o&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
-    },
-    {
-      "videoId": "JSarXGF272E",
-      "date": "2026-11-15",
-      "liturgy": "연중 제33주일",
-      "priest": "박기석 사도요한 신부",
-      "url": "https://www.youtube.com/watch?v=JSarXGF272E&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
     }
   ]
 }

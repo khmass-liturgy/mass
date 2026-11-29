@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29 20:45",
-  "cutoff": "2026-11-28",
+  "updated": "2026-11-30 05:21",
+  "cutoff": "2026-11-29",
   "days": 2,
   "names": [
     "김건태",
@@ -17,7 +17,7 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 12,
+  "count": 8,
   "posts": [
     {
       "id": "daum_catholicsb_7479",
@@ -38,6 +38,16 @@
       "mass_date": "2026-11-30",
       "priest": "조명연",
       "excerpt": "예전에 교육받으러 갔다가 어느 회사 대표님의 강의를 들은 적이 있습니다."
+    },
+    {
+      "id": "daum_bbadaking_2286",
+      "title": "2026년 11월 30일 성 안드레아 사도 축일",
+      "author": "박 베로니카",
+      "date": "2026-11-30",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2286",
+      "mass_date": "2026-11-30",
+      "priest": "양승국",
+      "excerpt": "그리스도의 향기, 안드레아 사도!"
     },
     {
       "id": "daum_catholicsb_7478",
@@ -81,61 +91,11 @@
     },
     {
       "id": "2141008",
-      "title": "조욱현 신부님_김건태 신부님 묵상",
+      "title": "조욱현 신부님_김건태 신부님 묵상 |1|",
       "author": "최원석",
       "date": "2026-11-29",
       "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141008&menu=4770",
       "mass_date": "2026-11-29",
-      "priest": "김건태",
-      "excerpt": "안녕하세요."
-    },
-    {
-      "id": "daum_catholicsb_7477",
-      "title": "전삼용 요셉 신부 / 가해 연중 제34주간 토요일 - 기도하지 않는 하루는 몽유병 환자의 밤과 같습니다",
-      "author": "효재마리아(수풀)",
-      "date": "2026-11-27",
-      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7477",
-      "mass_date": "2026-11-28",
-      "priest": "전삼용",
-      "excerpt": "전삼용 요셉 신부님 가해 연중 제34주간 토요일 복음: 루카 21,34-36…"
-    },
-    {
-      "id": "daum_bbadaking_8008",
-      "title": "2026년 11월 28일 연중 제34주간 토요일",
-      "author": "빠다킹신부",
-      "date": "2026-11-27",
-      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8008",
-      "mass_date": "2026-11-28",
-      "priest": "조명연",
-      "excerpt": "미국 역사 안에서 과학계가 가장 힘들었던 시기가 있었다고 합니다."
-    },
-    {
-      "id": "daum_bbadaking_2284",
-      "title": "2026년 11월 28일 연중 제34주간 토요일",
-      "author": "박 베로니카",
-      "date": "2026-11-28",
-      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2284",
-      "mass_date": "2026-11-28",
-      "priest": "양승국",
-      "excerpt": "진정으로 깨어있다는 것은..."
-    },
-    {
-      "id": "daum_bbadaking_227",
-      "title": "아무리 작은 일이라도 깨어있는 마음으로 행한다면 수천 명의 마음을 움직일 수…",
-      "author": "환희 평화",
-      "date": "2026-11-28",
-      "url": "https://m.cafe.daum.net/bbadaking/LxKw/227",
-      "mass_date": "2026-11-28",
-      "priest": "김경진",
-      "excerpt": ""
-    },
-    {
-      "id": "2140954",
-      "title": "조욱현 신부님_김건태 신부님 묵상",
-      "author": "최원석",
-      "date": "2026-11-28",
-      "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2140954&menu=4770",
-      "mass_date": "2026-11-28",
       "priest": "김건태",
       "excerpt": "안녕하세요."
     }

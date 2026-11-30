@@ -1,10 +1,17 @@
 {
-  "updated": "2026-11-30 02:50",
+  "updated": "2026-11-30 11:43",
   "channel": "cpbc TV · 가톨릭평화방송",
   "playlistId": "PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "count": 14,
   "videos": [
+    {
+      "videoId": "m9csxNYkrTw",
+      "date": "2026-11-30",
+      "liturgy": "성 안드레아 사도 축일",
+      "priest": "트란 티엔 끄엉 안토니오 신부",
+      "url": "https://www.youtube.com/watch?v=m9csxNYkrTw&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
+    },
     {
       "videoId": "3glUIsMSaGI",
       "date": "2026-11-29",
@@ -95,13 +102,6 @@
       "liturgy": "헝가리의 성녀 엘리사벳 수도자 기념일",
       "priest": "이현우 마르코 신부",
       "url": "https://www.youtube.com/watch?v=rGOay5dF1Z8&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
-    },
-    {
-      "videoId": "b8GoOEnma_o",
-      "date": "2026-11-16",
-      "liturgy": "연중 제33주간 월요일",
-      "priest": "정택진 베드로 신부",
-      "url": "https://www.youtube.com/watch?v=b8GoOEnma_o&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
     }
   ]
 }

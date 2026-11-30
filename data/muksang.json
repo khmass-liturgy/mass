@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30 05:21",
+  "updated": "2026-11-30 11:35",
   "cutoff": "2026-11-29",
   "days": 2,
   "names": [
@@ -17,7 +17,7 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 8,
+  "count": 9,
   "posts": [
     {
       "id": "daum_catholicsb_7479",
@@ -48,6 +48,16 @@
       "mass_date": "2026-11-30",
       "priest": "양승국",
       "excerpt": "그리스도의 향기, 안드레아 사도!"
+    },
+    {
+      "id": "2141054",
+      "title": "김건태 신부님_조욱현 신부님 묵상",
+      "author": "최원석",
+      "date": "2026-11-30",
+      "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141054&menu=4770",
+      "mass_date": "2026-11-30",
+      "priest": "김건태",
+      "excerpt": "안녕하세요."
     },
     {
       "id": "daum_catholicsb_7478",

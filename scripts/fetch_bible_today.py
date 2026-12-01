@@ -55,7 +55,12 @@ def voice_for(d: date):
     return VOICES[(d - EPOCH).days // VOICE_DAYS % len(VOICES)]
 BYTES_PER_SEC = 48000 / 8   # edge-tts 기본 출력: audio-24khz-48kbitrate-mono-mp3
 # JSON 의 audio 형식 표시. 음성 만드는 방식(목소리·저장 위치 등)을 바꾸면 올린다.
-AUDIO_VER = 5
+# 6: 낭독처럼 자연스럽게 — 조금 느린 속도, 절·소제목·장 제목 뒤에 쉼(무음)을 넣는다.
+AUDIO_VER = 6
+# 성경 낭독은 뉴스보다 천천히 읽는 편이 자연스럽다.
+TTS_RATE = "-8%"
+# 각 부분을 읽은 뒤 쉬는 시간(초): 장 제목 · 소제목 · 절
+PAUSE_TITLE, PAUSE_HEADING, PAUSE_VERSE = 1.0, 0.8, 0.45
 PAST_DAYS = 7   # 다시 읽을 수 있게 남겨 두는 지난 날 수
 AHEAD_DAYS = 7  # 미리 받아 두는 앞날 수 (이번 주 월~일이 늘 다 있게)
 
@@ -142,11 +147,33 @@ def sino(n: int) -> str:
 
 
 def speech_parts(day: dict) -> list:
-    """읽는 차례 — bible_read.html 의 parts 와 같은 순서(장 제목, 소제목·절)."""
-    parts = [f"{day['book']} {sino(day['chapter'])}장"]
+    """읽는 차례 — bible_read.html 의 parts 와 같은 순서(장 제목, 소제목·절).
+    (읽을 글, 읽은 뒤 쉬는 초) 목록을 돌려준다."""
+    parts = [(f"{day['book']} {sino(day['chapter'])}장", PAUSE_TITLE)]
     for it in day["items"]:
-        parts.append(it["h"] if "h" in it else say_text(it["t"]))
+        parts.append((it["h"], PAUSE_HEADING) if "h" in it else (say_text(it["t"]), PAUSE_VERSE))
     return parts
+
+
+def silent_frames(sample: bytes, seconds: float) -> bytes:
+    """합성된 mp3 의 첫 프레임 머리(헤더)를 본떠 같은 형식의 '소리 없는 프레임'을 만든다.
+    edge-tts 는 24kHz·48kbps 모노 MP3(프레임 하나 144바이트 = 0.024초)를 내므로
+    바이트 수로 길이를 재는 방식(BYTES_PER_SEC)도 그대로 맞는다.
+    부가 정보(side info)와 본문이 모두 0인 프레임은 재생기가 무음으로 읽는다."""
+    i = 0
+    if sample[:3] == b"ID3":   # 혹시 ID3 태그가 붙어 오면 건너뛴다
+        size = (sample[6] << 21) | (sample[7] << 14) | (sample[8] << 7) | sample[9]
+        i = 10 + size
+    while i + 4 <= len(sample) and not (sample[i] == 0xFF and (sample[i + 1] & 0xE0) == 0xE0):
+        i += 1
+    if i + 4 > len(sample):
+        return b""
+    h = bytearray(sample[i:i + 4])
+    h[2] &= 0xFD                         # 덧붙임(padding) 비트를 끈다 → 프레임 길이가 늘 같다
+    frame_len = 144                      # 24kHz·48kbps MPEG-2 Layer III: 72 × 48000 / 24000
+    frame = bytes(h) + b"\x00" * (frame_len - 4)
+    n = max(1, round(seconds / 0.024))
+    return frame * n
 
 
 async def synth(text: str, voice: str) -> bytes:
@@ -154,7 +181,7 @@ async def synth(text: str, voice: str) -> bytes:
     for attempt in range(3):
         try:
             data = b""
-            async for ch in edge_tts.Communicate(text, voice).stream():
+            async for ch in edge_tts.Communicate(text, voice, rate=TTS_RATE).stream():
                 if ch["type"] == "audio":
                     data += ch["data"]
             if data:
@@ -168,9 +195,10 @@ async def synth(text: str, voice: str) -> bytes:
 async def build_audio(day: dict) -> dict:
     voice, name = voice_for(date.fromisoformat(day["date"]))
     out, marks = b"", []
-    for text in speech_parts(day):
+    for text, pause in speech_parts(day):
         marks.append(round(len(out) / BYTES_PER_SEC, 2))
-        out += await synth(text, voice)
+        piece = await synth(text, voice)
+        out += piece + silent_frames(piece, pause)   # 읽은 뒤 숨 돌릴 틈
     AUDIO_DIR.mkdir(parents=True, exist_ok=True)
     (AUDIO_DIR / f"{day['date']}.mp3").write_bytes(out)
     # url 은 워크플로가 bible-audio 브랜치에 올린 뒤 그 커밋으로 채운다.

@@ -508,7 +508,7 @@ window.BibleLog = (function(){
       u.lang = 'ko-KR';
       if (voice) u.voice = voice;
       u.rate = rate();
-      u.onend = function(){ if (my !== token) return; pos++; setTimeout(next, 250); };
+      u.onend = function(){ if (my !== token) return; var wait = parts[pos].pause || 300; pos++; setTimeout(next, wait / rate()); };
       u.onerror = function(e){
         if (my !== token || e.error === 'interrupted' || e.error === 'canceled') return;
         playing = false; keepAwake(false); render();
@@ -569,15 +569,16 @@ window.BibleLog = (function(){
       var vn = hasFile ? '<br>🎙 ' + esc(day.audio.voice_name || '현수') + ' 목소리로 읽습니다' : '';
       html += '<div class="chap' + (multi && s ? ' next' : '') + '" data-i="' + i0 + '">' + esc(day.book) + ' ' + day.chapter + '장' +
         '<small>' + when + esc(day.testament) + ' · ' + day.seq + ' / ' + day.total + ' · <a href="' + esc(day.url) + '" target="_blank" rel="noopener">원문 보기</a>' + vn + '</small></div>';
-      parts.push({ say: day.book + ' ' + sino(day.chapter) + '장', seg: s });
+      // pause: 읽은 뒤 쉬는 시간(ms) — 녹음 음성(scripts/fetch_bible_today.py)과 같은 비율로 장 제목·소제목 뒤에 더 쉰다
+      parts.push({ say: day.book + ' ' + sino(day.chapter) + '장', seg: s, pause: 1000 });
       day.items.forEach(function(it){
         var i = parts.length;
         if (it.h) {
           html += '<div class="head" data-i="' + i + '">' + esc(it.h) + '</div>';
-          parts.push({ say: it.h, seg: s });
+          parts.push({ say: it.h, seg: s, pause: 800 });
         } else {
           html += '<div class="verse" data-i="' + i + '"><span class="vn">' + esc(it.v) + '</span><span class="vt">' + esc(it.t) + '</span></div>';
-          parts.push({ say: sayText(it.t), seg: s });
+          parts.push({ say: sayText(it.t), seg: s, pause: 450 });
         }
       });
       if (multi && window.BibleLog) html += '<button class="cdone" type="button" data-k="' + esc(BibleLog.key(day)) + '"></button>';

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30 22:19",
-  "cutoff": "2026-11-29",
+  "updated": "2026-12-01 18:49",
+  "cutoff": "2026-11-30",
   "days": 2,
   "names": [
     "김건태",
@@ -17,8 +17,18 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 10,
+  "count": 9,
   "posts": [
+    {
+      "id": "daum_catholicsb_7481",
+      "title": "전삼용 요셉 신부 / 나해 대림 제1주간 수요일 - 기적의 시작: 한 번에 안 되면 하나씩이라도",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-01",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7481",
+      "mass_date": "2026-12-02",
+      "priest": "전삼용",
+      "excerpt": "전삼용 요셉 신부님 나해 대림 제1주간 수요일 복음: 마태오 15,29-37…"
+    },
     {
       "id": "daum_catholicsb_7480",
       "title": "전삼용 요셉 신부 / 대림 제1주간 화요일 - 내가 하는 선행, 철부지가 하는 선행",
@@ -28,6 +38,36 @@
       "mass_date": "2026-12-01",
       "priest": "전삼용",
       "excerpt": "전삼용 요셉 신부님 나해 대림 제1주간 화요일 복음: 루카 10,21-24…"
+    },
+    {
+      "id": "daum_bbadaking_8011",
+      "title": "2026년 12월 1일 대림 제1주간 화요일",
+      "author": "빠다킹신부",
+      "date": "2026-11-30",
+      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8011",
+      "mass_date": "2026-12-01",
+      "priest": "조명연",
+      "excerpt": "옛날 생각을 많이 하면 늙었다고 말하던데, 요즘 옛날 생각이 많이 납니다."
+    },
+    {
+      "id": "daum_bbadaking_2287",
+      "title": "2026년 12월 1일 대림 제1주간 화요일",
+      "author": "박 베로니카",
+      "date": "2026-12-01",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2287",
+      "mass_date": "2026-12-01",
+      "priest": "양승국",
+      "excerpt": "걷다 보면 발이 더러워지기 마련입니다!"
+    },
+    {
+      "id": "2141110",
+      "title": "김건태 신부님_조욱현 신부님 묵상",
+      "author": "최원석",
+      "date": "2026-12-01",
+      "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141110&menu=4770",
+      "mass_date": "2026-12-01",
+      "priest": "김건태",
+      "excerpt": "안녕하세요."
     },
     {
       "id": "daum_catholicsb_7479",
@@ -66,56 +106,6 @@
       "date": "2026-11-30",
       "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141054&menu=4770",
       "mass_date": "2026-11-30",
-      "priest": "김건태",
-      "excerpt": "안녕하세요."
-    },
-    {
-      "id": "daum_catholicsb_7478",
-      "title": "전삼용 요셉 신부 / 대림 제1주일 - 영혼의 배고픔을 느끼면 깨어있는 것입니다",
-      "author": "효재마리아(수풀)",
-      "date": "2026-11-28",
-      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7478",
-      "mass_date": "2026-11-29",
-      "priest": "전삼용",
-      "excerpt": "전삼용 요셉 신부님 나해 대림 제1주일 복음: 마르코 13,33-37 영혼의…"
-    },
-    {
-      "id": "daum_bbadaking_8009",
-      "title": "2026년 11월 29일 대림 제1주일",
-      "author": "빠다킹신부",
-      "date": "2026-11-28",
-      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8009",
-      "mass_date": "2026-11-29",
-      "priest": "조명연",
-      "excerpt": "어떤 사람이 낙타에게 물었습니다."
-    },
-    {
-      "id": "daum_bbadaking_2285",
-      "title": "2026년 11월 29일 대림 제1주일",
-      "author": "박 베로니카",
-      "date": "2026-11-29",
-      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2285",
-      "mass_date": "2026-11-29",
-      "priest": "양승국",
-      "excerpt": "때가 무르익을 때까지!"
-    },
-    {
-      "id": "daum_bbadaking_228",
-      "title": "몸 안에 독소가 쌓이듯 마음 속에 고통, 미움, 절망, 슬픔이 쌓이면 마음의…",
-      "author": "환희 평화",
-      "date": "2026-11-29",
-      "url": "https://m.cafe.daum.net/bbadaking/LxKw/228",
-      "mass_date": "2026-11-29",
-      "priest": "김경진",
-      "excerpt": ""
-    },
-    {
-      "id": "2141008",
-      "title": "조욱현 신부님_김건태 신부님 묵상 |1|",
-      "author": "최원석",
-      "date": "2026-11-29",
-      "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141008&menu=4770",
-      "mass_date": "2026-11-29",
       "priest": "김건태",
       "excerpt": "안녕하세요."
     }

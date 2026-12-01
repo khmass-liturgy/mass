@@ -1,9 +1,15 @@
 {
-  "updated": "2026-12-01 07:29",
+  "updated": "2026-12-02 02:22",
   "channelId": "UC-0yMi0sXeG2HYmKCzwM7sQ",
   "channelUrl": "https://www.youtube.com/channel/UC-0yMi0sXeG2HYmKCzwM7sQ",
   "count": 10,
   "videos": [
+    {
+      "videoId": "nXz1_ITiMWk",
+      "date": "2026-12-02",
+      "title": "대림 제1주간 수요일",
+      "url": "https://www.youtube.com/watch?v=nXz1_ITiMWk"
+    },
     {
       "videoId": "z61C2tj-5XY",
       "date": "2026-12-01",
@@ -57,12 +63,6 @@
       "date": "2026-11-23",
       "title": "연중 제34주간 월요일",
       "url": "https://www.youtube.com/watch?v=Nb4mDT1ZbGw"
-    },
-    {
-      "videoId": "eS568KJdHYk",
-      "date": "2026-11-22",
-      "title": "온 누리의 임금이신 우리 주 예수 그리스도 왕 대축일",
-      "url": "https://www.youtube.com/watch?v=eS568KJdHYk"
     }
   ]
 }

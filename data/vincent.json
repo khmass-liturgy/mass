@@ -1,9 +1,15 @@
 {
-  "updated": "2026-12-02 02:22",
+  "updated": "2026-12-03 01:47",
   "channelId": "UC-0yMi0sXeG2HYmKCzwM7sQ",
   "channelUrl": "https://www.youtube.com/channel/UC-0yMi0sXeG2HYmKCzwM7sQ",
   "count": 10,
   "videos": [
+    {
+      "videoId": "LPc-JacbduA",
+      "date": "2026-12-03",
+      "title": "목요일 성 프란치스코 하비에르 사제 기념일",
+      "url": "https://www.youtube.com/watch?v=LPc-JacbduA"
+    },
     {
       "videoId": "nXz1_ITiMWk",
       "date": "2026-12-02",
@@ -57,12 +63,6 @@
       "date": "2026-11-24",
       "title": "화요일 성 안드레아 둥락 사제와 동료 순교자들 기념일",
       "url": "https://www.youtube.com/watch?v=Cez05gG4z_g"
-    },
-    {
-      "videoId": "Nb4mDT1ZbGw",
-      "date": "2026-11-23",
-      "title": "연중 제34주간 월요일",
-      "url": "https://www.youtube.com/watch?v=Nb4mDT1ZbGw"
     }
   ]
 }

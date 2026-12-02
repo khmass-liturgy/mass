@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01 18:49",
-  "cutoff": "2026-11-30",
+  "updated": "2026-12-02 19:39",
+  "cutoff": "2026-12-01",
   "days": 2,
   "names": [
     "김건태",
@@ -20,6 +20,16 @@
   "count": 9,
   "posts": [
     {
+      "id": "daum_catholicsb_7482",
+      "title": "전삼용 요셉 신부 / 나해 대림 제1주간 목요일 - 당신의 가치는?",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-02",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7482",
+      "mass_date": "2026-12-03",
+      "priest": "전삼용",
+      "excerpt": "전삼용 요셉 신부님 나해 대림 제1주간 목요일 복음: 마태오 7,21.24-…"
+    },
+    {
       "id": "daum_catholicsb_7481",
       "title": "전삼용 요셉 신부 / 나해 대림 제1주간 수요일 - 기적의 시작: 한 번에 안 되면 하나씩이라도",
       "author": "효재마리아(수풀)",
@@ -28,6 +38,36 @@
       "mass_date": "2026-12-02",
       "priest": "전삼용",
       "excerpt": "전삼용 요셉 신부님 나해 대림 제1주간 수요일 복음: 마태오 15,29-37…"
+    },
+    {
+      "id": "daum_bbadaking_8012",
+      "title": "2026년 12월 2일 대림 제1주간 수요일",
+      "author": "빠다킹신부",
+      "date": "2026-12-01",
+      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8012",
+      "mass_date": "2026-12-02",
+      "priest": "조명연",
+      "excerpt": "노년에는 인간관계망이 선택적으로 변합니다."
+    },
+    {
+      "id": "daum_bbadaking_2288",
+      "title": "2026년 12월 2일 대림 제1주간 수요일",
+      "author": "박 베로니카",
+      "date": "2026-12-02",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2288",
+      "mass_date": "2026-12-02",
+      "priest": "양승국",
+      "excerpt": "그 누구도 소외되지 않고, 그 누구도 차별 대우 받지 않는..."
+    },
+    {
+      "id": "2141164",
+      "title": "김건태 신부님_조욱현 신부님 묵상",
+      "author": "최원석",
+      "date": "2026-12-02",
+      "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141164&menu=4770",
+      "mass_date": "2026-12-02",
+      "priest": "김건태",
+      "excerpt": "안녕하세요."
     },
     {
       "id": "daum_catholicsb_7480",
@@ -66,46 +106,6 @@
       "date": "2026-12-01",
       "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141110&menu=4770",
       "mass_date": "2026-12-01",
-      "priest": "김건태",
-      "excerpt": "안녕하세요."
-    },
-    {
-      "id": "daum_catholicsb_7479",
-      "title": "전삼용 요셉 신부 / 11월30일 성 안드레아 사도 축일 - 얼음은 얼음을 녹이지 못 한다",
-      "author": "효재마리아(수풀)",
-      "date": "2026-11-29",
-      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7479",
-      "mass_date": "2026-11-30",
-      "priest": "전삼용",
-      "excerpt": "전삼용 요셉 신부님 나해 성 안드레아 사도 축일 복음: 마태오 4,18-22…"
-    },
-    {
-      "id": "daum_bbadaking_8010",
-      "title": "﻿2026년 11월 30일 성 안드레아 사도 축일",
-      "author": "빠다킹신부",
-      "date": "2026-11-29",
-      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8010",
-      "mass_date": "2026-11-30",
-      "priest": "조명연",
-      "excerpt": "예전에 교육받으러 갔다가 어느 회사 대표님의 강의를 들은 적이 있습니다."
-    },
-    {
-      "id": "daum_bbadaking_2286",
-      "title": "2026년 11월 30일 성 안드레아 사도 축일",
-      "author": "박 베로니카",
-      "date": "2026-11-30",
-      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2286",
-      "mass_date": "2026-11-30",
-      "priest": "양승국",
-      "excerpt": "그리스도의 향기, 안드레아 사도!"
-    },
-    {
-      "id": "2141054",
-      "title": "김건태 신부님_조욱현 신부님 묵상",
-      "author": "최원석",
-      "date": "2026-11-30",
-      "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141054&menu=4770",
-      "mass_date": "2026-11-30",
       "priest": "김건태",
       "excerpt": "안녕하세요."
     }

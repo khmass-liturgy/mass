@@ -2218,7 +2218,43 @@ window.WeatherFx = (function(){
           <span class="duo-go" aria-hidden="true">→</span>
           <img id="faithCutImg" alt="" style="display:none;width:100%;border-radius:8px;margin:4px 0 8px;">
         </a>
+        <!-- 만화 복음·신앙 한 컷이 둘 다 없을 때(주로 평일)만 보인다 — 아래 스크립트의 __seeFaithSync 가 정한다 -->
+        <a class="duo-row" id="cardinalRow" href="https://www.youtube.com/playlist?list=PL3MR_mHrWxawj6rmh00hSRMoU6gNFD0mD" target="_blank" rel="noopener">
+          <span class="duo-tag">추기경 말씀</span>
+          <span class="lc-desc" id="cardinalDesc">김수환 추기경 말씀 묵상 (천주교 서울대교구 사목국)</span>
+          <span class="duo-go" aria-hidden="true">→</span>
+        </a>
       </div>
+      <script>
+      // 김수환 추기경 말씀 묵상 — 만화 복음·신앙 한 컷이 없는 날(주로 평일)에 '영상 · 만화 · 그림' 카드에 보인다.
+      // 영상은 날마다 한 편씩 바뀌고(data/cardinal_kim.json), 재생목록 안에서 열려 다음 영상으로 이어진다.
+      window.__seeFaithSync = function(){
+        var row = document.getElementById('cardinalRow');
+        if (!row) return;
+        var shown = ['gospeltoonCard', 'faithCutCard'].some(function(id){
+          var el = document.getElementById(id);
+          return el && el.style.display !== 'none';
+        });
+        row.style.display = shown ? 'none' : '';
+      };
+      (function(){
+        var row = document.getElementById('cardinalRow'), desc = document.getElementById('cardinalDesc');
+        if (!row || !desc) return;
+        window.__seeFaithSync();
+        fetch('data/cardinal_kim.json', {cache:'no-store'})
+          .then(function(r){ return r.json(); })
+          .then(function(d){
+            var items = (d && d.items) || [];
+            if (!items.length) return;
+            var p = new Date().toLocaleDateString('sv-SE', { timeZone: 'Asia/Seoul' }).split('-');
+            var day = Math.round(Date.UTC(+p[0], +p[1] - 1, +p[2]) / 86400000);
+            var it = items[day % items.length];
+            if (it.url) row.href = it.url;
+            desc.textContent = it.title;
+          })
+          .catch(function(){ /* 못 불러오면 재생목록 링크를 그대로 둔다 */ });
+      })();
+      </script>
 
       <script>
       // 미니다큐 가톨릭발전소 — 9월(순교자 성월)·사순시기·대림시기엔 그 시기에 맞는
@@ -2754,6 +2790,7 @@ window.WeatherFx = (function(){
           if (d.label) head += ' · ' + d.label;
           desc.textContent = head + ' — ' + (d.title || '가스펠툰');
           card.style.display = '';
+          if (window.__seeFaithSync) window.__seeFaithSync();
         })
         .catch(function(){ /* 못 불러오면 카드를 숨긴 채로 둔다 */ });
     })();
@@ -2800,6 +2837,7 @@ window.WeatherFx = (function(){
           img.style.display = '';
           desc.textContent = it.title || '신앙 한 컷';
           card.style.display = '';
+          if (window.__seeFaithSync) window.__seeFaithSync();
         })
         .catch(function(){ /* 못 불러오면 카드를 숨긴 채로 둔다 */ });
     })();

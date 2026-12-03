@@ -1,9 +1,15 @@
 {
-  "updated": "2026-12-03 01:47",
+  "updated": "2026-12-04 05:59",
   "channelId": "UC-0yMi0sXeG2HYmKCzwM7sQ",
   "channelUrl": "https://www.youtube.com/channel/UC-0yMi0sXeG2HYmKCzwM7sQ",
   "count": 10,
   "videos": [
+    {
+      "videoId": "Z9F_N-lRYA4",
+      "date": "2026-12-04",
+      "title": "대림 제1주간 금요일",
+      "url": "https://www.youtube.com/watch?v=Z9F_N-lRYA4"
+    },
     {
       "videoId": "LPc-JacbduA",
       "date": "2026-12-03",
@@ -57,12 +63,6 @@
       "date": "2026-11-25",
       "title": "연중 제34주간 수요일",
       "url": "https://www.youtube.com/watch?v=x20OXujR2XI"
-    },
-    {
-      "videoId": "Cez05gG4z_g",
-      "date": "2026-11-24",
-      "title": "화요일 성 안드레아 둥락 사제와 동료 순교자들 기념일",
-      "url": "https://www.youtube.com/watch?v=Cez05gG4z_g"
     }
   ]
 }

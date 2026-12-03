@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-03 01:48",
+  "updated": "2026-12-04 05:59",
   "channel": "cpbc TV · 가톨릭평화방송",
   "playlistId": "PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "count": 14,
   "videos": [
+    {
+      "videoId": "RqH79UJw30M",
+      "date": "2026-12-04",
+      "liturgy": "대림 제1주간 금요일",
+      "priest": "유재선 안드레아 신부",
+      "url": "https://www.youtube.com/watch?v=RqH79UJw30M&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
+    },
+    {
+      "videoId": "5hK1jhgoAwI",
+      "date": "2026-12-03",
+      "liturgy": "성 프란치스코 하비에르 사제 기념일",
+      "priest": "김병규 대건안드레아 신부",
+      "url": "https://www.youtube.com/watch?v=5hK1jhgoAwI&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
+    },
     {
       "videoId": "JOt8b6pLebQ",
       "date": "2026-12-02",
@@ -88,20 +102,6 @@
       "liturgy": "복되신 동정 마리아의 자헌 기념일",
       "priest": "김승연 프란치스코 신부",
       "url": "https://www.youtube.com/watch?v=kHArz1fZG6c&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
-    },
-    {
-      "videoId": "YKOWaa6jcpk",
-      "date": "2026-11-20",
-      "liturgy": "연중 제33주간 금요일",
-      "priest": "임현호 도미니코 신부",
-      "url": "https://www.youtube.com/watch?v=YKOWaa6jcpk&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
-    },
-    {
-      "videoId": "iY8ruAIXEPM",
-      "date": "2026-11-19",
-      "liturgy": "연중 제33주간 목요일",
-      "priest": "이현우 마르코 신부",
-      "url": "https://www.youtube.com/watch?v=iY8ruAIXEPM&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
     }
   ]
 }

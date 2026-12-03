@@ -1,44 +1,44 @@
 {
-  "updated": "2026-12-02 22:06",
-  "date": "2026-12-02",
-  "topicIndex": 21,
-  "topic": "주일의 쉼과 감사의 식탁",
-  "query": "식사 전 감사 기도 가톨릭",
+  "updated": "2026-12-04 02:17",
+  "date": "2026-12-04",
+  "topicIndex": 1,
+  "topic": "녹아내리는 빙하",
+  "query": "빙하 기후위기 가톨릭 생태",
   "video": {
-    "videoId": "bMANd4vi8SI",
-    "title": "아침기도",
+    "videoId": "8DmDabRpvn4",
+    "title": "[녹색신앙] 토크콘서트 For You_eco",
     "channel": "cpbcTV가톨릭콘텐츠의모든것",
-    "duration": 139,
-    "published": "12년 전"
+    "duration": 1931,
+    "published": "6년 전"
   },
   "more": [
     {
-      "videoId": "nZ8AylKktE0",
-      "title": "[바오로딸키즈] #13 식사 후 기도(Thanksgiving after Meals) | Basic Catholic Prayers (Pauline Kids) | 첫영성체 준비",
-      "channel": "가톨릭음악채널 바오로딸뮤직앤PaulineMusic&",
-      "duration": 69,
+      "videoId": "-xfeJLSblwU",
+      "title": "환경문제! 남의 일이 아닙니다 | 북극곰! 어디로 가야하나? | 바오로딸출판사 | 황창연 베네딕토 신부 | 김선경마리로사수녀 | 오늘 다시 주님께 [오늘, 따뜻한 책 한 권]",
+      "channel": "cpbcTV가톨릭콘텐츠의모든것",
+      "duration": 790,
       "published": "5년 전"
     },
     {
-      "videoId": "ACuGeHAVSdk",
-      "title": "[가톨릭 기도 성가] 식사 전 기도, 식사 후 기도",
-      "channel": "가톨릭 기도성가",
-      "duration": 135,
-      "published": "1년 전"
+      "videoId": "Pe5CEuEn1Iw",
+      "title": "성경 속 재앙 ‘메뚜기떼’···기후변화로 현실화",
+      "channel": "cpbc 뉴스",
+      "duration": 222,
+      "published": "6년 전"
     },
     {
-      "videoId": "x6dWqp0wch0",
-      "title": "[가톨릭 기도문] 주님 저를 일으켜주소서, 복자 파올로 주스티니아니 (남자성우)",
-      "channel": "제이슨티비",
-      "duration": 336,
+      "videoId": "B3D3wVkTUUg",
+      "title": "가짜 '장마'의 진실은? | 정수용 이냐시오 신부 | 사제앵커 | cpbc주간종합뉴스 - 오프닝",
+      "channel": "cpbc 뉴스",
+      "duration": 149,
       "published": "5년 전"
     },
     {
-      "videoId": "xa6THt3kTiQ",
-      "title": "✝️ 첫 영성체 기도문 전체 🕊️ 영성체를 준비 중인 신자분들을 위한 주요 기도문 암기용, 2회",
-      "channel": "가톨릭 말씀과 기도",
-      "duration": 1798,
-      "published": "1년 전"
+      "videoId": "rgxkW84_LuE",
+      "title": "[기후위기 읽어주는 정:D] 농축산업과 기후위기",
+      "channel": "소비자기후행동",
+      "duration": 146,
+      "published": "5년 전"
     }
   ],
   "topics": [
@@ -173,22 +173,15 @@
       ]
     },
     "녹아내리는 빙하": {
-      "date": "2026-11-12",
+      "date": "2026-12-04",
       "video": {
-        "videoId": "jshvyXegKZk",
-        "title": "주교단의 호소 \"기후위기 비상사태 선포하십시오\"",
-        "channel": "cpbc 뉴스",
-        "duration": 170,
+        "videoId": "8DmDabRpvn4",
+        "title": "[녹색신앙] 토크콘서트 For You_eco",
+        "channel": "cpbcTV가톨릭콘텐츠의모든것",
+        "duration": 1931,
         "published": "6년 전"
       },
       "more": [
-        {
-          "videoId": "8DmDabRpvn4",
-          "title": "[녹색신앙] 토크콘서트 For You_eco",
-          "channel": "cpbcTV가톨릭콘텐츠의모든것",
-          "duration": 1931,
-          "published": "6년 전"
-        },
         {
           "videoId": "-xfeJLSblwU",
           "title": "환경문제! 남의 일이 아닙니다 | 북극곰! 어디로 가야하나? | 바오로딸출판사 | 황창연 베네딕토 신부 | 김선경마리로사수녀 | 오늘 다시 주님께 [오늘, 따뜻한 책 한 권]",
@@ -208,6 +201,13 @@
           "title": "가짜 '장마'의 진실은? | 정수용 이냐시오 신부 | 사제앵커 | cpbc주간종합뉴스 - 오프닝",
           "channel": "cpbc 뉴스",
           "duration": 149,
+          "published": "5년 전"
+        },
+        {
+          "videoId": "rgxkW84_LuE",
+          "title": "[기후위기 읽어주는 정:D] 농축산업과 기후위기",
+          "channel": "소비자기후행동",
+          "duration": 146,
           "published": "5년 전"
         }
       ]
@@ -1089,6 +1089,10 @@
     {
       "date": "2026-12-02",
       "videoId": "bMANd4vi8SI"
+    },
+    {
+      "date": "2026-12-04",
+      "videoId": "8DmDabRpvn4"
     }
   ]
 }

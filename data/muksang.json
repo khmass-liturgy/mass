@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03 23:56",
-  "cutoff": "2026-12-02",
+  "updated": "2026-12-04 19:35",
+  "cutoff": "2026-12-03",
   "days": 2,
   "names": [
     "김건태",
@@ -20,6 +20,16 @@
   "count": 11,
   "posts": [
     {
+      "id": "daum_catholicsb_7484",
+      "title": "전삼용 요셉 신부/ 나해 대림 제1주간 토요일 - ​기쁘지 않게 주는 것 안에 기쁜 소식이 어떻게 섞이겠는가?",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-04",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7484",
+      "mass_date": "2026-12-05",
+      "priest": "전삼용",
+      "excerpt": "전삼용 요셉 신부님 나해 대림 제 1 주간 토요일 복음 : 마태오 9,35-…"
+    },
+    {
       "id": "daum_catholicsb_7483",
       "title": "전삼용 요셉 신부 / 나해 대림 제1주간 금요일 - 당연한 칭찬도 받지 마라",
       "author": "효재마리아(수풀)",
@@ -38,6 +48,36 @@
       "mass_date": "2026-12-04",
       "priest": "조명연",
       "excerpt": "연봉 5,000만 원 받는 사람이 있습니다."
+    },
+    {
+      "id": "daum_bbadaking_230",
+      "title": "믿음이 있어도 눈먼 소경이 되는 경우들 1. 그리스도의 빛이 아닌 세속의 불…",
+      "author": "환희 평화",
+      "date": "2026-12-04",
+      "url": "https://m.cafe.daum.net/bbadaking/LxKw/230",
+      "mass_date": "2026-12-04",
+      "priest": "김경진",
+      "excerpt": ""
+    },
+    {
+      "id": "daum_bbadaking_2290",
+      "title": "2026년 12월 4일 대림 제1주간 금요일",
+      "author": "박 베로니카",
+      "date": "2026-12-04",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2290",
+      "mass_date": "2026-12-04",
+      "priest": "양승국",
+      "excerpt": "제발 눈을 뜨길 시각장애로 평생 고생해왔던 눈먼 이들의 고통을 눈여겨보시고…"
+    },
+    {
+      "id": "2141256",
+      "title": "조욱현 신부님_김건태 신부님 묵상",
+      "author": "최원석",
+      "date": "2026-12-04",
+      "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141256&menu=4770",
+      "mass_date": "2026-12-04",
+      "priest": "김건태",
+      "excerpt": "안녕하세요."
     },
     {
       "id": "daum_catholicsb_7482",
@@ -86,46 +126,6 @@
       "date": "2026-12-03",
       "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141211&menu=4770",
       "mass_date": "2026-12-03",
-      "priest": "김건태",
-      "excerpt": "안녕하세요."
-    },
-    {
-      "id": "daum_catholicsb_7481",
-      "title": "전삼용 요셉 신부 / 나해 대림 제1주간 수요일 - 기적의 시작: 한 번에 안 되면 하나씩이라도",
-      "author": "효재마리아(수풀)",
-      "date": "2026-12-01",
-      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7481",
-      "mass_date": "2026-12-02",
-      "priest": "전삼용",
-      "excerpt": "전삼용 요셉 신부님 나해 대림 제1주간 수요일 복음: 마태오 15,29-37…"
-    },
-    {
-      "id": "daum_bbadaking_8012",
-      "title": "2026년 12월 2일 대림 제1주간 수요일",
-      "author": "빠다킹신부",
-      "date": "2026-12-01",
-      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8012",
-      "mass_date": "2026-12-02",
-      "priest": "조명연",
-      "excerpt": "노년에는 인간관계망이 선택적으로 변합니다."
-    },
-    {
-      "id": "daum_bbadaking_2288",
-      "title": "2026년 12월 2일 대림 제1주간 수요일",
-      "author": "박 베로니카",
-      "date": "2026-12-02",
-      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2288",
-      "mass_date": "2026-12-02",
-      "priest": "양승국",
-      "excerpt": "그 누구도 소외되지 않고, 그 누구도 차별 대우 받지 않는..."
-    },
-    {
-      "id": "2141164",
-      "title": "김건태 신부님_조욱현 신부님 묵상",
-      "author": "최원석",
-      "date": "2026-12-02",
-      "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141164&menu=4770",
-      "mass_date": "2026-12-02",
       "priest": "김건태",
       "excerpt": "안녕하세요."
     }

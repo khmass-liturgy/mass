@@ -1,8 +1,14 @@
 {
-  "updated": "2026-11-29 16:39",
+  "updated": "2026-12-04 22:27",
   "source": "https://www.catholictimes.org/list/96",
   "count": 10,
   "items": [
+    {
+      "title": "대림 제2주일",
+      "url": "https://www.catholictimes.org/article/20261127500009",
+      "date": "2026-12-06",
+      "image": "https://www.catholictimes.org/-/raw/srv-catholictimes/data2/content/image/2026/11/27/.cache/512/20261127500005.png"
+    },
     {
       "title": "대림 제1주일",
       "url": "https://www.catholictimes.org/article/20261118500030",
@@ -56,12 +62,6 @@
       "url": "https://www.catholictimes.org/article/20260917500014",
       "date": "2026-10-04",
       "image": "https://www.catholictimes.org/-/raw/srv-catholictimes/data2/content/image/2026/09/17/.cache/512/20260917500012.png"
-    },
-    {
-      "title": "성 김대건 안드레아 사제와 성 정하상 바오로와 동료 순교자들 대축일",
-      "url": "https://www.catholictimes.org/article/20260910500024",
-      "date": "2026-09-20",
-      "image": "https://www.catholictimes.org/-/raw/srv-catholictimes/data2/content/image/2026/09/10/.cache/512/20260910500022.png"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05 05:39",
+  "updated": "2026-12-05 11:50",
   "cutoff": "2026-12-04",
   "days": 2,
   "names": [
@@ -17,7 +17,7 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 8,
+  "count": 9,
   "posts": [
     {
       "id": "daum_catholicsb_7484",
@@ -48,6 +48,16 @@
       "mass_date": "2026-12-05",
       "priest": "양승국",
       "excerpt": "우리가 구원받는 이유 아이들 집을 방문할 때마다 느끼는 점이 하나 있습니다…"
+    },
+    {
+      "id": "2141291",
+      "title": "김건태 신부님_조욱현 신부님 묵상",
+      "author": "최원석",
+      "date": "2026-12-05",
+      "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141291&menu=4770",
+      "mass_date": "2026-12-05",
+      "priest": "김건태",
+      "excerpt": "안녕하세요."
     },
     {
       "id": "daum_catholicsb_7483",

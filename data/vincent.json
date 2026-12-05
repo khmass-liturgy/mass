@@ -1,9 +1,15 @@
 {
-  "updated": "2026-12-05 11:53",
+  "updated": "2026-12-06 02:56",
   "channelId": "UC-0yMi0sXeG2HYmKCzwM7sQ",
   "channelUrl": "https://www.youtube.com/channel/UC-0yMi0sXeG2HYmKCzwM7sQ",
   "count": 10,
   "videos": [
+    {
+      "videoId": "ivNK7mDFtA0",
+      "date": "2026-12-06",
+      "title": "대림 제2주일",
+      "url": "https://www.youtube.com/watch?v=ivNK7mDFtA0"
+    },
     {
       "videoId": "BKt4f2nqQi8",
       "date": "2026-12-05",
@@ -57,12 +63,6 @@
       "date": "2026-11-27",
       "title": "연중 제34주간 금요일",
       "url": "https://www.youtube.com/watch?v=PF0cJWKuhLQ"
-    },
-    {
-      "videoId": "s-5G8jyKwm4",
-      "date": "2026-11-26",
-      "title": "연중 제34주간 목요일",
-      "url": "https://www.youtube.com/watch?v=s-5G8jyKwm4"
     }
   ]
 }

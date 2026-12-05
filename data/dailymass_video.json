@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-04 19:39",
+  "updated": "2026-12-05 11:54",
   "channel": "cpbc TV · 가톨릭평화방송",
   "playlistId": "PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "count": 14,
   "videos": [
+    {
+      "videoId": "riZnMXDr1b8",
+      "date": "2026-12-05",
+      "liturgy": "대림 제1주간 토요일",
+      "priest": "도윤호 세례자 요한 신부",
+      "url": "https://www.youtube.com/watch?v=riZnMXDr1b8&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
+    },
     {
       "videoId": "RqH79UJw30M",
       "date": "2026-12-04",
@@ -95,13 +102,6 @@
       "liturgy": "온 누리의 임금이신 우리 주 예수 그리스도 왕 대축일",
       "priest": "이영제 요셉 신부",
       "url": "https://www.youtube.com/watch?v=Vxi5Q-_SbxY&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
-    },
-    {
-      "videoId": "kHArz1fZG6c",
-      "date": "2026-11-21",
-      "liturgy": "복되신 동정 마리아의 자헌 기념일",
-      "priest": "김승연 프란치스코 신부",
-      "url": "https://www.youtube.com/watch?v=kHArz1fZG6c&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
     }
   ]
 }

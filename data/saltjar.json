@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-05 20:55",
+  "updated": "2026-12-06 06:53",
   "channelId": "UCYqj-Z1LhisC9nAXMv-ZBWw",
   "channelUrl": "https://www.youtube.com/channel/UCYqj-Z1LhisC9nAXMv-ZBWw",
-  "videoId": "hGHn7GLzxHw",
-  "date": "2026-12-05",
-  "label": "2026년 12월 5일대림 제1주간 토요일",
-  "title": "생활성서 듣는 #소금항아리 [2026년 12월 5일 대림 제1주간 토요일](박성재 엠마누엘 신부) #매일미사#복음묵상#Gospel#Korean",
+  "videoId": "00B5C0pdlLQ",
+  "date": "2026-12-06",
+  "label": "2026년 12월 6일대림 제2주일(인권 주일, 사회 교리 주간)",
+  "title": "생활성서 듣는 #소금항아리 [2026년 12월 6일 대림 제2주일(인권 주일, 사회 교리 주간)](박성재 엠마누엘 신부) #매일미사#복음묵상#Gospel#Korean",
   "published": "",
-  "url": "https://www.youtube.com/watch?v=hGHn7GLzxHw",
+  "url": "https://www.youtube.com/watch?v=00B5C0pdlLQ",
   "count": 10,
   "videos": [
+    {
+      "videoId": "00B5C0pdlLQ",
+      "date": "2026-12-06",
+      "label": "2026년 12월 6일대림 제2주일(인권 주일, 사회 교리 주간)",
+      "title": "생활성서 듣는 #소금항아리 [2026년 12월 6일 대림 제2주일(인권 주일, 사회 교리 주간)](박성재 엠마누엘 신부) #매일미사#복음묵상#Gospel#Korean",
+      "published": "",
+      "url": "https://www.youtube.com/watch?v=00B5C0pdlLQ"
+    },
     {
       "videoId": "hGHn7GLzxHw",
       "date": "2026-12-05",
@@ -81,14 +89,6 @@
       "title": "생활성서 듣는 #소금항아리 [2026년 11월 27일 연중 제34주간 금요일](김상태 사도 요한 신부) #매일미사#복음묵상#Gospel#Korean",
       "published": "",
       "url": "https://www.youtube.com/watch?v=dUrIQEzCR1M"
-    },
-    {
-      "videoId": "5lX1GP8edOo",
-      "date": "2026-11-26",
-      "label": "2026년 11월 26일연중 제34주간 목요일",
-      "title": "생활성서 듣는 #소금항아리 [2026년 11월 26일 연중 제34주간 목요일](김상태 사도 요한 신부) #매일미사#복음묵상#Gospel#Korean",
-      "published": "",
-      "url": "https://www.youtube.com/watch?v=5lX1GP8edOo"
     }
   ]
 }

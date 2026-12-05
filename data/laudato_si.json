@@ -1,44 +1,23 @@
 {
-  "updated": "2026-12-05 07:29",
-  "date": "2026-12-05",
-  "topicIndex": 2,
-  "topic": "쓰레기 줄이기",
-  "query": "쓰레기 줄이기 가톨릭 생태 실천",
+  "updated": "2026-12-06 07:18",
+  "date": "2026-12-06",
+  "topicIndex": 3,
+  "topic": "소비 절제 — 과소비 줄이기",
+  "query": "소비 절제 찬미받으소서",
   "video": {
-    "videoId": "lNbJcBxF6IM",
-    "title": "찬미받으소서 교리 영상 _ 네 번째",
-    "channel": "천주교 춘천교구",
-    "duration": 515,
-    "published": "4년 전"
+    "videoId": "a3tfGsBZb6A",
+    "title": "사제의 눈 \"극한 폭염\"",
+    "channel": "cpbc 뉴스",
+    "duration": 219,
+    "published": "3개월 전"
   },
   "more": [
     {
-      "videoId": "29Z69qKldW4",
-      "title": "[환경의 날] 박현동 아빠스 \"지구의 운명을 바꿉시다\"",
-      "channel": "cpbc 뉴스",
-      "duration": 124,
-      "published": "4년 전"
-    },
-    {
-      "videoId": "KQjwl9WhNOk",
-      "title": "[교육영상]찬미받으소서 12 기후악당에서 기후천사로",
-      "channel": "CBCK 한국천주교주교회의",
-      "duration": 181,
-      "published": "9년 전"
-    },
-    {
-      "videoId": "nR6_xVY16vY",
-      "title": "「찬미받으소서」 주간, 온실가스 줄이려면?",
-      "channel": "cpbc 뉴스",
-      "duration": 160,
-      "published": "6년 전"
-    },
-    {
-      "videoId": "ENQAe50l1ro",
-      "title": "뿔나팔35호 3면 찬미받으소서   6장 생태 교육과 영성",
-      "channel": "천주교의정부교구정의평화위원회",
-      "duration": 279,
-      "published": "4년 전"
+      "videoId": "ydmWrGpPKl0",
+      "title": "아름다운 절제가 필요하다 - 교황 회칙 \"찬미받으소서\"와 함께하는 생태영성 40주간 36강의",
+      "channel": "천주교대구대교구",
+      "duration": 736,
+      "published": "2년 전"
     }
   ],
   "topics": [
@@ -253,21 +232,21 @@
       ]
     },
     "소비 절제 — 과소비 줄이기": {
-      "date": "2026-11-14",
+      "date": "2026-12-06",
       "video": {
-        "videoId": "ydmWrGpPKl0",
-        "title": "아름다운 절제가 필요하다 - 교황 회칙 \"찬미받으소서\"와 함께하는 생태영성 40주간 36강의",
-        "channel": "천주교대구대교구",
-        "duration": 736,
-        "published": "2년 전"
+        "videoId": "a3tfGsBZb6A",
+        "title": "사제의 눈 \"극한 폭염\"",
+        "channel": "cpbc 뉴스",
+        "duration": 219,
+        "published": "3개월 전"
       },
       "more": [
         {
-          "videoId": "a3tfGsBZb6A",
-          "title": "사제의 눈 \"극한 폭염\"",
-          "channel": "cpbc 뉴스",
-          "duration": 219,
-          "published": "3개월 전"
+          "videoId": "ydmWrGpPKl0",
+          "title": "아름다운 절제가 필요하다 - 교황 회칙 \"찬미받으소서\"와 함께하는 생태영성 40주간 36강의",
+          "channel": "천주교대구대교구",
+          "duration": 736,
+          "published": "2년 전"
         }
       ]
     },
@@ -1097,6 +1076,10 @@
     {
       "date": "2026-12-05",
       "videoId": "lNbJcBxF6IM"
+    },
+    {
+      "date": "2026-12-06",
+      "videoId": "a3tfGsBZb6A"
     }
   ]
 }

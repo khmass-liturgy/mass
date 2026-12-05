@@ -1,9 +1,15 @@
 {
-  "updated": "2026-12-04 19:38",
+  "updated": "2026-12-05 11:53",
   "channelId": "UC-0yMi0sXeG2HYmKCzwM7sQ",
   "channelUrl": "https://www.youtube.com/channel/UC-0yMi0sXeG2HYmKCzwM7sQ",
   "count": 10,
   "videos": [
+    {
+      "videoId": "BKt4f2nqQi8",
+      "date": "2026-12-05",
+      "title": "토요일 복되신 동정 마리아 신심 미사",
+      "url": "https://www.youtube.com/watch?v=BKt4f2nqQi8"
+    },
     {
       "videoId": "Z9F_N-lRYA4",
       "date": "2026-12-04",
@@ -57,12 +63,6 @@
       "date": "2026-11-26",
       "title": "연중 제34주간 목요일",
       "url": "https://www.youtube.com/watch?v=s-5G8jyKwm4"
-    },
-    {
-      "videoId": "x20OXujR2XI",
-      "date": "2026-11-25",
-      "title": "연중 제34주간 수요일",
-      "url": "https://www.youtube.com/watch?v=x20OXujR2XI"
     }
   ]
 }

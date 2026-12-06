@@ -1,4 +1,4 @@
-name: Update 가톨릭신문 기획특집
+name: Update 가톨릭신문 기획특집 · 신앙 속 예술
 
 on:
   schedule:
@@ -30,14 +30,20 @@ jobs:
       - name: Fetch 가톨릭신문 기획특집 목록
         run: python scripts/fetch_ct_feature.py
 
+      # 연재 「신앙 속 예술, 예술 속 신앙」 — 홈 카드에서 기획특집과 하루씩 번갈아 보여 준다.
+      # 이 단계가 실패해도 기획특집 갱신은 그대로 올라가게 한다.
+      - name: Fetch 가톨릭신문 신앙 속 예술 연재 목록
+        continue-on-error: true
+        run: python scripts/fetch_ct_art.py
+
       - name: Commit & push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/ct_feature.json
+          git add data/ct_feature.json data/ct_art.json
           if git diff --cached --quiet; then
             echo "No changes."
           else
-            git commit -m "chore: update 가톨릭신문 기획특집 ($(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M KST'))"
+            git commit -m "chore: update 가톨릭신문 기획특집·신앙 속 예술 ($(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M KST'))"
             git push
           fi

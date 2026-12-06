@@ -2207,7 +2207,7 @@ window.WeatherFx = (function(){
         </a>
         <a class="duo-row" id="ctFeatureCard" href="https://www.catholictimes.org/list/108" target="_blank" rel="noopener">
           <span class="duo-tag">기획특집</span>
-          <span class="lc-desc" id="ctFeatureDesc">기획특집 기사를 날마다 한 편씩 골라 보여 줍니다</span>
+          <span class="lc-desc" id="ctFeatureDesc">기획특집과 연재 「신앙 속 예술, 예술 속 신앙」을 하루씩 번갈아 보여 줍니다</span>
           <span class="duo-go" aria-hidden="true">→</span>
         </a>
       </div>
@@ -2439,6 +2439,7 @@ window.WeatherFx = (function(){
 
     <script>
     // 가톨릭신문 기획특집 — 최근 기사 목록에서 하루에 한 편씩 골라 보여 준다.
+    // 이 줄은 연재 「신앙 속 예술, 예술 속 신앙」과 하루씩 번갈아 나온다(아래 useArt).
     // 같은 날에는 몇 번을 열어도 같은 기사가 나오고, 날짜가 바뀌면 다른 기사로 넘어간다.
     // (수집은 하루에 여러 번 도는데, 카드까지 그때마다 바뀌면 안 되므로 고르는 일은 여기서 한다)
     (function(){
@@ -2491,17 +2492,34 @@ window.WeatherFx = (function(){
         return order[pos];
       }
 
-      fetch('data/ct_feature.json', {cache:'no-store'})
-        .then(function(r){ return r.json(); })
-        .then(function(d){
-          var items = (d && d.items) ? d.items : [];
-          if (!items.length) return;
-          var it = items[pickIndex(kstDayNumber(), items.length)];
-          if (!it || !it.title) return;
-          if (it.url) card.href = it.url;
-          desc.textContent = it.title;
-        })
-        .catch(function(){ /* 못 불러오면 기획특집 목록으로 가는 기본 링크를 그대로 둔다 */ });
+      // 하루씩 번갈아: 홀수 날은 연재 「신앙 속 예술, 예술 속 신앙」(data/ct_art.json), 짝수 날은 기획특집.
+      // 두 목록은 저마다 자기 차례가 온 날에만 한 칸씩 넘어간다(day 를 2로 나눈 값으로 고른다).
+      var day = kstDayNumber();
+      var useArt = day % 2 === 1;
+      var half = Math.floor(day / 2);
+      var tag = card.querySelector('.duo-tag');
+      function load(url){
+        return fetch(url, {cache:'no-store'})
+          .then(function(r){ return r.json(); })
+          .then(function(d){ return (d && d.items) ? d.items : []; })
+          .catch(function(){ return []; });
+      }
+      // 연재는 47편이 넘어 섞은 순서를 주기마다 새로 만들면 경계에서 며칠 만에 같은 글이 다시 나온다.
+      // 그래서 한 번 섞은 순서를 고정해 두고 차례로 돈다 — 한 바퀴(편 수만큼의 차례) 안에서는 겹치지 않는다.
+      function show(items, label, fixedOrder){
+        var n = items.length;
+        var it = items[fixedOrder ? shuffled(0, n)[half % n] : pickIndex(half, n)];
+        if (!it || !it.title) return false;
+        if (it.url) card.href = it.url;
+        desc.textContent = it.title;
+        if (tag) tag.textContent = label;
+        return true;
+      }
+      // 연재를 못 불러온 날에는 기획특집으로 채운다. 둘 다 못 불러오면 기획특집 목록 링크를 그대로 둔다.
+      (useArt ? load('data/ct_art.json') : Promise.resolve([])).then(function(art){
+        if (art.length && show(art, '신앙 속 예술', true)) return;
+        return load('data/ct_feature.json').then(function(items){ if (items.length) show(items, '기획특집'); });
+      });
     })();
     </script>
 
@@ -2954,7 +2972,7 @@ window.WeatherFx = (function(){
         '<span>✦ <strong>묵주기도 신비</strong> 요일에 맞는 신비를 보여 주며, 바치는 요령 페이지로 이어집니다</span>',
         '<span>✦ <strong>축일·절기·전례 시기</strong> 다가오는 대축일과 절기, 전례 시기를 D-day와 함께 펼쳐 봅니다</span>',
         '<span>✦ <strong>신부님 묵상글</strong> 신부님들이 올린 묵상 글을 최신순으로 모아 보여 줍니다</span>',
-        '<span>✦ <strong>가톨릭신문 대표기사·기획특집</strong> 신문 톱기사와 기획특집을 날마다 한 편씩 골라 보여 줍니다</span>',
+        '<span>✦ <strong>가톨릭신문 대표기사·기획특집</strong> 신문 톱기사와 기획특집을 날마다 한 편씩 골라 보여 줍니다. 기획특집 줄은 연재 「신앙 속 예술, 예술 속 신앙」과 하루씩 번갈아 나옵니다</span>',
         '<span>✦ <strong>신앙 한 컷 (새 카드)</strong> 가톨릭신문 신앙 한 컷 그림을 토·일에 보여 줍니다. 그림을 누르면 원문 기사로 이동합니다</span>',
         '<span>✦ <strong>만화로 보는 복음</strong> 주일 복음을 만화로 풀어낸 가스펠툰을 토·일에 보여 줍니다</span>',
         '<span>✦ <strong>떼제·생활성가·묵상성가</strong> 떼제 성가와 사랑받는 생활성가, 묵상 성가를 날마다 또는 주마다 한 곡씩 골라 줍니다</span>',

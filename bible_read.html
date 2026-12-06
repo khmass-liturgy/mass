@@ -92,7 +92,13 @@ main{max-width:680px;margin:0 auto;padding:18px 16px}
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);max-width:calc(100% - 32px);background:var(--marian-dark);color:#fff;font-size:14px;padding:11px 18px;border-radius:22px;box-shadow:0 6px 18px rgba(0,0,0,.2);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;text-align:center;word-break:keep-all;z-index:20}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 footer{max-width:680px;margin:8px auto 0;padding:0 16px;font-size:12px;color:var(--muted);text-align:center;word-break:keep-all}
+/* 날짜 색: 토요일 파랑, 일요일·공휴일 빨강 (kr-holidays.js 의 KRHolidays) */
+.d-sat{color:#1F5FD0}
+.d-hol{color:#D3302F}
+.day.sel .d-sat{color:#A9D0FF}
+.day.sel .d-hol{color:#FFA9A4}
 </style>
+<script src="kr-holidays.js"></script>
 </head>
 <body>
 
@@ -279,7 +285,8 @@ window.BibleLog = (function(){
       var label = n === 0 ? '오늘' : n === 1 ? '내일 미리' : n === -1 ? '어제' : (+p[1]) + '/' + (+p[2]);
       var cls = 'day' + (d.ch[key(x)] ? ' read' : '') + (sel.length === 1 && x.date === sel[0].date ? ' sel' : '');
       html += '<a class="' + cls + '" href="bible_read.html' + (n === 0 ? '' : '?d=' + x.date) + '">' +
-        (d.ch[key(x)] ? '✓ ' : '') + label + '<b>' + shortBook(x.book) + ' ' + x.chapter + '장</b></a>';
+        (d.ch[key(x)] ? '✓ ' : '')
+        + (window.KRHolidays ? window.KRHolidays.wrap(new Date(+p[0], +p[1] - 1, +p[2]), label) : label) + '<b>' + shortBook(x.book) + ' ' + x.chapter + '장</b></a>';
     });
     daysEl.innerHTML = html;
     daysEl.hidden = false;
@@ -549,7 +556,9 @@ window.BibleLog = (function(){
   var WD = '일월화수목금토';
   function dateLabel(s){
     var p = s.split('-');
-    return (+p[1]) + '월 ' + (+p[2]) + '일 (' + WD[new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])).getUTCDay()] + ')';
+    var txt = (+p[1]) + '월 ' + (+p[2]) + '일 (' + WD[new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])).getUTCDay()] + ')';
+    // 토요일 파랑, 일요일·공휴일 빨강 (HTML 로 돌려준다)
+    return window.KRHolidays ? window.KRHolidays.wrap(new Date(+p[0], +p[1] - 1, +p[2]), txt) : txt;
   }
 
   // shown: 보여 줄 장들, chips: 날짜 칸, wk: 이번 주 장들

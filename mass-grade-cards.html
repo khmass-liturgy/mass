@@ -305,7 +305,11 @@
     margin-top:3px;
     letter-spacing:0.01em;
   }
+  /* 날짜 색: 토요일 파랑, 일요일·공휴일 빨강 (kr-holidays.js 의 KRHolidays) */
+  .d-sat{color:#8FC0FF;}
+  .d-hol{color:#FF8F8A;}
 </style>
+<script src="kr-holidays.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -617,14 +621,16 @@
     var parts = [];
     for(var i = 0; i < 3; i++){
       var y = thisYear + i;
-      parts.push(y + ' ' + fmt(computeFn(y)));
+      var dt = computeFn(y);
+      // 날짜는 토요일 파랑, 일요일·공휴일 빨강 (HTML)
+      parts.push(y + ' ' + (window.KRHolidays ? window.KRHolidays.wrap(dt, fmt(dt)) : fmt(dt)));
     }
     return parts.join(' · ');
   }
 
   function setText(id, text){
     var el = document.getElementById(id);
-    if(el) el.textContent = text;
+    if(el) el.innerHTML = text;   // buildYearsString 이 만든 HTML (날짜 색 span)
   }
 
   setText('yr-easter',      buildYearsString(function(y){ return getEaster(y); }));

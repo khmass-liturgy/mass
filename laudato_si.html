@@ -86,7 +86,11 @@ details[open] summary::after{content:'▴'}
 .topic .on-tag{font-size:11px;background:var(--green);color:#fff;border-radius:10px;padding:0 7px;margin-left:4px;vertical-align:1px}
 .prayer p{font-size:14px;margin-bottom:6px}
 .src{font-size:12px;color:var(--muted);margin-top:18px}
+/* 날짜 색: 토요일 파랑, 일요일·공휴일 빨강 (kr-holidays.js 의 KRHolidays) */
+.d-sat{color:#1F5FD0}
+.d-hol{color:#D3302F}
 </style>
+<script src="kr-holidays.js"></script>
 </head>
 <body>
 
@@ -315,7 +319,9 @@ details[open] summary::after{content:'▴'}
   function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function dur(s){ if (!s) return ''; var m = Math.floor(s / 60); return m >= 60 ? Math.floor(m / 60) + '시간 ' + (m % 60) + '분' : m + '분 ' + (s % 60) + '초'; }
 
-  $('tDay').textContent = (+p[1]) + '월 ' + (+p[2]) + '일 오늘의 주제';
+  // 날짜는 토요일 파랑, 일요일·공휴일 빨강
+  var tTxt = (+p[1]) + '월 ' + (+p[2]) + '일';
+  $('tDay').innerHTML = (window.KRHolidays ? window.KRHolidays.wrap(new Date(+p[0], +p[1] - 1, +p[2]), tTxt) : tTxt) + ' 오늘의 주제';
   $('tNo').textContent = (idx + 1) + ' / ' + TOPICS.length;
   $('tTitle').textContent = T.ic + ' ' + T.t;
   $('tWord').textContent = T.w + ' (' + T.p + ')';

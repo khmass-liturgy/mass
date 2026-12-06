@@ -162,8 +162,12 @@ html.winter .datebadge{background:#E9F1F8;border-color:#C4D6E8}
 html.winter .datebadge span{color:#5A7A9C}
 html.winter .card .note,html.winter .ics-guide .tip{color:#3F5F85;background:#E6EFF8}
 html.winter .today,html.winter .week-list{box-shadow:0 6px 20px rgba(46,74,117,.12)}
+/* 날짜 색: 토요일 파랑, 일요일·공휴일 빨강 (kr-holidays.js 의 KRHolidays) */
+.d-sat,.week-date .d-sat,.medallion .d-sat{color:#1F5FD0}
+.d-hol,.week-date .d-hol,.medallion .d-hol{color:#D3302F}
 </style>
 <script src="liturgy-lib.js"></script>
+<script src="kr-holidays.js"></script>
 <script>
 // 절기에 따라 계절 클래스(spring/summer/autumn/winter)를 html 에 붙인다. 기준은 index.html 과 같다.
 (function(){
@@ -278,12 +282,23 @@ let query = '', gender = '', month = 0; // month 0 = 전체
 
 const norm = t => (t || '').replace(/\s+/g, '').toLowerCase();
 
+/* 날짜 색: 토요일 파랑, 일요일·공휴일 빨강. 공휴일이면 이름을 툴팁으로 단다 */
+function dayCls(d){ return window.KRHolidays ? window.KRHolidays.cls(d) : ''; }
+function dayTitle(d){ const n = window.KRHolidays && window.KRHolidays.name(d); return n ? ' title="' + n + '"' : ''; }
+function paintDay(el, d){
+  const c = dayCls(d), n = window.KRHolidays && window.KRHolidays.name(d);
+  if (c) el.classList.add(c);
+  if (n) el.title = n;
+}
+
 /* ── 오늘의 축일 ──────────────────── */
 function renderToday(){
   const kst = kstNow();
   const mm = String(kst.month+1).padStart(2,'0');
   const dd = String(kst.day).padStart(2,'0');
-  document.getElementById('todayDay').textContent = kst.day;
+  const dayEl = document.getElementById('todayDay');
+  dayEl.textContent = kst.day;
+  paintDay(dayEl, kst.date);
   document.getElementById('todayMon').textContent = (kst.month+1) + '월';
   const hits = SAINTS.filter(s => s.date === mm + '-' + dd);
   const namesEl = document.getElementById('todayNames');
@@ -315,7 +330,7 @@ function renderWeek(){
     const itemCls = 'week-item' + (i === 0 ? ' is-today' : '');
     const namesCls = 'week-names' + (hasHit ? '' : ' week-empty');
     html += '<div class="' + itemCls + '">' +
-      '<div class="week-date"><b>' + d.getDate() + '</b><span>' + days[d.getDay()] + '요일</span></div>' +
+      '<div class="week-date"' + dayTitle(d) + '><b class="' + dayCls(d) + '">' + d.getDate() + '</b><span class="' + dayCls(d) + '">' + days[d.getDay()] + '요일</span></div>' +
       '<div class="' + namesCls + '">' + esc(namesText) + '</div>' +
       (briefText ? '<div class="week-info">' + esc(briefText) + '</div>' : '') +
     '</div>';

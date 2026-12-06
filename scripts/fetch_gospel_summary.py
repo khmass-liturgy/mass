@@ -9,6 +9,12 @@ data/gospel_summary.json 으로 저장한다 (초기화면 매일미사 카드�
   ✠ 마태오가 전한 거룩한 복음입니다.  22,34-40
 이 글귀와 복음서 이름·장절만 가져오고, 복음 본문은 가져오지 않는다.
 
+영성체송도 함께 가져온다 (카드에서 복음 글귀 아래에 보여 준다).
+  <h4>영성체송<span class="float-right">&nbsp;요한 15,13</span></h4>   ← 제목과 성경 구절
+  ... 첫 번째 영성체송 ...
+  <span>&lt;또는&gt;</span> <h5><span>요한 13,35 참조</span></h5> ... 두 번째 영성체송 ...
+영성체송이 둘이면 '<또는>' 앞의 첫 번째 것만 쓴다.
+
 오늘부터 10일 앞까지 한꺼번에 받아 둔다. 워크플로가 3일에 한 번만 돌기 때문이고,
 토요일 오후에는 카드가 주일로 넘어가므로 미리 있어야 하기도 하다. 한 번 실패해도 다음 실행 때까지 남아 있게 하는 여유이기도 하다.
 
@@ -42,6 +48,9 @@ SUMMARY_RE = re.compile(r"<h4>\s*복음\s*</h4>\s*<span>(.*?)</span>", re.S)
 BOOK_RE = re.compile(r"✠\s*([^<]*?)(?:가|이)\s*전한\s*거룩한\s*복음")
 REF_RE = re.compile(r'✠[^<]*복음입니다\.?\s*<h5[^>]*>\s*<span>(.*?)</span>', re.S)
 TITLE_RE = re.compile(r"<h2[^>]*>\s*\[[^\]]*\]\s*([^<]+?)\s*</h2>")
+# 영성체송 제목(구절은 제목 안 span) ~ 다음 제목 전까지
+COMMUNION_RE = re.compile(r"<h4>\s*영성체송\s*(?:<span[^>]*>(.*?)</span>)?\s*</h4>(.*?)(?=<h4>|$)", re.S)
+OR_RE = re.compile(r"&lt;\s*또는\s*&gt;|<\s*또는\s*>")
 
 
 def clean(text: str) -> str:
@@ -63,6 +72,14 @@ def fetch_day(day) -> dict | None:
     entry = {"verse": verse}
     if book and ref:
         entry["ref"] = f"{clean(book.group(1))} 복음 {clean(ref.group(1))}"
+    cm = COMMUNION_RE.search(r.text)
+    if cm:
+        first = clean(OR_RE.split(cm.group(2))[0])   # 둘이면 첫 번째 영성체송만
+        if first:
+            entry["communion"] = first
+            cref = clean(cm.group(1) or "")
+            if cref:
+                entry["communion_ref"] = cref
     return entry
 
 

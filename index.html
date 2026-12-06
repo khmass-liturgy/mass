@@ -151,6 +151,10 @@
   .missa-title{font-family:'Noto Serif KR',serif;font-size:1.3rem;font-weight:700;color:#F5EFE3;margin-bottom:6px;line-height:1.4;}
   .missa-sub{font-size:.85rem;color:#C7B8D8;}
   .missa-sub-ref{white-space:nowrap;opacity:.8;font-size:.9em;}
+  /* 복음 글귀 아래 영성체송 */
+  .missa-comm{margin-top:5px;font-size:.8rem;line-height:1.55;opacity:.95;}
+  .missa-comm-label{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.02em;
+    border:1px solid currentColor;border-radius:9px;padding:0 6px;margin-right:2px;opacity:.85;vertical-align:1px;}
   .missa-special{margin-top:7px;font-size:.8rem;color:var(--gold-lt);font-weight:600;}
   /* 매일미사 카드 하단의 '오늘의 축일' — 카드 전체는 매일미사 사이트로 열리는
      링크이므로, <a> 를 겹쳐 넣을 수 없다. 이 자리만 클릭을 가로채 축일
@@ -4327,6 +4331,23 @@ window.MISSA_TARGET_DATE = (function(){
         ref.className = 'missa-sub-ref';
         ref.textContent = ' — ' + e.ref;
         sub.appendChild(ref);
+      }
+      // 복음 글귀 아래에 그날 영성체송(둘이면 첫 번째 것 — 수집 단계에서 골라 둔다)
+      if (e.communion) {
+        const cm = document.createElement('div');
+        cm.className = 'missa-sub missa-comm';
+        const label = document.createElement('span');
+        label.className = 'missa-comm-label';
+        label.textContent = '영성체송';
+        cm.appendChild(label);
+        cm.appendChild(document.createTextNode(' ' + e.communion));
+        if (e.communion_ref) {
+          const cref = document.createElement('span');
+          cref.className = 'missa-sub-ref';
+          cref.textContent = ' — ' + e.communion_ref;
+          cm.appendChild(cref);
+        }
+        sub.insertAdjacentElement('afterend', cm);
       }
     })
     .catch(function(){ /* 못 불러오면 원래 문구를 그대로 둔다 */ });

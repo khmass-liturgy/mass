@@ -77,9 +77,30 @@ window.Liturgy = (function () {
       { date: addDays(easter, 68), name: '예수 성심 대축일' },
       { date: addDays(advent1, -7), name: '그리스도 왕 대축일' } // 연중 제34주일
     ];
+    // 고정 날짜 대축일이 더 높은 전례일과 겹치면 전례 규범대로 옮긴다.
+    const palmSunday = addDays(easter, -7);
+    const ashWednesday = addDays(easter, -46);
+    const sacredHeart = addDays(easter, 68);
+    const same = (a, b) => a.getTime() === b.getTime();
+    const inRange = (d, from, to) => d.getTime() >= from.getTime() && d.getTime() <= to.getTime();
+    const lentSunday = (d) => d.getDay() === 0 && inRange(d, ashWednesday, addDays(palmSunday, -1));
+    function transfer(md, d) {
+      if (md === '03-25') {   // 주님 탄생 예고: 성주간·부활 팔일 안이면 부활 제2주일 다음 월요일, 사순 주일이면 월요일
+        if (inRange(d, palmSunday, addDays(easter, 7))) return addDays(easter, 8);
+        if (lentSunday(d)) return addDays(d, 1);
+      }
+      if (md === '03-19') {   // 성 요셉: 성주간 안이면 성지 주일 전 토요일, 사순 주일이면 월요일
+        if (inRange(d, palmSunday, addDays(easter, 7))) return addDays(palmSunday, -1);
+        if (lentSunday(d)) return addDays(d, 1);
+      }
+      if (md === '12-08' && d.getDay() === 0) return addDays(d, 1);   // 대림 주일 → 월요일
+      if (md === '06-24' && same(d, sacredHeart)) return addDays(d, -1);   // 예수 성심과 겹치면 하루 앞
+      return d;
+    }
     Object.keys(FIXED_SOLEMNITIES).forEach(function (k) {
       const p = k.split('-');
-      list.push({ date: ymd(year, parseInt(p[0], 10), parseInt(p[1], 10)), name: FIXED_SOLEMNITIES[k] });
+      const d = ymd(year, parseInt(p[0], 10), parseInt(p[1], 10));
+      list.push({ date: transfer(k, d), name: FIXED_SOLEMNITIES[k] });
     });
     list.sort((a, b) => a.date - b.date);
     return list;

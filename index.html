@@ -3804,16 +3804,17 @@ window.WeatherFx = (function(){
     var today = window.kstNow().date;   // 한국 날짜 기준
     var year = today.getFullYear();
     var DOW = ['주일','월','화','수','목','금','토'];
-    function fmt(d){ return (d.getMonth() + 1) + '월 ' + d.getDate() + '일 (' + DOW[d.getDay()] + ')'; }
+    // 해가 바뀐 날짜는 앞에 연도를 붙인다 (예: 2027년 1월 1일 (금))
+    function fmt(d){ return (d.getFullYear() === year ? '' : d.getFullYear() + '년 ') + (d.getMonth() + 1) + '월 ' + d.getDate() + '일 (' + DOW[d.getDay()] + ')'; }
 
-    // 올해 대축일 중 아직 지나지 않은 것. 올해 것이 모두 지나면 다음 해 전체를 보여 준다.
-    var thisYear = window.Liturgy.solemnitiesOf(year).filter(function(x){ return x.date.getTime() >= today.getTime(); });
-    var listYear = year;
-    var list = thisYear;
-    if (!list.length) {
-      listYear = year + 1;
-      list = window.Liturgy.solemnitiesOf(listYear);
-    }
+    // 오늘부터 3개월 뒤까지의 대축일 — 해가 바뀌어도 이어서 보여 준다.
+    // 3개월 안에 하나도 없으면 바로 다음 대축일 하나만 보여 준다.
+    var until = new Date(today.getFullYear(), today.getMonth() + 3, today.getDate());
+    var upcoming = window.Liturgy.solemnitiesOf(year).concat(window.Liturgy.solemnitiesOf(year + 1))
+      .filter(function(x){ return x.date.getTime() >= today.getTime(); })
+      .sort(function(a, b){ return a.date - b.date; });
+    var list = upcoming.filter(function(x){ return x.date.getTime() <= until.getTime(); });
+    if (!list.length) list = upcoming.slice(0, 1);
     if (!list.length) return;
 
     // 카드에는 바로 다음 대축일을 보여 준다.
@@ -3822,7 +3823,7 @@ window.WeatherFx = (function(){
     titleEl.textContent = next.name;
     if (dateEl) dateEl.textContent = fmt(next.date);
     if (badgeEl) badgeEl.textContent = diff === 0 ? '오늘' : 'D-' + diff;
-    if (eyebrowEl) eyebrowEl.textContent = '다가오는 대축일 · ' + listYear + '년';
+    if (eyebrowEl) eyebrowEl.textContent = '다가오는 대축일 · 3개월 안 ' + list.length + '개';
     var infoEl = document.getElementById('ddayInfo');
     if (infoEl) infoEl.textContent = SOLEMNITY_INFO[next.name] || '';
 
@@ -4134,10 +4135,13 @@ window.MISSA_TARGET_DATE = (function(){
   const FIXED_SOLEMNITIES = window.Liturgy.FIXED_SOLEMNITIES;
 
   let label = '', rank = '평일';
-  const key = mmdd(now);
+  // 고정 날짜 대축일은 옮겨진 날짜(성주간·사순 주일·대림 주일과 겹칠 때)를 따른다 — solemnitiesOf 가 정한 날짜만 쓴다.
+  const fixedToday = window.Liturgy.solemnitiesOf(year).filter(function(x){
+    return sameDate(now, x.date) && Object.keys(FIXED_SOLEMNITIES).some(function(k){ return FIXED_SOLEMNITIES[k] === x.name; });
+  })[0];
 
-  if (FIXED_SOLEMNITIES[key]) {
-    label = FIXED_SOLEMNITIES[key]; rank = '대축일';
+  if (fixedToday) {
+    label = fixedToday.name; rank = '대축일';
   } else if (sameDate(now, easter)) {
     label = '주님 부활 대축일'; rank = '대축일';
   } else if (sameDate(now, palmSunday)) {

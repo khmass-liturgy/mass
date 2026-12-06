@@ -2339,14 +2339,21 @@ window.WeatherFx = (function(){
               if (feast) { if (feast.url) card.href = feast.url; desc.textContent = feast.title; return; }
               items = items.filter(function(x){ return x.day == null; });
             }
-            // 성탄 시기: 축일에 맞춘 영상(feast·off = 그 축일로부터 며칠 앞뒤)은 그날 보여 주고, 다른 날에는 뺀다.
-            // 축일과 앞뒤 날이 겹치면 축일 당일 영상이 먼저다.
-            if (key === 'christmas' && items && window.Liturgy && window.Liturgy.holyFamily) {
-              var nowC = window.kstNow(), L = window.Liturgy;
+            // 성탄 시기·순교자 성월: 축일에 맞춘 영상(feast·off = 그 기준일로부터 며칠 앞뒤)은 그날 보여 주고,
+            // 다른 날에는 뺀다. 축일과 앞뒤 날이 겹치면 축일 당일 영상이 먼저다.
+            var nowC = window.kstNow(), F = null;
+            if (key === 'christmas' && window.Liturgy && window.Liturgy.holyFamily) {
+              var L = window.Liturgy;
               var cy = nowC.date.getMonth() === 11 ? nowC.date.getFullYear() : nowC.date.getFullYear() - 1;   // 성탄이 있는 해
               var ep = L.solemnitiesOf(cy + 1).filter(function(x){ return x.name === '주님 공현 대축일'; })[0];
-              var F = { christmas: new Date(cy, 11, 25), holyfamily: L.holyFamily(cy), marymother: new Date(cy + 1, 0, 1),
-                        epiphany: ep && ep.date, baptism: L.baptismOfLord(cy + 1) };
+              F = { christmas: new Date(cy, 11, 25), holyfamily: L.holyFamily(cy), marymother: new Date(cy + 1, 0, 1),
+                    epiphany: ep && ep.date, baptism: L.baptismOfLord(cy + 1) };
+            }
+            if (key === 'martyrs') {   // 9/1 순교자 성월 시작, 9/20 성 김대건 안드레아 사제와 성 정하상 바오로와 동료 순교자 대축일
+              var my = nowC.date.getFullYear();
+              F = { month: new Date(my, 8, 1), martyrs: new Date(my, 8, 20) };
+            }
+            if (F && items) {
               var hits = items.filter(function(x){
                 return x.feast && F[x.feast] && Math.round((nowC.date - F[x.feast]) / 86400000) === x.off;
               }).sort(function(a, b){ return Math.abs(a.off) - Math.abs(b.off); });

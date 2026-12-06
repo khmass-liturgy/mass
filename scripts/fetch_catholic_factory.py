@@ -168,6 +168,47 @@ EXTRA_CHRISTMAS = [
     ("sf-_G9Cv6Fc", "성탄절과 의무 축일의 의미 / cpbc 뉴스"),
     ("RrLW5-8wwkU", "[주님 성탄 대축일] 함께 오신 날 — 아기 예수님 생일 축하해요! (2분 노래) / 피앗스튜디오"),
 ]
+# 9월 순교자 성월 영상. 넷째 값이 있으면 그날에 맞춘 영상이다:
+# (기준일, 며칠 앞뒤) — month(9/1, 순교자 성월 시작) · martyrs(9/20, 한국 순교자 대축일).
+EXTRA_MARTYRS = [
+    ("pXSztZUJ994", "9월은 왜 순교자 성월일까? — 교리상식 / 아씨시TV", ('month', 0)),
+    ("XciieTGBxag", "도전! 가톨릭 퀴즈 — 내일은 한국 순교자 대축일, 퀴즈 풀고 미사 드리러 가자! / cpbc", ('martyrs', -1)),
+    ("n-X7_3CQsaU", "[대축일] 성 김대건 안드레아 사제와 성 정하상 바오로와 동료 순교자들 — 한국 최초의 사제 김대건 안드레아 (애니메이션) / 바오로 애니",
+     ('martyrs', 0)),
+    ("V55OjKUMZbU", "오늘날의 순교의 의미 — 한국 순교자 대축일, 오늘 다시 주님께 / cpbc", ('martyrs', 1)),
+    ("Ylq2bck2cTk", "[순교자 성월 묵상] 무명 순교자들을 기억하시나요? (이현수 신부) / 서울대교구 사목국"),
+    ("rdQdz70ocY4", "땀의 순교자 최양업 신부, 당신이 몰랐던 24가지 사실 / 미니다큐 가톨릭발전소"),
+    ("eFdZJBmHt0s", "한국의 순교 성인 — 가톨릭 영상 교리 31 / 한국천주교주교회의"),
+    ("QHEpu7FiaVc", "한국 천주교회 — 가톨릭 영상 교리 03 / 한국천주교주교회의"),
+    ("2gmlCAlbv80", "박해의 칼날 앞에서도 신앙을 증거한 한국교회 103위 성인 — 신앙선조들 이야기 ① / 가톨릭신문"),
+    ("bAVJSYrtq6E", "수백 년의 시간을 넘어 124위 순교 복자를 기억하다 — 신앙선조들 이야기 ② / 가톨릭신문"),
+    ("2a6c9ti79D4", "한국 최초의 사제, 김대건 안드레아 — 신앙선조들 이야기 ③ / 가톨릭신문"),
+    ("MX3U37-NeLM", "한국의 두 번째 사제, 최양업 토마스 — 신앙선조들 이야기 ④ / 가톨릭신문"),
+    ("VqyrXA9RPuk", "박해의 시대, 불꽃이 된 정하상 바오로 (3분 뮤지컬) / 피앗스튜디오"),
+    ("UgiV-gMXiWE", "열세 살 순교자, 성 유대철 베드로 (애니메이션) / 바오로 애니"),
+    ("bYUTQ_5ZH6c", "조선에서 가장 오래 선교한 성 다블뤼 안토니오 주교 — 피어라, 신앙의 꽃 / cpbc"),
+    ("Dcfz04NEcDk", "103위 성인 가운데 가장 높은 관직에 올랐던 성 남종삼 요한 — 피어라, 신앙의 꽃 / cpbc"),
+    ("fYfXUjpsDQk", "배교자에서 순교자로, 성 우세영 알렉시오 — 피어라, 신앙의 꽃 / cpbc"),
+    ("EK0mJNPSuL8", "열여덟 살에 순교한 성 조윤호 요셉 — 피어라, 신앙의 꽃 / cpbc"),
+    ("M_WU_e-w_VI", "여인의 몸으로 순교한 성녀 정정혜 엘리사벳 — 피어라, 신앙의 꽃 / cpbc"),
+    ("va-WBFRamNM", "김대건 신부의 아버지, 성 김제준 이냐시오 — 피어라, 신앙의 꽃 / cpbc"),
+    ("qPVz_5D8hIY", "자매 순교자, 성녀 김효임 골룸바와 성녀 김효주 아녜스 — 피어라, 신앙의 꽃 / cpbc"),
+    ("ny1gqCS079Q", "이 땅에 신앙의 씨앗을 뿌린 성 모방 신부와 성 샤스탕 신부 — 피어라, 신앙의 꽃 / cpbc"),
+    ("P3yydr4CCKQ", "목자를 구하려고 목숨 바친 양들 — 124위 순교열전 2회 / cpbc"),
+    ("9RiU0QlR5FI", "성 김대건 안드레아, 바티칸 성 베드로 대성당에 우뚝 서다 / 가톨릭신문"),
+    ("mKwAmN0dcOM", "김대건 신부님과 조선전도 / 가톨릭신문"),
+    ("b5lNNIlzGgo", "유흥식 라자로 대주교에게 물었습니다 — 저에게 김대건 신부님은? / cpbc"),
+    ("3MIl3u_WRLs", "103위 성인화, 36년 만에 완성되다 / cpbc 뉴스"),
+    ("i4A1Dnx16NU", "한국의 성지 — 서소문 성지 / cpbc"),
+    ("W68tS2z7658", "한국의 성지 — 새남터 성지 / cpbc"),
+    ("RycdNRiSprE", "한국의 성지 — 절두산 성지 / cpbc"),
+    ("QiKBxd7TNhA", "순교자가 누구게? 순교자들을 기억하는 날 — 말씀찐친 / 인천교구 청소년사목국"),
+    ("7f0It_dgniE", "순교자 성월 기도 — 한국 순교자들을 위한 기도 / 제이슨티비"),
+    ("8X3VIPS4j_I", "귀천 (순교자의 기도) — 생활성가 MV / 열일곱이다"),
+    ("KksAuWcMFNk", "차라리 — 정약종 아우구스티노의 순교 (순교자 성월 특송) / 야훼이레"),
+    ("6f8N2jwhgpo", "순교자 찬가 — 가톨릭 성가 283번 / Hymns Catholic"),
+    ("IqWEqFL2Haw", "병인 순교자 노래 — 가톨릭 성가 289번, 대전교구 사제들 깐또레스 / 천주교대전교구"),
+]
 
 
 def find_lockups(data, content_type: str) -> list:
@@ -236,7 +277,7 @@ def main() -> int:
     for it in items:
         groups[it["group"]].append({"title": it["title"], "videoId": it["videoId"], "url": it["url"]})
     for key, extra in (("advent", EXTRA_ADVENT), ("lent", EXTRA_LENT), ("christmas", EXTRA_CHRISTMAS),
-                       ("easter", EXTRA_EASTER)):
+                       ("easter", EXTRA_EASTER), ("martyrs", EXTRA_MARTYRS)):
         have = {it["videoId"] for it in groups[key]}
         for vid, title, *more in extra:
             if vid not in have:
@@ -244,7 +285,7 @@ def main() -> int:
                 if more and isinstance(more[0], int):
                     item["day"] = more[0]   # 부활 대축일로부터 며칠째에 보여 줄 영상
                 elif more and isinstance(more[0], tuple):
-                    item["feast"], item["off"] = more[0]   # 성탄 시기 축일과 며칠 앞뒤
+                    item["feast"], item["off"] = more[0]   # 기준 축일(성탄 시기·순교자 성월)과 며칠 앞뒤
                 groups[key].append(item)
 
     data = {

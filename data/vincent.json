@@ -1,9 +1,15 @@
 {
-  "updated": "2026-12-06 11:19",
+  "updated": "2026-12-07 02:51",
   "channelId": "UC-0yMi0sXeG2HYmKCzwM7sQ",
   "channelUrl": "https://www.youtube.com/channel/UC-0yMi0sXeG2HYmKCzwM7sQ",
   "count": 10,
   "videos": [
+    {
+      "videoId": "1bpDKifxJ2k",
+      "date": "2026-12-07",
+      "title": "월요일 성 암브로시오 주교 학자 기념일",
+      "url": "https://www.youtube.com/watch?v=1bpDKifxJ2k"
+    },
     {
       "videoId": "ivNK7mDFtA0",
       "date": "2026-12-06",
@@ -57,12 +63,6 @@
       "date": "2026-11-28",
       "title": "연중 제34주간 토요일",
       "url": "https://www.youtube.com/watch?v=wbm3yrm6kkE"
-    },
-    {
-      "videoId": "PF0cJWKuhLQ",
-      "date": "2026-11-27",
-      "title": "연중 제34주간 금요일",
-      "url": "https://www.youtube.com/watch?v=PF0cJWKuhLQ"
     }
   ]
 }

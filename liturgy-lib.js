@@ -123,6 +123,15 @@ window.Liturgy = (function () {
     return (e.getDate() === 7 || e.getDate() === 8) ? addDays(e, 1) : addDays(e, 7);
   }
 
+  /* 예수, 마리아, 요셉의 성가정 축일: 성탄 팔일 축제 안의 주일(12/26~31), 그 사이에 주일이 없으면(성탄이 주일) 12/30 */
+  function holyFamily(year) {
+    for (let d = 26; d <= 31; d++) {
+      const x = ymd(year, 12, d);
+      if (x.getDay() === 0) return x;
+    }
+    return ymd(year, 12, 30);
+  }
+
   /* 해당 연도에 시작하는 시기들의 시작일 목록 (날짜순) */
   function seasonStartsOf(year) {
     const easter = computeEaster(year);
@@ -180,6 +189,8 @@ window.Liturgy = (function () {
     computeEaster: computeEaster,
     FIXED_SOLEMNITIES: FIXED_SOLEMNITIES,
     solemnitiesOf: solemnitiesOf,
+    baptismOfLord: baptismOfLord,
+    holyFamily: holyFamily,
     seasonAt: seasonAt,
     nextSeasonAfter: nextSeasonAfter
   };

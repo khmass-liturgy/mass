@@ -2309,7 +2309,7 @@ window.WeatherFx = (function(){
           if (window.Liturgy) {
             var season = window.Liturgy.seasonAt(now.date);
             if (season && season.key === 'triduum') return 'lent';   // 파스카 성삼일에도 사순 영상
-            if (season && (season.key === 'lent' || season.key === 'advent' || season.key === 'easter')) return season.key;
+            if (season && ['lent', 'advent', 'christmas', 'easter'].indexOf(season.key) >= 0) return season.key;
           }
           return 'general';
         }
@@ -2338,6 +2338,20 @@ window.WeatherFx = (function(){
               var feast = items.filter(function(x){ return x.day === off; })[0];
               if (feast) { if (feast.url) card.href = feast.url; desc.textContent = feast.title; return; }
               items = items.filter(function(x){ return x.day == null; });
+            }
+            // 성탄 시기: 축일에 맞춘 영상(feast·off = 그 축일로부터 며칠 앞뒤)은 그날 보여 주고, 다른 날에는 뺀다.
+            // 축일과 앞뒤 날이 겹치면 축일 당일 영상이 먼저다.
+            if (key === 'christmas' && items && window.Liturgy && window.Liturgy.holyFamily) {
+              var nowC = window.kstNow(), L = window.Liturgy;
+              var cy = nowC.date.getMonth() === 11 ? nowC.date.getFullYear() : nowC.date.getFullYear() - 1;   // 성탄이 있는 해
+              var ep = L.solemnitiesOf(cy + 1).filter(function(x){ return x.name === '주님 공현 대축일'; })[0];
+              var F = { christmas: new Date(cy, 11, 25), holyfamily: L.holyFamily(cy), marymother: new Date(cy + 1, 0, 1),
+                        epiphany: ep && ep.date, baptism: L.baptismOfLord(cy + 1) };
+              var hits = items.filter(function(x){
+                return x.feast && F[x.feast] && Math.round((nowC.date - F[x.feast]) / 86400000) === x.off;
+              }).sort(function(a, b){ return Math.abs(a.off) - Math.abs(b.off); });
+              if (hits.length) { if (hits[0].url) card.href = hits[0].url; desc.textContent = hits[0].title; return; }
+              items = items.filter(function(x){ return !x.feast; });
             }
             // 십자가의 길 14처는 금요일에 차례로 보여 주므로, 다른 날에는 한 처씩 따로 나오지 않게 뺀다.
             if (key === 'lent' && items && st && st.ids) {

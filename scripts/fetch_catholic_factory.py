@@ -139,6 +139,35 @@ EXTRA_EASTER = [
     ("DXEPRq-ZiZU", "성령 강림 대축일 — 성령칠은의 의미 / 가톨릭신문", 47),
     ("F74MCeELXac", "부활 시기와 부활의 표징 — 교리상식 / 아씨시TV"),
 ]
+# 성탄 시기 영상 (12/25 ~ 주님 세례 축일). 넷째 값이 있으면 그 축일에 맞춘 영상이다:
+# (축일, 며칠 앞뒤) — christmas(12/25) · holyfamily(성가정) · marymother(1/1) · epiphany(주님 공현, 한국은 1/2~8 주일) · baptism(주님 세례).
+EXTRA_CHRISTMAS = [
+    ("ND6J88-7HDY", "성탄의 의미와 유래 / cpbc 뉴스", ('christmas', 0)),
+    ("e0-2Zp0WeGs", "미켈란젤로의 「성가정」 — 예수, 마리아, 요셉의 성가정 축일 / 가톨릭튜브", ('holyfamily', 0)),
+    ("g7OEVsW33-k", "천주의 성모 마리아 대축일과 한국 교회 / cpbc 뉴스", ('marymother', 0)),
+    ("ODdcFjlbf74", "동방박사는 누구일까요? — 교리상식 / 아씨시TV", ('epiphany', -2)),
+    ("cu-aA1YWKNs", "동방박사: The Magi — 황금, 유향, 몰약의 의미 (3분 뮤지컬) / 피앗스튜디오", ('epiphany', -1)),
+    ("cFS_PVYvWm4", "주님 공현 대축일의 유래와 의미 / cpbc 뉴스", ('epiphany', 0)),
+    ("gyybtno9-F0", "주님 공현 대축일 — 교리상식 / 아씨시TV", ('epiphany', 1)),
+    ("dxfyFJXXdsc", "죄 없으신 예수님께서 세례를 받으신 이유는? 주님 세례 축일 / 가톨릭신문", ('baptism', -2)),
+    ("KSbQwjExMCw", "주님 세례 축일 — 교리상식 / 아씨시TV", ('baptism', -1)),
+    ("sdkN7Hjqajg", "주님 세례 축일과 세례성사 / cpbc 뉴스", ('baptism', 0)),
+    ("VdAesmrkkG0", "크리스마스 구유 이야기 — 그레치오에서 시작된 성탄 구유의 유래와 참된 의미 / 미니다큐 가톨릭발전소"),
+    ("ddvuhrFE6Ds", "[크리스마스 특집] 헨델의 「메시아」 숨은 이야기 / 미니다큐 가톨릭발전소"),
+    ("NCDe2Ut-bPY", "「고요한 밤 거룩한 밤」 노래의 탄생 비화 / 미니다큐 가톨릭발전소"),
+    ("-igtaORLO7w", "[크리스마스 특집] 오드리 헵번이 크리스마스이브에 아들에게 들려준 이야기 / 미니다큐 가톨릭발전소"),
+    ("Z3j-M1UVN3g", "예수 성탄 대축일 — 교리상식 / 아씨시TV"),
+    ("NUd1rOtzkg4", "성탄 시기 전례 — 교리상식 / 아씨시TV"),
+    ("YPQfSZIO44M", "성탄 시기 전례 안내 / 가톨릭신문"),
+    ("5WwqM2jCw-o", "성탄 시기에 관한 A to Z 궁금증 / cpbc 뉴스"),
+    ("NNgWsHE9TZ8", "성탄 구유는 왜 만드는 건가요? — 가톨릭은 상식이지! / cpbc"),
+    ("RWNZ6CYr0jk", "'놀라운 표징' — 성탄 구유 안에 담긴 진짜 메시지 / cpbc 뉴스"),
+    ("3SZsg1T5Nqo", "[프란치스칸 ABC] 성탄 구유 이야기 / 작은형제회"),
+    ("qiM5jLksrmQ", "이미 오신 예수님을 왜 또 기다릴까? 성탄의 기념과 재림의 희망 — 가톨릭은 상식이지! / cpbc"),
+    ("c9eD9mtna3k", "부활과 성탄 때만 팔일 축제를 지내는 이유 — 가톨릭은 상식이지! / cpbc"),
+    ("sf-_G9Cv6Fc", "성탄절과 의무 축일의 의미 / cpbc 뉴스"),
+    ("RrLW5-8wwkU", "[주님 성탄 대축일] 함께 오신 날 — 아기 예수님 생일 축하해요! (2분 노래) / 피앗스튜디오"),
+]
 
 
 def find_lockups(data, content_type: str) -> list:
@@ -203,16 +232,19 @@ def main() -> int:
         print("catholic_factory fetch/parse failed:", e, file=sys.stderr)
         return 1
 
-    groups = {"martyrs": [], "lent": [], "advent": [], "easter": [], "general": []}
+    groups = {"martyrs": [], "lent": [], "advent": [], "christmas": [], "easter": [], "general": []}
     for it in items:
         groups[it["group"]].append({"title": it["title"], "videoId": it["videoId"], "url": it["url"]})
-    for key, extra in (("advent", EXTRA_ADVENT), ("lent", EXTRA_LENT), ("easter", EXTRA_EASTER)):
+    for key, extra in (("advent", EXTRA_ADVENT), ("lent", EXTRA_LENT), ("christmas", EXTRA_CHRISTMAS),
+                       ("easter", EXTRA_EASTER)):
         have = {it["videoId"] for it in groups[key]}
-        for vid, title, *day in extra:
+        for vid, title, *more in extra:
             if vid not in have:
                 item = {"title": title, "videoId": vid, "url": f"https://www.youtube.com/watch?v={vid}"}
-                if day:
-                    item["day"] = day[0]   # 부활 대축일로부터 며칠째에 보여 줄 영상
+                if more and isinstance(more[0], int):
+                    item["day"] = more[0]   # 부활 대축일로부터 며칠째에 보여 줄 영상
+                elif more and isinstance(more[0], tuple):
+                    item["feast"], item["off"] = more[0]   # 성탄 시기 축일과 며칠 앞뒤
                 groups[key].append(item)
 
     data = {
@@ -231,7 +263,7 @@ def main() -> int:
         f.write("\n")
 
     print("saved:", OUT)
-    for key in ("martyrs", "lent", "advent", "easter", "general"):
+    for key in ("martyrs", "lent", "advent", "christmas", "easter", "general"):
         print(f"  {key}: {len(groups[key])}개")
     return 0
 

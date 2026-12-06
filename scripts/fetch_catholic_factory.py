@@ -70,6 +70,39 @@ EXTRA_ADVENT = [
     ("UopvDiAITsU", "대림 시기 묵상 1주차 — 집에서, 직장에서 묵상하는 나만의 성탄 / 가톨릭북"),
     ("I3V-rAqfNm8", "대림 시기 묵상 4주차 — 집에서, 직장에서 묵상하는 나만의 성탄 / 가톨릭북"),
 ]
+# 사순 시기 영상도 재생목록에 1편뿐이라 대림과 같은 방법으로 더한다.
+EXTRA_LENT = [
+    ("btHyXhgtmKA", "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제1처. 예수님께서 사형 선고 받으심을 묵상합시다 / 서울대교구 사목국"),
+    ("NTdldLachFA", "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제2처. 예수님께서 십자가 지심을 묵상합시다 / 서울대교구 사목국"),
+    ("CwoyhFWrL78", "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제3처. 예수님께서 기력이 떨어져 넘어지심을 묵상합시다 / 서울대교구 사목국"),
+    ("_DlmJr9ILLU", "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제4처. 예수님께서 성모님을 만나심을 묵상합시다 / 서울대교구 사목국"),
+    ("sDs7dcdHR1Q", "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제5처. 시몬이 예수님을 도와 십자가 짐을 묵상합시다 / 서울대교구 사목국"),
+    ("tgtMYW52stY", "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제6처. 베로니카, 수건으로 예수님의 얼굴을 닦아드림을 묵상합시다 / 서울대교구 사목국"),
+    ("1ZkQEFei05A", "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제7처. 기력이 다하신 예수님께서 두 번째 넘어지심을 묵상합시다 / 서울대교구 사목국"),
+    ("DrrGWKdwOpc", "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제8처. 예수님께서 예루살렘 부인들을 위로하심을 묵상합시다 / 서울대교구 사목국"),
+    ("8Su9DS_YGyU", "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제9처. 예수님께서 세 번째 넘어지심을 묵상합시다 / 서울대교구 사목국"),
+    ("aNrX4z5lA3o", "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제10처. 예수님께서 옷 벗김 당하심을 묵상합시다 / 서울대교구 사목국"),
+    ("Z_HGGylUSVo", "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제11처. 예수님께서 십자가에 못박히심을 묵상합시다 / 서울대교구 사목국"),
+    ("QuiRP9B-OlQ", "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제12처. 예수님께서 십자가 위에서 돌아가심을 묵상합시다 / 서울대교구 사목국"),
+    ("RPDIWRmDljQ", "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제13처. 제자들이 예수님 시신을 십자가에서 내림을 묵상합시다 / 서울대교구 사목국"),
+    ("z1idV3rPePo", "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제14처. 예수님께서 무덤에 묻히심을 묵상합시다 / 서울대교구 사목국"),
+    ("HOwTGl5ynoI", "[사순시기 묵상] 칠극 1. 교만을 이기는 겸손 — 마음의 일곱 가지 병을 치유하는 방법 / 서울대교구 사목국"),
+    ("2LGYWXKRerw", "[사순시기 묵상] '사랑'에 관한 50가지 질문 — 코린토1서 13장 / 서울대교구 사목국"),
+    ("5QxwTvWk94s", "재의 수요일 — 먼지에서 숨으로 (3분 뮤지컬) / 피앗스튜디오"),
+    ("3X5Aty3y9oE", "광야의 유혹, 지금 당신에게 던지는 주님의 질문 — 사순 묵상 3분 뮤지컬 / 피앗스튜디오"),
+    ("Rn2wYibxa10", "거룩한 변모 — 지금 당신에게 필요한 변화의 시간 (사순 묵상 3분 뮤지컬) / 피앗스튜디오"),
+    ("CAJWgroCUd4", "어둠 속의 빛, 구원의 노래 — 사순 묵상 3분 뮤지컬 / 피앗스튜디오"),
+    ("UBl4053s4Hk", "나는 부활이요 생명이다 — 라자로의 부활 (사순 묵상 3분 뮤지컬) / 피앗스튜디오"),
+    ("TukNAdA8EGI", "'사순' 말이 좀 어렵죠? 사순의 뜻과 사순 시기의 의미 (김덕재 안드레아 신부) / cpbc"),
+    ("KbAlJWnzmiM", "사순 시기는 왜 40일인가요? — 가톨릭은 상식이지! / cpbc"),
+    ("qCi85USFUUg", "왜 사순 시기에는 대영광송, 알렐루야를 안 하나요? — 가톨릭은 상식이지! / cpbc"),
+    ("OTyufAGXr2g", "사순 시기와 부활 대축일은 왜 매년 바뀌나요? — 가톨릭은 상식이지! / cpbc"),
+    ("WzvNKYxsSpY", "성주간은 어떤 시기인가요? — 가톨릭은 상식이지! / cpbc"),
+    ("NuGV3QPU6nQ", "사순 시기를 여는 재의 수요일 — 재의 의미는? / cpbc 뉴스"),
+    ("DuGv1SeEfzs", "사순 시기에는 왜 단식을 하나요? / cpbc 뉴스"),
+    ("DCzrRzrRxWQ", "사순특강 '나에게 돌아오너라' — 재의 수요일 (김재덕 베드로 신부) / 가톨릭신문"),
+    ("wuBo3WVJUBc", "사순 묵상 — 우리 마음 어떻게 비울 수 있나요? (박재찬 신부, 왜관수도원) / 가톨릭신문"),
+]
 
 
 def find_lockups(data, content_type: str) -> list:
@@ -137,11 +170,12 @@ def main() -> int:
     groups = {"martyrs": [], "lent": [], "advent": [], "general": []}
     for it in items:
         groups[it["group"]].append({"title": it["title"], "videoId": it["videoId"], "url": it["url"]})
-    have = {it["videoId"] for it in groups["advent"]}
-    for vid, title in EXTRA_ADVENT:
-        if vid not in have:
-            groups["advent"].append({"title": title, "videoId": vid,
-                                     "url": f"https://www.youtube.com/watch?v={vid}"})
+    for key, extra in (("advent", EXTRA_ADVENT), ("lent", EXTRA_LENT)):
+        have = {it["videoId"] for it in groups[key]}
+        for vid, title in extra:
+            if vid not in have:
+                groups[key].append({"title": title, "videoId": vid,
+                                    "url": f"https://www.youtube.com/watch?v={vid}"})
 
     data = {
         "updated": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),

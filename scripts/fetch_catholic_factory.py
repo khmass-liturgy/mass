@@ -70,6 +70,13 @@ EXTRA_ADVENT = [
     ("UopvDiAITsU", "대림 시기 묵상 1주차 — 집에서, 직장에서 묵상하는 나만의 성탄 / 가톨릭북"),
     ("I3V-rAqfNm8", "대림 시기 묵상 4주차 — 집에서, 직장에서 묵상하는 나만의 성탄 / 가톨릭북"),
 ]
+# 사순 금요일에 1처부터 14처까지 차례로 이어 보는 '예수님과 함께 걷는 십자가의 길' (서울대교구 사목국).
+# 사목국 재생목록은 처 순서가 섞여 있어, 순서대로 이어지도록 영상 id 를 1처부터 적는다.
+STATIONS_OF_CROSS = [
+    "btHyXhgtmKA", "NTdldLachFA", "CwoyhFWrL78", "_DlmJr9ILLU", "sDs7dcdHR1Q", "tgtMYW52stY", "1ZkQEFei05A",
+    "DrrGWKdwOpc", "8Su9DS_YGyU", "aNrX4z5lA3o", "Z_HGGylUSVo", "QuiRP9B-OlQ", "RPDIWRmDljQ", "z1idV3rPePo",
+]
+
 # 사순 시기 영상도 재생목록에 1편뿐이라 대림과 같은 방법으로 더한다.
 EXTRA_LENT = [
     ("btHyXhgtmKA", "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제1처. 예수님께서 사형 선고 받으심을 묵상합시다 / 서울대교구 사목국"),
@@ -182,6 +189,9 @@ def main() -> int:
         "source": PLAYLIST_URL,
         "count": len(items),
         "groups": groups,
+        # 사순 금요일 십자가의 길 — 화면이 이 순서로 이어 보기 주소(watch_videos)를 만든다.
+        "stations": {"title": "예수님과 함께 걷는 십자가의 길", "by": "서울대교구 사목국",
+                     "ids": STATIONS_OF_CROSS},
     }
 
     OUT.parent.mkdir(parents=True, exist_ok=True)

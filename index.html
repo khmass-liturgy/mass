@@ -2314,7 +2314,22 @@ window.WeatherFx = (function(){
           .then(function(r){ return r.json(); })
           .then(function(d){
             var groups = (d && d.groups) ? d.groups : {};
-            var items = groups[currentGroupKey()];
+            var key = currentGroupKey();
+            // 사순 시기(성삼일 포함)의 금요일에는 십자가의 길 1처부터 14처까지를 차례로 이어 보기로 연결한다.
+            // watch_videos 주소는 적은 순서대로 이어지는 임시 재생목록을 만들어 준다.
+            var st = d && d.stations;
+            if (key === 'lent' && window.kstNow().dow === 5 && st && st.ids && st.ids.length) {
+              card.href = 'https://www.youtube.com/watch_videos?video_ids=' + st.ids.join(',');
+              var lit = window.Liturgy && window.Liturgy.seasonAt(window.kstNow().date);
+              desc.textContent = '✝️ ' + (lit && lit.key === 'triduum' ? '주님 수난 성금요일 · ' : '사순 금요일 · ')
+                + (st.title || '십자가의 길') + ' — 1처부터 ' + st.ids.length + '처까지 차례로 이어 보기 (' + (st.by || '') + ')';
+              return;
+            }
+            var items = groups[key];
+            // 십자가의 길 14처는 금요일에 차례로 보여 주므로, 다른 날에는 한 처씩 따로 나오지 않게 뺀다.
+            if (key === 'lent' && items && st && st.ids) {
+              items = items.filter(function(x){ return st.ids.indexOf(x.videoId) < 0; });
+            }
             if (!items || !items.length) items = groups.general || [];
             if (!items.length) return;
             var it = items[pickIndex(kstDayNumber(), items.length)];

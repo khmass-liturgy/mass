@@ -2305,7 +2305,7 @@ window.WeatherFx = (function(){
           if (window.Liturgy) {
             var season = window.Liturgy.seasonAt(now.date);
             if (season && season.key === 'triduum') return 'lent';   // 파스카 성삼일에도 사순 영상
-            if (season && (season.key === 'lent' || season.key === 'advent')) return season.key;
+            if (season && (season.key === 'lent' || season.key === 'advent' || season.key === 'easter')) return season.key;
           }
           return 'general';
         }
@@ -2326,6 +2326,15 @@ window.WeatherFx = (function(){
               return;
             }
             var items = groups[key];
+            // 부활 시기: 축일에 맞춘 영상(day = 부활 대축일로부터 며칠째)은 그날 보여 주고, 다른 날에는 뺀다.
+            if (key === 'easter' && items && window.Liturgy && window.Liturgy.computeEaster) {
+              var now = window.kstNow();
+              var e0 = window.Liturgy.computeEaster(now.date.getFullYear());
+              var off = Math.round((now.date - e0) / 86400000);
+              var feast = items.filter(function(x){ return x.day === off; })[0];
+              if (feast) { if (feast.url) card.href = feast.url; desc.textContent = feast.title; return; }
+              items = items.filter(function(x){ return x.day == null; });
+            }
             // 십자가의 길 14처는 금요일에 차례로 보여 주므로, 다른 날에는 한 처씩 따로 나오지 않게 뺀다.
             if (key === 'lent' && items && st && st.ids) {
               items = items.filter(function(x){ return st.ids.indexOf(x.videoId) < 0; });

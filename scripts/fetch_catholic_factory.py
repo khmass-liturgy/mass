@@ -110,6 +110,35 @@ EXTRA_LENT = [
     ("DCzrRzrRxWQ", "사순특강 '나에게 돌아오너라' — 재의 수요일 (김재덕 베드로 신부) / 가톨릭신문"),
     ("wuBo3WVJUBc", "사순 묵상 — 우리 마음 어떻게 비울 수 있나요? (박재찬 신부, 왜관수도원) / 가톨릭신문"),
 ]
+# 부활 시기 영상 — 재생목록에는 부활 시기 표시가 붙은 영상이 없어 같은 방법으로 모은다 (대축일 미사 중계·그해 강론 제외).
+# 셋째 값이 있으면 그 축일에 맞춘 영상이다: 부활 대축일로부터 며칠째(0 = 부활 대축일, 7 = 자비 주일,
+# 21 = 착한 목자 주일, 42 = 주님 승천 대축일(한국), 49 = 성령 강림 대축일)에 보여 주고, 다른 날에는 빼 둔다.
+EXTRA_EASTER = [
+    ("qiaGFMVDhCE", "주님 부활 대축일 날짜 계산법 — 부활절 날짜에 담긴 뒷이야기 / 미니다큐 가톨릭발전소"),
+    ("W5pyaQmWQO4", "[주님 부활 대축일 특집] 알아두면 쓸데없는 '세계의 부활절 풍습' / 미니다큐 가톨릭발전소"),
+    ("dsJbzr1Hdyc", "부활의 첫 증인 — 사도들의 사도, 성녀 마리아 막달레나 / 미니다큐 가톨릭발전소"),
+    ("MyYLF69BR58", "예수 부활하셨도다 (Christus Resurrexit!) — 부활 3분 뮤지컬 / 피앗스튜디오"),
+    ("xEgqJCFE0pM", "함께 걸어가자 (엠마오 가는 길) — 3분 뮤지컬 / 피앗스튜디오"),
+    ("WG8mqJeQC6c", "부활 시기는 며칠 동안 이어지나요? — 가톨릭은 상식이지! / cpbc"),
+    ("c9eD9mtna3k", "부활과 성탄 때만 팔일 축제를 지내는 이유 — 가톨릭은 상식이지! / cpbc", 3),
+    ("0wXTSDOhnqA", "부활 시기에 제1독서로 신약성경을 읽는 이유 — 가톨릭은 상식이지! / cpbc"),
+    ("UFgGjf_V3hY", "예수님의 아마포는 왜 부활의 상징이 되었나요? — 가톨릭은 상식이지! / cpbc"),
+    ("5Nv__TXK9UA", "성령 강림 대축일은 어떤 날인가요? — 가톨릭은 상식이지! / cpbc", 48),
+    ("7QJk2vKS0j0", "빛의 예식? 부활초 축복? 부활 성야를 쉽게 알려 드립니다 (김덕재 안드레아 신부) / cpbc", 1),
+    ("bOF3mVwsTZI", "부활 시기 우리의 영성 — 오늘 다시 주님께 / cpbc"),
+    ("aOByPSa9HJw", "주님이 함께하신다는 의미는? 주님 승천 대축일 — 오늘 다시 주님께 / cpbc", 42),
+    ("q4tknZLl554", "하느님의 성령과 사랑 그리고 은총 — 성령 강림 대축일, 오늘 다시 주님께 / cpbc", 49),
+    ("MHcKbxYqQLk", "기쁨의 축제 '부활 시기' 전례 — 제대로 알고 즐기기 / cpbc 뉴스"),
+    ("I9Rwd8kuabo", "부활의 상징물에 담긴 의미는? / cpbc 뉴스"),
+    ("jD7GC7_N1ZE", "'하느님의 자비 주일'의 의미는? / cpbc 뉴스", 6),
+    ("APz8fZeAv6E", "주님 승천 대축일과 성령 강림 대축일은 어떤 축일인가요? / cpbc 뉴스", 41),
+    ("SujfZdAq8AU", "부활 시기 묵상 — 기억: 예수님께서 해 주신 말씀 (명형진 신부) / 가톨릭신문"),
+    ("fyCMZypDk-U", "주님 부활 대축일 — 우리는 왜 신앙생활을 하는가 (신은근 바오로 신부) / 가톨릭신문", 0),
+    ("hficsJ0udZs", "부활 제2주일 — 저의 주님, 저의 하느님! 토마스 사도와 하느님의 자비 (신은근 바오로 신부) / 가톨릭신문", 7),
+    ("7UmrUlqQzCM", "부활 제4주일 — 양들은 그를 따른다 (신은근 바오로 신부) / 가톨릭신문", 21),
+    ("DXEPRq-ZiZU", "성령 강림 대축일 — 성령칠은의 의미 / 가톨릭신문", 47),
+    ("F74MCeELXac", "부활 시기와 부활의 표징 — 교리상식 / 아씨시TV"),
+]
 
 
 def find_lockups(data, content_type: str) -> list:
@@ -174,15 +203,17 @@ def main() -> int:
         print("catholic_factory fetch/parse failed:", e, file=sys.stderr)
         return 1
 
-    groups = {"martyrs": [], "lent": [], "advent": [], "general": []}
+    groups = {"martyrs": [], "lent": [], "advent": [], "easter": [], "general": []}
     for it in items:
         groups[it["group"]].append({"title": it["title"], "videoId": it["videoId"], "url": it["url"]})
-    for key, extra in (("advent", EXTRA_ADVENT), ("lent", EXTRA_LENT)):
+    for key, extra in (("advent", EXTRA_ADVENT), ("lent", EXTRA_LENT), ("easter", EXTRA_EASTER)):
         have = {it["videoId"] for it in groups[key]}
-        for vid, title in extra:
+        for vid, title, *day in extra:
             if vid not in have:
-                groups[key].append({"title": title, "videoId": vid,
-                                    "url": f"https://www.youtube.com/watch?v={vid}"})
+                item = {"title": title, "videoId": vid, "url": f"https://www.youtube.com/watch?v={vid}"}
+                if day:
+                    item["day"] = day[0]   # 부활 대축일로부터 며칠째에 보여 줄 영상
+                groups[key].append(item)
 
     data = {
         "updated": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
@@ -200,7 +231,7 @@ def main() -> int:
         f.write("\n")
 
     print("saved:", OUT)
-    for key in ("martyrs", "lent", "advent", "general"):
+    for key in ("martyrs", "lent", "advent", "easter", "general"):
         print(f"  {key}: {len(groups[key])}개")
     return 0
 

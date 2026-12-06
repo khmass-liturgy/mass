@@ -408,6 +408,15 @@
   .dday-body{min-width:0;}
   .dday-card .wyd-title{font-size:1rem;line-height:1.35;margin:0;}
   .dday-date{margin-top:6px;font-size:.78rem;color:var(--gold-lt);}
+  /* 날짜 색: 토요일 파랑, 일요일·공휴일 빨강 (kr-holidays.js 의 KRHolidays) */
+  .d-sat{color:#1F5FD0;}
+  .d-hol{color:#D3302F;}
+  /* 어두운 바탕(머리말, 디데이 카드의 날짜 줄)에서는 밝은 색으로 */
+  .header-date .d-sat,.dday-date .d-sat{color:#9CCBFF;}
+  .header-date .d-hol,.dday-date .d-hol{color:#FF9C98;}
+  /* 매일미사 날짜 상자는 계절 색 그라데이션이라 더 짙은 색으로 */
+  .missa-date-box .d-sat{color:#0B3FA8;}
+  .missa-date-box .d-hol{color:#B3141B;}
   .dday-info{margin-top:8px;padding-right:22px;font-size:.8rem;line-height:1.55;color:rgba(255,248,235,.88);word-break:keep-all;}
   .dday-info:empty{display:none;}
   .dday-row-info{display:block;margin-top:2px;font-size:.76rem;font-weight:400;line-height:1.5;color:var(--muted,#6B7A8C);word-break:keep-all;}
@@ -1316,6 +1325,7 @@ window.WeatherFx = (function(){
 <!-- kstNow / Liturgy / SolarTerms 는 liturgy-lib.js 로 옮겨 liturgy 프로젝트와 함께 쓴다.
      (주의: 같은 함수가 feastday.html 에는 아직 인라인으로 남아있다 — 고칠 때 함께 확인) -->
 <script src="liturgy-lib.js"></script>
+<script src="kr-holidays.js"></script>
 <script>
 // 절기에 따라 계절 테마를 정한다(봄·여름·겨울은 html 에 클래스를 붙이고, 가을은 기본이라 붙이지 않는다).
 //   입춘~입하 전 봄 / 입하~입추 전 여름 / 입추~입동 전 가을 / 입동~입춘 전 겨울
@@ -3866,7 +3876,10 @@ window.WeatherFx = (function(){
     var next = list[0];
     var diff = Math.round((next.date - today) / 86400000);
     titleEl.textContent = next.name;
-    if (dateEl) dateEl.textContent = fmt(next.date);
+    var KR = window.KRHolidays;
+    // 날짜 글자에 요일 색(토 파랑, 일·공휴일 빨강)을 입힌다
+    function when(d){ return KR ? KR.wrap(d, fmt(d)) : fmt(d); }
+    if (dateEl) dateEl.innerHTML = when(next.date);
     if (badgeEl) badgeEl.textContent = diff === 0 ? '오늘' : 'D-' + diff;
     if (eyebrowEl) eyebrowEl.textContent = '다가오는 대축일 · 3개월 안 ' + list.length + '개';
     var infoEl = document.getElementById('ddayInfo');
@@ -3880,7 +3893,7 @@ window.WeatherFx = (function(){
         var ymd = x.date.getFullYear() + ('0' + (x.date.getMonth() + 1)).slice(-2) + ('0' + x.date.getDate()).slice(-2);
         return '<a class="' + cls + '" href="https://missa.cbck.or.kr/DailyMissa/' + ymd + '" target="_blank" rel="noopener"'
           + ' title="' + x.name + ' 매일미사 보기">'
-          + '<span class="dday-when">' + fmt(x.date) + '</span><span class="dday-row-main">' + x.name
+          + '<span class="dday-when">' + when(x.date) + '</span><span class="dday-row-main">' + x.name
           + (info ? '<span class="dday-row-info">' + info + '</span>' : '') + '</span>'
           + '<span class="dday-row-go">미사 →</span></a>';
       }).join('');
@@ -3932,7 +3945,10 @@ window.WeatherFx = (function(){
 
     var diff = Math.round((next.start - today) / 86400000);
     titleEl.textContent = next.name;
-    if (dateEl) dateEl.textContent = korDate(next.start) + ' 시작 · 전례색 ' + next.color;
+    var KR = window.KRHolidays;
+    // 날짜 글자에 요일 색(토 파랑, 일·공휴일 빨강)을 입힌다
+    function when(d){ return KR ? KR.wrap(d, korDate(d)) : korDate(d); }
+    if (dateEl) dateEl.innerHTML = when(next.start) + ' 시작 · 전례색 ' + next.color;
     var listEl = document.getElementById('seasonList');
     if (listEl) {
       // 다음 시기부터 1년 안에 시작하는 전례 시기를 날짜순으로 보여 준다
@@ -3953,7 +3969,7 @@ window.WeatherFx = (function(){
             var ymd = d.getFullYear() + ('0' + (d.getMonth() + 1)).slice(-2) + ('0' + d.getDate()).slice(-2);
             return '<a class="dday-row' + (i === 0 ? ' is-next' : '') + '" href="https://missa.cbck.or.kr/DailyMissa/' + ymd
               + '" target="_blank" rel="noopener" title="' + x.name + ' 첫날 매일미사 보기"><span class="dday-when">'
-              + korDate(x.start) + '</span><span class="dday-row-main">' + x.name + ' · 전례색 ' + x.color + '</span>'
+              + when(x.start) + '</span><span class="dday-row-main">' + x.name + ' · 전례색 ' + x.color + '</span>'
               + '<span class="dday-row-go">미사 →</span></a>';
           }).join('')
         : '<div class="dday-empty">1년 안에 시작하는 전례 시기가 없습니다</div>';
@@ -4002,7 +4018,11 @@ window.WeatherFx = (function(){
 
     var fmt = { timeZone:'Asia/Seoul', month:'long', day:'numeric', weekday:'short' };
     titleEl.textContent = next.name;
-    if (dateEl) dateEl.textContent = next.date.toLocaleDateString('ko-KR', fmt);
+    // 절기 시각을 한국 날짜로 바꿔 요일 색(토 파랑, 일·공휴일 빨강)을 입힌다
+    function kstDay(d){ var k = new Date(d.getTime() + 9 * 3600000); return new Date(k.getUTCFullYear(), k.getUTCMonth(), k.getUTCDate()); }
+    var KR = window.KRHolidays;
+    var nextTxt = next.date.toLocaleDateString('ko-KR', fmt);
+    if (dateEl) dateEl.innerHTML = KR ? KR.wrap(kstDay(next.date), nextTxt) : nextTxt;
     if (badgeEl) badgeEl.textContent = diff === 0 ? '오늘' : 'D-' + diff;
     var topTerm = document.getElementById('missaTermDday');
     if (topTerm) {
@@ -4031,7 +4051,7 @@ window.WeatherFx = (function(){
       listEl.innerHTML = rows.length
         ? rows.map(function(x, i){
             return '<div class="dday-row' + (i === 0 ? ' is-next' : '') + '"><span class="dday-when">'
-              + tfmt(x.date) + '</span><span>' + x.name + '</span></div>';
+              + (KR ? KR.wrap(kstDay(x.date), tfmt(x.date)) : tfmt(x.date)) + '</span><span>' + x.name + '</span></div>';
           }).join('')
         : '<div class="dday-empty">석 달 안에 남은 절기가 없습니다</div>';
     }
@@ -4087,7 +4107,9 @@ function formatDate(){
   return new Date().toLocaleDateString('ko-KR',
     {timeZone:'Asia/Seoul',year:'numeric',month:'long',day:'numeric',weekday:'short'});
 }
-document.getElementById('headerDate').textContent = formatDate();
+// 토요일은 파랑, 일요일·공휴일은 빨강 (공휴일이면 이름을 툴팁으로)
+document.getElementById('headerDate').innerHTML = window.KRHolidays
+  ? window.KRHolidays.wrap(window.kstNow().date, formatDate()) : formatDate();
 
 // 매일미사 카드 날짜 채우기
 // 토요일 오후 3시부터는 주일 미사(토요 특전미사)를 드리는 시간대이므로,
@@ -4104,6 +4126,15 @@ window.MISSA_TARGET_DATE = (function(){
   document.getElementById('missaDow').textContent = dowNames[target.getDay()];
   document.getElementById('missaDay').textContent = target.getDate();
   document.getElementById('missaMonth').textContent = (target.getMonth()+1) + '월';
+  // 요일·날짜 숫자 색: 토요일 파랑, 일요일·공휴일 빨강
+  if (window.KRHolidays) {
+    const dc = window.KRHolidays.cls(target), hn = window.KRHolidays.name(target);
+    ['missaDow','missaDay'].forEach(function(id){
+      const el = document.getElementById(id);
+      if (dc) el.classList.add(dc);
+      if (hn) el.title = hn;
+    });
+  }
 
   // 오늘이 아닌 날짜를 보여 줄 때만 날짜를 지정한 주소로 연결한다.
   const isToday = !shifted;
@@ -4329,6 +4360,9 @@ window.MISSA_TARGET_DATE = (function(){
     const base = link.getAttribute('data-base-href');
     const month = String(kst.month + 1).padStart(2, '0');
     link.href = base + '?year=' + kst.year + '&month=' + month;
+    const satEl = card.querySelector('.missa-date-box .dow');
+    const satCls = window.KRHolidays && window.KRHolidays.cls(kst.date);
+    if (satEl && satCls) satEl.classList.add(satCls);
     card.style.display = '';
   }
 })();

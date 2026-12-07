@@ -547,7 +547,7 @@
   .music-duo .duo-row .lc-desc{flex:1;min-width:0;}
   .music-duo #faithCutCard{flex-wrap:wrap;}
   .music-duo #faithCutImg{flex:0 0 100%;order:9;}
-  /* 신앙 속 예술 그림 — 세로로 긴 그림·스테인드글라스도 잘리지 않게 4:3 틀 안에 통째로 넣고 남는 곳은 짙은 바탕(액자) */
+  /* 기획특집·신앙 속 예술 사진 — 세로로 긴 그림·스테인드글라스도 잘리지 않게 4:3 틀 안에 통째로 넣고 남는 곳은 짙은 바탕(액자) */
   .music-duo #ctFeatureCard{flex-wrap:wrap;}
   .music-duo #ctFeatureImg{flex:0 0 100%;order:9;width:100%;aspect-ratio:4/3;object-fit:contain;
     background:#2A2420;border-radius:8px;margin:4px 0 6px;}
@@ -2213,7 +2213,7 @@ window.WeatherFx = (function(){
           <span class="duo-tag">기획특집</span>
           <span class="lc-desc" id="ctFeatureDesc">기획특집과 연재 「신앙 속 예술, 예술 속 신앙」을 하루씩 번갈아 보여 줍니다</span>
           <span class="duo-go" aria-hidden="true">→</span>
-          <!-- 신앙 속 예술이 나오는 날에만 그 글의 그림을 보여 준다 (아래 스크립트) -->
+          <!-- 그날 고른 기사(기획특집 또는 신앙 속 예술)의 사진 — 아래 스크립트가 채운다 -->
           <img id="ctFeatureImg" alt="" loading="lazy" style="display:none;">
         </a>
       </div>
@@ -2520,8 +2520,8 @@ window.WeatherFx = (function(){
         if (it.url) card.href = it.url;
         desc.textContent = it.title;
         if (tag) tag.textContent = label;
-        // 신앙 속 예술은 글에 실린 그림(작품 사진)을 함께 보여 준다. 못 불러오면 그림 자리를 감춘다.
-        if (img && fixedOrder && it.image) {
+        // 기획특집·신앙 속 예술 모두 글에 실린 사진을 함께 보여 준다. 사진이 없거나 못 불러오면 그림 자리를 감춘다.
+        if (img && it.image) {
           img.onerror = function(){ img.style.display = 'none'; };
           img.src = it.image;
           img.alt = it.title;

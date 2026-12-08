@@ -1,23 +1,44 @@
 {
-  "updated": "2026-12-06 07:18",
-  "date": "2026-12-06",
-  "topicIndex": 3,
-  "topic": "소비 절제 — 과소비 줄이기",
-  "query": "소비 절제 찬미받으소서",
+  "updated": "2026-12-08 13:22",
+  "date": "2026-12-08",
+  "topicIndex": 5,
+  "topic": "우리 공동의 집, 지구 살리기",
+  "query": "우리 공동의 집 찬미받으소서",
   "video": {
-    "videoId": "a3tfGsBZb6A",
-    "title": "사제의 눈 \"극한 폭염\"",
-    "channel": "cpbc 뉴스",
-    "duration": 219,
-    "published": "3개월 전"
+    "videoId": "kwsYGnQ5FWk",
+    "title": "cpbc 라디오 기후특집 \"공동의 집에 무슨 일이 벌어지고 있습니까 - 찬미받으소서\" (2)",
+    "channel": "cpbc라디오",
+    "duration": 829,
+    "published": "5년 전"
   },
   "more": [
     {
-      "videoId": "ydmWrGpPKl0",
-      "title": "아름다운 절제가 필요하다 - 교황 회칙 \"찬미받으소서\"와 함께하는 생태영성 40주간 36강의",
-      "channel": "천주교대구대교구",
-      "duration": 736,
-      "published": "2년 전"
+      "videoId": "uUdY2MTkTXE",
+      "title": "\"주님! 찬미받으소서!\"  찬미받으소서 묵상 1  평화의 메세지 임 파우스티나 수녀 04102021",
+      "channel": "Comunità Mariana Oasi della Pace - Generale",
+      "duration": 890,
+      "published": "5년 전"
+    },
+    {
+      "videoId": "SfEzz9j6y7Q",
+      "title": "cpbc 라디오 기후특집 \"공동의 집에 무슨 일이 벌어지고 있습니까-찬미받으소서\" (4)",
+      "channel": "cpbc라디오",
+      "duration": 699,
+      "published": "5년 전"
+    },
+    {
+      "videoId": "lvq6MBx5Wr8",
+      "title": "cpbc 라디오 기후특집 \"공동의 집에 무슨 일이 벌어지고 있습니까-찬미받으소서\" (3)",
+      "channel": "cpbc라디오",
+      "duration": 897,
+      "published": "5년 전"
+    },
+    {
+      "videoId": "RYtV-51womQ",
+      "title": "찬미받으소서",
+      "channel": "천주교 수원교구 제2대리구",
+      "duration": 221,
+      "published": "5년 전"
     }
   ],
   "topics": [
@@ -291,22 +312,15 @@
       ]
     },
     "우리 공동의 집, 지구 살리기": {
-      "date": "2026-11-16",
+      "date": "2026-12-08",
       "video": {
-        "videoId": "vtznRqqvCug",
-        "title": "cpbc 라디오 기후특집  \"공동의 집에 무슨 일이 벌어지고 있습니까  _ 찬미받으소서\" (1)",
+        "videoId": "kwsYGnQ5FWk",
+        "title": "cpbc 라디오 기후특집 \"공동의 집에 무슨 일이 벌어지고 있습니까 - 찬미받으소서\" (2)",
         "channel": "cpbc라디오",
-        "duration": 651,
+        "duration": 829,
         "published": "5년 전"
       },
       "more": [
-        {
-          "videoId": "kwsYGnQ5FWk",
-          "title": "cpbc 라디오 기후특집 \"공동의 집에 무슨 일이 벌어지고 있습니까 - 찬미받으소서\" (2)",
-          "channel": "cpbc라디오",
-          "duration": 829,
-          "published": "5년 전"
-        },
         {
           "videoId": "uUdY2MTkTXE",
           "title": "\"주님! 찬미받으소서!\"  찬미받으소서 묵상 1  평화의 메세지 임 파우스티나 수녀 04102021",
@@ -326,6 +340,13 @@
           "title": "cpbc 라디오 기후특집 \"공동의 집에 무슨 일이 벌어지고 있습니까-찬미받으소서\" (3)",
           "channel": "cpbc라디오",
           "duration": 897,
+          "published": "5년 전"
+        },
+        {
+          "videoId": "RYtV-51womQ",
+          "title": "찬미받으소서",
+          "channel": "천주교 수원교구 제2대리구",
+          "duration": 221,
           "published": "5년 전"
         }
       ]
@@ -1080,6 +1101,10 @@
     {
       "date": "2026-12-06",
       "videoId": "a3tfGsBZb6A"
+    },
+    {
+      "date": "2026-12-08",
+      "videoId": "kwsYGnQ5FWk"
     }
   ]
 }

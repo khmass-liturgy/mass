@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07 22:02",
-  "cutoff": "2026-12-06",
+  "updated": "2026-12-08 16:03",
+  "cutoff": "2026-12-07",
   "days": 2,
   "names": [
     "김건태",
@@ -17,7 +17,7 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 10,
+  "count": 9,
   "posts": [
     {
       "id": "daum_catholicsb_7487",
@@ -38,6 +38,36 @@
       "mass_date": "2026-12-08",
       "priest": "조명연",
       "excerpt": "인기 있는 사람이 되고 싶지 않습니까?"
+    },
+    {
+      "id": "daum_bbadaking_232",
+      "title": "성모님은 하느님의 뜻을 온전히 받아들이셨습니다.",
+      "author": "환희 평화",
+      "date": "2026-12-08",
+      "url": "https://m.cafe.daum.net/bbadaking/LxKw/232",
+      "mass_date": "2026-12-08",
+      "priest": "김경진",
+      "excerpt": ""
+    },
+    {
+      "id": "daum_bbadaking_2294",
+      "title": "2026년 12월 8일 원죄 없이 잉태되신 복되신 동정 마리아 대축일",
+      "author": "박 베로니카",
+      "date": "2026-12-08",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2294",
+      "mass_date": "2026-12-08",
+      "priest": "양승국",
+      "excerpt": "극단의 추함은 극단의 선함으로 극복됩니다!"
+    },
+    {
+      "id": "2141410",
+      "title": "김건태 신부님_조욱현 신부님 묵상",
+      "author": "최원석",
+      "date": "2026-12-08",
+      "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141410&menu=4770",
+      "mass_date": "2026-12-08",
+      "priest": "김건태",
+      "excerpt": "안녕하세요."
     },
     {
       "id": "daum_catholicsb_7486",
@@ -76,46 +106,6 @@
       "date": "2026-12-07",
       "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141376&menu=4770",
       "mass_date": "2026-12-07",
-      "priest": "김건태",
-      "excerpt": "안녕하세요."
-    },
-    {
-      "id": "daum_catholicsb_7485",
-      "title": "전삼용 요셉 신부 / 나해 대림 제2주일 - 회개했다면: 주님 없이는 아무것도 할 수 없다",
-      "author": "효재마리아(수풀)",
-      "date": "2026-12-05",
-      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7485",
-      "mass_date": "2026-12-06",
-      "priest": "전삼용",
-      "excerpt": "복음: 마르코 1,1-8 회개했다면: 주님 없이는 아무것도 할 수 없다 지난…"
-    },
-    {
-      "id": "daum_bbadaking_8016",
-      "title": "2026년 12월 6일 대림 제2주일",
-      "author": "빠다킹신부",
-      "date": "2026-12-05",
-      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8016",
-      "mass_date": "2026-12-06",
-      "priest": "조명연",
-      "excerpt": "한 사진작가가 여행 중 어느 식당에 들러 밥을 먹게 되었습니다."
-    },
-    {
-      "id": "daum_bbadaking_2292",
-      "title": "2026년 12월 6일 대림 제2주일",
-      "author": "박 베로니카",
-      "date": "2026-12-05",
-      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2292",
-      "mass_date": "2026-12-06",
-      "priest": "양승국",
-      "excerpt": "초롱초롱한 눈, 명료한 의식으로 항상 깨어있었던 세례자 요한!"
-    },
-    {
-      "id": "2141343",
-      "title": "김건태 신부님_조욱현 신부님 묵상",
-      "author": "최원석",
-      "date": "2026-12-06",
-      "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141343&menu=4770",
-      "mass_date": "2026-12-06",
       "priest": "김건태",
       "excerpt": "안녕하세요."
     }

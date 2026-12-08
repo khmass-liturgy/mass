@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08 16:03",
-  "cutoff": "2026-12-07",
+  "updated": "2026-12-09 08:26",
+  "cutoff": "2026-12-08",
   "days": 2,
   "names": [
     "김건태",
@@ -19,6 +19,46 @@
   ],
   "count": 9,
   "posts": [
+    {
+      "id": "daum_catholicsb_7488",
+      "title": "전삼용 요셉 신부 / 대림 제2주간 수요일 - 사랑에서 요행을 바라지 말라",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-08",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7488",
+      "mass_date": "2026-12-09",
+      "priest": "전삼용",
+      "excerpt": "전삼용 요셉 신부님 나해 대림 제2주간 수요일 복음: 마태오 11,28-30…"
+    },
+    {
+      "id": "daum_bbadaking_8019",
+      "title": "2026년 12월 9일 대림 제2주간 수요일",
+      "author": "빠다킹신부",
+      "date": "2026-12-08",
+      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8019",
+      "mass_date": "2026-12-09",
+      "priest": "조명연",
+      "excerpt": "실수 하나 없는 완벽한 사람이 행복할까요?"
+    },
+    {
+      "id": "daum_bbadaking_233",
+      "title": "멍에를 진 우리들은 그분의 사랑을 배워야 합니다.",
+      "author": "환희 평화",
+      "date": "2026-12-09",
+      "url": "https://m.cafe.daum.net/bbadaking/LxKw/233",
+      "mass_date": "2026-12-09",
+      "priest": "김경진",
+      "excerpt": ""
+    },
+    {
+      "id": "daum_bbadaking_2295",
+      "title": "2026년 12월 9일 대림 제2주간 수요일",
+      "author": "박 베로니카",
+      "date": "2026-12-09",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2295",
+      "mass_date": "2026-12-09",
+      "priest": "양승국",
+      "excerpt": "제발 사서 고생하지 마십시오!"
+    },
     {
       "id": "daum_catholicsb_7487",
       "title": "전삼용 요셉 신부 / 12월8일 원죄 없이 잉태되신 복되신 동정 마리아 대축일 - 우리는 어떠한 방법으로 성모 마리아의",
@@ -66,46 +106,6 @@
       "date": "2026-12-08",
       "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141410&menu=4770",
       "mass_date": "2026-12-08",
-      "priest": "김건태",
-      "excerpt": "안녕하세요."
-    },
-    {
-      "id": "daum_catholicsb_7486",
-      "title": "전삼용 요셉 신부 / 대림 제2주간 월요일 - 고해성사가 죄에서 벗어나게 만드는 과정",
-      "author": "효재마리아(수풀)",
-      "date": "2026-12-06",
-      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7486",
-      "mass_date": "2026-12-07",
-      "priest": "전삼용",
-      "excerpt": "전삼용 요셉 신부님 나해 대림 제2주간 월요일 복음: 루카 5,17-26 ​…"
-    },
-    {
-      "id": "daum_bbadaking_8017",
-      "title": "2026년 12월 7일 성 암브로시오 주교 학자 기념일",
-      "author": "빠다킹신부",
-      "date": "2026-12-06",
-      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8017",
-      "mass_date": "2026-12-07",
-      "priest": "조명연",
-      "excerpt": "학창 시절에 그림을 아주 잘 그리는 친구가 있었습니다."
-    },
-    {
-      "id": "daum_bbadaking_2293",
-      "title": "2026년 12월 7일 성 암브로시오 주교 학자 기념일",
-      "author": "박 베로니카",
-      "date": "2026-12-07",
-      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2293",
-      "mass_date": "2026-12-07",
-      "priest": "양승국",
-      "excerpt": "우리 모두 예비 장애인입니다!"
-    },
-    {
-      "id": "2141376",
-      "title": "김건태 신부님_조욱현 신부님 묵상",
-      "author": "최원석",
-      "date": "2026-12-07",
-      "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141376&menu=4770",
-      "mass_date": "2026-12-07",
       "priest": "김건태",
       "excerpt": "안녕하세요."
     }

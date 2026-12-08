@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-08 12:31",
+  "updated": "2026-12-09 06:21",
   "channelId": "UCYqj-Z1LhisC9nAXMv-ZBWw",
   "channelUrl": "https://www.youtube.com/channel/UCYqj-Z1LhisC9nAXMv-ZBWw",
-  "videoId": "_pk428Ttxe0",
-  "date": "2026-12-08",
-  "label": "2026년 12월 8일한국 교회의 수호자, 원죄 없이 잉태되신 복되신 동정 마리아 대축일",
-  "title": "생활성서 듣는 #소금항아리 [2026년 12월 8일 한국 교회의 수호자, 원죄 없이 잉태되신 복되신 동정 마리아 대축일](박성재 엠마누엘 신부) #매일미사#복음묵상#Gospel",
+  "videoId": "Z_xnoUptiYo",
+  "date": "2026-12-09",
+  "label": "2026년 12월 9일대림 제2주간 수요일",
+  "title": "생활성서 듣는 #소금항아리 [2026년 12월 9일 대림 제2주간 수요일](박성재 엠마누엘 신부) #매일미사#복음묵상#Gospel#Korean",
   "published": "",
-  "url": "https://www.youtube.com/watch?v=_pk428Ttxe0",
+  "url": "https://www.youtube.com/watch?v=Z_xnoUptiYo",
   "count": 10,
   "videos": [
+    {
+      "videoId": "Z_xnoUptiYo",
+      "date": "2026-12-09",
+      "label": "2026년 12월 9일대림 제2주간 수요일",
+      "title": "생활성서 듣는 #소금항아리 [2026년 12월 9일 대림 제2주간 수요일](박성재 엠마누엘 신부) #매일미사#복음묵상#Gospel#Korean",
+      "published": "",
+      "url": "https://www.youtube.com/watch?v=Z_xnoUptiYo"
+    },
     {
       "videoId": "_pk428Ttxe0",
       "date": "2026-12-08",
@@ -81,14 +89,6 @@
       "title": "생활성서 듣는 #소금항아리 [2026년 11월 30일 성 안드레아 사도 축일](김상태 사도 요한 신부) #매일미사#복음묵상#Gospel#Korean",
       "published": "",
       "url": "https://www.youtube.com/watch?v=eeadIqzn_18"
-    },
-    {
-      "videoId": "wi0pGNnLw0Y",
-      "date": "2026-11-29",
-      "label": "2026년 11월 29일대림 제1주일",
-      "title": "생활성서 듣는 #소금항아리 [2026년 11월 29일 대림 제1주일](김상태 사도 요한 신부) #매일미사#복음묵상#Gospel#Korean",
-      "published": "",
-      "url": "https://www.youtube.com/watch?v=wi0pGNnLw0Y"
     }
   ]
 }

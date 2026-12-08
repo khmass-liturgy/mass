@@ -2380,6 +2380,29 @@ window.WeatherFx = (function(){
             if (key === 'lent' && items && st && st.ids) {
               items = items.filter(function(x){ return st.ids.indexOf(x.videoId) < 0; });
             }
+            // 대림 시기: 주차(week)가 붙은 영상은 그 주에만 나온다. 그 주 주일부터 적힌 순서대로
+            // 하루에 한 편씩 보여 주고, 남은 날에는 주차가 없는 영상을 대림 첫날부터 차례로 돌려 보여 준다.
+            var adv = key === 'advent' && window.Liturgy && window.Liturgy.seasonAt(nowC.date);
+            if (adv && adv.key === 'advent' && items) {
+              var a0 = adv.start, dIdx = Math.round((nowC.date - a0) / 86400000);
+              var weekOf = function(w){ return items.filter(function(x){ return x.week === w; }); };
+              var tagged = weekOf(Math.floor(dIdx / 7) + 1);
+              if (tagged[dIdx % 7]) {
+                var tw = tagged[dIdx % 7];
+                if (tw.url) card.href = tw.url;
+                desc.textContent = tw.title;
+                return;
+              }
+              var pool = items.filter(function(x){ return !x.week; });
+              if (pool.length) {
+                var slot = 0;   // 대림 첫날부터 어제까지 주차 없는 영상이 나온 날 수
+                for (var k = 0; k < dIdx; k++) if (!weekOf(Math.floor(k / 7) + 1)[k % 7]) slot++;
+                var pv = pool[shuffled(a0.getFullYear(), pool.length)[slot % pool.length]];
+                if (pv.url) card.href = pv.url;
+                desc.textContent = pv.title;
+                return;
+              }
+            }
             if (!items || !items.length) items = groups.general || [];
             if (!items.length) return;
             var it = items[pickIndex(kstDayNumber(), items.length)];

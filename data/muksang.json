@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 01:20",
+  "updated": "2026-12-10 18:22",
   "cutoff": "2026-12-09",
   "days": 2,
   "names": [
@@ -17,8 +17,18 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 7,
+  "count": 10,
   "posts": [
+    {
+      "id": "daum_catholicsb_7490",
+      "title": "전삼용 요셉 신부 / 대림 제2주간 금요일 - 누가 사기꾼인지 알아내는 법",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-10",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7490",
+      "mass_date": "2026-12-11",
+      "priest": "전삼용",
+      "excerpt": "전삼용 요셉 신부님 나해 대림 제2주간 금요일 복음: 마태오 11,16-19…"
+    },
     {
       "id": "daum_catholicsb_7489",
       "title": "전삼용 요셉 신부 / 대림 제2주간 목요일 - 누가 하늘나라에 폭력을 쓰는 사람인가?",
@@ -38,6 +48,26 @@
       "mass_date": "2026-12-10",
       "priest": "조명연",
       "excerpt": "어느 책에서 이런 문장을 읽었습니다."
+    },
+    {
+      "id": "daum_bbadaking_2296",
+      "title": "2026년 12월 10일 대림 제2주간 목요일",
+      "author": "박 베로니카",
+      "date": "2026-12-10",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2296",
+      "mass_date": "2026-12-10",
+      "priest": "양승국",
+      "excerpt": "이 얼마나 기쁜 소식인가요?"
+    },
+    {
+      "id": "2141499",
+      "title": "김건태 신부님_조욱현 신부님 묵상",
+      "author": "최원석",
+      "date": "2026-12-10",
+      "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141499&menu=4770",
+      "mass_date": "2026-12-10",
+      "priest": "김건태",
+      "excerpt": "안녕하세요."
     },
     {
       "id": "daum_catholicsb_7488",

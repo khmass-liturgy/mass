@@ -362,7 +362,7 @@ window.BibleLog = (function(){
   var synth = window.speechSynthesis && window.SpeechSynthesisUtterance ? window.speechSynthesis : null;
   var segs = [];       // 화면에 보이는 장들 (하루 보기면 하나)
   var segStart = [];   // 각 장의 첫 부분이 parts 에서 몇 번째인지
-  var parts = [];      // [{el, say, seg}] 읽을 차례 (장 제목·소제목·절, 장들을 이어서)
+  var parts = [];      // [{el, chunks, seg, pause}] 읽을 차례 (장 제목·소제목·절, 장들을 이어서)
   var pos = 0, playing = false, token = 0, voice = null, wakeLock = null, mode = 'tts', hasFile = false;
   var audio = null, aSeg = -1;
 
@@ -385,6 +385,41 @@ window.BibleLog = (function(){
   // 소리 내어 읽을 문장: 시편의 그리스어 번호 '(22)'와 '[ ]' 괄호, 행 바꿈을 정리한다.
   function sayText(t){
     return t.replace(/^\(\d+\)\s*/, '').replace(/[\[\]]/g, '').replace(/\n/g, ' ').trim();
+  }
+
+  // 한 절을 서술과 대화(따옴표 안의 말)로 나눈다 — scripts/fetch_bible_today.py 의 speech_chunks 와 같다.
+  // 따옴표 글자는 읽지 않고(음성이 따옴표 때문에 끝 억양이 흐트러지거나 이상한 소리를 내지 않게),
+  // 대화는 따로 끊어 조금 높고 빠른 말투로 읽는다. inq: 앞 절에서 “ ” 안으로 끝났는가.
+  // 돌려주는 값 { chunks: [{t: 읽을 글, d: 대화인가}], inq: 이 절이 “ ” 안에서 끝났는가 }
+  var WORD_RE = /[0-9A-Za-z\u3131-\u318E\uAC00-\uD7A3\u4E00-\u9FFF]/;
+  function sayChunks(raw, inq){
+    var t = sayText(raw), first = (t.match(/[“”]/) || [])[0];
+    if (first === '”') inq = true;                                // 대화 안에서 시작한 절
+    else if (first === '“' && t.charAt(0) !== '“') inq = false;   // 서술로 시작해 대화가 열리는 절
+    var chunks = [], buf = '';
+    function flush(kind){
+      var x = buf.replace(/\s+/g, ' ').trim();
+      buf = '';
+      if (!WORD_RE.test(x)) return;
+      x = x.replace(/^[,.\s]+/, '');
+      var last = chunks[chunks.length - 1];
+      if (last && last.d === kind) last.t += ' ' + x; else chunks.push({ t: x, d: kind });
+    }
+    for (var i = 0; i < t.length; i++){
+      var c = t.charAt(i);
+      if (c === '“') { flush(inq); inq = true; }
+      else if (c === '”') { flush(inq); inq = false; }
+      else if (c === '‘' && !inq) {
+        // 대화 밖의 ‘ ’: 문장이면 속생각·인용한 말이라 대화로, 낱말이면 따옴표만 뺀다
+        var j = t.indexOf('’', i + 1), inner = j > 0 ? t.slice(i + 1, j).trim() : '';
+        if (/[.?!]$/.test(inner)) { flush(false); buf = inner; flush(true); i = j; }
+      }
+      else if ('‘’′'.indexOf(c) < 0) buf += c;
+    }
+    flush(inq);
+    // 다음 조각이 이어지는데 끝에 문장부호가 없으면 쉼표를 붙여 이어지는 억양으로 읽게 한다
+    for (var k = 0; k + 1 < chunks.length; k++) if (!/[.?!,]$/.test(chunks[k].t)) chunks[k].t += ',';
+    return { chunks: chunks, inq: inq };
   }
 
   // 장 번호를 한자어 수사로 (1 → 일, 150 → 백오십). 숫자 그대로면 '1장'을 '한 장'으로 읽는다.
@@ -511,23 +546,34 @@ window.BibleLog = (function(){
       if (pos > 0 && (pos >= parts.length || parts[pos].seg !== parts[pos - 1].seg)) segDone(parts[pos - 1].seg);
       if (pos >= parts.length) { finished(); return; }
       setCur(pos); render();
-      var u = new SpeechSynthesisUtterance(parts[pos].say);
-      u.lang = 'ko-KR';
-      if (voice) u.voice = voice;
-      u.rate = rate();
-      u.onend = function(){ if (my !== token) return; var wait = parts[pos].pause || 300; pos++; setTimeout(next, wait / rate()); };
-      u.onerror = function(e){
-        if (my !== token || e.error === 'interrupted' || e.error === 'canceled') return;
-        playing = false; keepAwake(false); render();
-        if (hasFile) {
-          mode = 'file'; modeEl.value = 'file'; modeEl.hidden = true;
-          notice('이 기기 음성으로 읽을 수 없어 녹음 음성으로 바꿉니다.');
-          playFile(pos);
-        } else {
-          notice('이 기기에서 음성을 낼 수 없습니다 (' + e.error + '). 기기 설정의 음성 출력(TTS)에 한국어가 있는지 확인해 주세요.');
-        }
-      };
-      synth.speak(u);
+      // 한 부분(절)의 조각(서술·대화)을 차례로 읽는다. 대화는 조금 높고 빠르게.
+      var ch = parts[pos].chunks, k = 0;
+      (function sayChunk(){
+        if (my !== token) return;
+        var c = ch[k];
+        var u = new SpeechSynthesisUtterance(c.t);
+        u.lang = 'ko-KR';
+        if (voice) u.voice = voice;
+        u.rate = rate() * (c.d ? 1.04 : 1);
+        u.pitch = c.d ? 1.06 : 1;
+        u.onend = function(){
+          if (my !== token) return;
+          if (++k < ch.length) { setTimeout(sayChunk, 120 / rate()); return; }   // 서술 ↔ 대화 사이는 잠깐만 쉰다
+          var wait = parts[pos].pause || 300; pos++; setTimeout(next, wait / rate());
+        };
+        u.onerror = function(e){
+          if (my !== token || e.error === 'interrupted' || e.error === 'canceled') return;
+          playing = false; keepAwake(false); render();
+          if (hasFile) {
+            mode = 'file'; modeEl.value = 'file'; modeEl.hidden = true;
+            notice('이 기기 음성으로 읽을 수 없어 녹음 음성으로 바꿉니다.');
+            playFile(pos);
+          } else {
+            notice('이 기기에서 음성을 낼 수 없습니다 (' + e.error + '). 기기 설정의 음성 출력(TTS)에 한국어가 있는지 확인해 주세요.');
+          }
+        };
+        synth.speak(u);
+      })();
     })();
   }
 
@@ -579,15 +625,19 @@ window.BibleLog = (function(){
       html += '<div class="chap' + (multi && s ? ' next' : '') + '" data-i="' + i0 + '">' + esc(day.book) + ' ' + day.chapter + '장' +
         '<small>' + when + esc(day.testament) + ' · ' + day.seq + ' / ' + day.total + ' · <a href="' + esc(day.url) + '" target="_blank" rel="noopener">원문 보기</a>' + vn + '</small></div>';
       // pause: 읽은 뒤 쉬는 시간(ms) — 녹음 음성(scripts/fetch_bible_today.py)과 같은 비율로 장 제목·소제목 뒤에 더 쉰다
-      parts.push({ say: day.book + ' ' + sino(day.chapter) + '장', seg: s, pause: 1000 });
+      // chunks: 차례로 읽을 조각 [{t, d: 대화인가}] — 대화가 여러 절에 걸치면 inq 로 이어 간다(장마다 새로)
+      parts.push({ chunks: [{ t: day.book + ' ' + sino(day.chapter) + '장', d: false }], seg: s, pause: 1000 });
+      var inq = false;
       day.items.forEach(function(it){
         var i = parts.length;
         if (it.h) {
           html += '<div class="head" data-i="' + i + '">' + esc(it.h) + '</div>';
-          parts.push({ say: it.h, seg: s, pause: 800 });
+          parts.push({ chunks: [{ t: it.h.replace(/[“”‘’′]/g, ''), d: false }], seg: s, pause: 800 });
         } else {
           html += '<div class="verse" data-i="' + i + '"><span class="vn">' + esc(it.v) + '</span><span class="vt">' + esc(it.t) + '</span></div>';
-          parts.push({ say: sayText(it.t), seg: s, pause: 450 });
+          var sc = sayChunks(it.t, inq);
+          inq = sc.inq;
+          parts.push({ chunks: sc.chunks.length ? sc.chunks : [{ t: sayText(it.t), d: false }], seg: s, pause: 450 });
         }
       });
       if (multi && window.BibleLog) html += '<button class="cdone" type="button" data-k="' + esc(BibleLog.key(day)) + '"></button>';

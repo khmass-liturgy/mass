@@ -555,7 +555,7 @@ window.BibleLog = (function(){
         u.lang = 'ko-KR';
         if (voice) u.voice = voice;
         u.rate = rate() * (c.d ? 1.04 : 1);
-        u.pitch = c.d ? 1.06 : 1;
+        u.pitch = c.d ? 1.12 : 1;
         u.onend = function(){
           if (my !== token) return;
           if (++k < ch.length) { setTimeout(sayChunk, 120 / rate()); return; }   // 서술 ↔ 대화 사이는 잠깐만 쉰다

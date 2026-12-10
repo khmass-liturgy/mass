@@ -1,9 +1,15 @@
 {
-  "updated": "2026-12-09 14:40",
+  "updated": "2026-12-10 09:02",
   "channelId": "UC-0yMi0sXeG2HYmKCzwM7sQ",
   "channelUrl": "https://www.youtube.com/channel/UC-0yMi0sXeG2HYmKCzwM7sQ",
   "count": 10,
   "videos": [
+    {
+      "videoId": "rDK3ofA4WfQ",
+      "date": "2026-12-10",
+      "title": "대림 제2주간 목요일",
+      "url": "https://www.youtube.com/watch?v=rDK3ofA4WfQ"
+    },
     {
       "videoId": "Nmh6Z0QKHzc",
       "date": "2026-12-09",
@@ -57,12 +63,6 @@
       "date": "2026-12-01",
       "title": "대림 제1주간 화요일",
       "url": "https://www.youtube.com/watch?v=z61C2tj-5XY"
-    },
-    {
-      "videoId": "2bxUfF0X5PU",
-      "date": "2026-11-30",
-      "title": "성 안드레아 사도 축일",
-      "url": "https://www.youtube.com/watch?v=2bxUfF0X5PU"
     }
   ]
 }

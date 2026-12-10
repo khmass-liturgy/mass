@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-09 16:41",
+  "updated": "2026-12-10 09:04",
   "channel": "cpbc TV · 가톨릭평화방송",
   "playlistId": "PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "count": 14,
   "videos": [
+    {
+      "videoId": "eCKszaEQu_4",
+      "date": "2026-12-10",
+      "liturgy": "대림 제2주간 목요일",
+      "priest": "구본용 안토니오 신부",
+      "url": "https://www.youtube.com/watch?v=eCKszaEQu_4&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
+    },
     {
       "videoId": "unUognZSskg",
       "date": "2026-12-09",
@@ -95,13 +102,6 @@
       "liturgy": "연중 제34주간 금요일",
       "priest": "장용석 요셉 신부",
       "url": "https://www.youtube.com/watch?v=hJz9puFBkTE&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
-    },
-    {
-      "videoId": "4u6SeGbQ1A4",
-      "date": "2026-11-26",
-      "liturgy": "연중 제34주간 목요일",
-      "priest": "김동성 루카 신부",
-      "url": "https://www.youtube.com/watch?v=4u6SeGbQ1A4&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
     }
   ]
 }

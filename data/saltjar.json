@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-10 18:33",
+  "updated": "2026-12-11 16:07",
   "channelId": "UCYqj-Z1LhisC9nAXMv-ZBWw",
   "channelUrl": "https://www.youtube.com/channel/UCYqj-Z1LhisC9nAXMv-ZBWw",
-  "videoId": "J68HpukZwwU",
-  "date": "2026-12-10",
-  "label": "2026년 12월 10일대림 제2주간 목요일",
-  "title": "생활성서 듣는 #소금항아리 [2026년 12월 10일 대림 제2주간 목요일](박성재 엠마누엘 신부) #매일미사#복음묵상#Gospel#Korean",
+  "videoId": "2y8jjc-dwmE",
+  "date": "2026-12-11",
+  "label": "2026년 12월 11일대림 제2주간 금요일",
+  "title": "생활성서 듣는 #소금항아리 [2026년 12월 11일 대림 제2주간 금요일](전혜진 요세피나 수녀) #매일미사#복음묵상#Gospel#Korean",
   "published": "",
-  "url": "https://www.youtube.com/watch?v=J68HpukZwwU",
+  "url": "https://www.youtube.com/watch?v=2y8jjc-dwmE",
   "count": 10,
   "videos": [
+    {
+      "videoId": "2y8jjc-dwmE",
+      "date": "2026-12-11",
+      "label": "2026년 12월 11일대림 제2주간 금요일",
+      "title": "생활성서 듣는 #소금항아리 [2026년 12월 11일 대림 제2주간 금요일](전혜진 요세피나 수녀) #매일미사#복음묵상#Gospel#Korean",
+      "published": "",
+      "url": "https://www.youtube.com/watch?v=2y8jjc-dwmE"
+    },
     {
       "videoId": "J68HpukZwwU",
       "date": "2026-12-10",
@@ -81,14 +89,6 @@
       "title": "생활성서 듣는 #소금항아리 [2026년 12월 2일 대림 제1주간 수요일](박성재 엠마누엘 신부) #매일미사#복음묵상#Gospel#Korean",
       "published": "",
       "url": "https://www.youtube.com/watch?v=Zsf4cf9_-JY"
-    },
-    {
-      "videoId": "qGOmrha0X2Q",
-      "date": "2026-12-01",
-      "label": "2026년 12월 1일대림 제1주간 화요일",
-      "title": "생활성서 듣는 #소금항아리 [2026년 12월 1일 대림 제1주간 화요일](박성재 엠마누엘 신부) #매일미사#복음묵상#Gospel#Korean",
-      "published": "",
-      "url": "https://www.youtube.com/watch?v=qGOmrha0X2Q"
     }
   ]
 }

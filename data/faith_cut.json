@@ -1,8 +1,14 @@
 {
-  "updated": "2026-12-06 16:46",
+  "updated": "2026-12-12 00:20",
   "source": "https://www.catholictimes.org/list/96",
   "count": 10,
   "items": [
+    {
+      "title": "대림 제3주일",
+      "url": "https://www.catholictimes.org/article/20261203500098",
+      "date": "2026-12-13",
+      "image": "https://www.catholictimes.org/-/raw/srv-catholictimes/data2/content/image/2026/12/03/.cache/512/20261203500094.png"
+    },
     {
       "title": "대림 제2주일",
       "url": "https://www.catholictimes.org/article/20261127500009",
@@ -56,12 +62,6 @@
       "url": "https://www.catholictimes.org/article/20261001500110",
       "date": "2026-10-11",
       "image": "https://www.catholictimes.org/-/raw/srv-catholictimes/data2/content/image/2026/10/01/.cache/512/20261001500108.png"
-    },
-    {
-      "title": "연중 제27주일",
-      "url": "https://www.catholictimes.org/article/20260917500014",
-      "date": "2026-10-04",
-      "image": "https://www.catholictimes.org/-/raw/srv-catholictimes/data2/content/image/2026/09/17/.cache/512/20260917500012.png"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11 14:43",
-  "cutoff": "2026-12-10",
+  "updated": "2026-12-12 14:42",
+  "cutoff": "2026-12-11",
   "days": 2,
   "names": [
     "김건태",
@@ -19,6 +19,46 @@
   ],
   "count": 8,
   "posts": [
+    {
+      "id": "daum_catholicsb_7491",
+      "title": "전삼용 요셉 신부 / 나해 대림 제2주간 토요일 - 성령의 땔감은 우리 자신",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-11",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7491",
+      "mass_date": "2026-12-12",
+      "priest": "전삼용",
+      "excerpt": "전삼용 요셉 신부님 나해 대림 제2주간 토요일 복음: 마태오 17,10-13…"
+    },
+    {
+      "id": "daum_bbadaking_8022",
+      "title": "2026년 12월 12일 대림 제2주간 토요일",
+      "author": "빠다킹신부",
+      "date": "2026-12-11",
+      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8022",
+      "mass_date": "2026-12-12",
+      "priest": "조명연",
+      "excerpt": "영국 극작가 조지 버나드 쇼는 어느 날 영국의 유명한 예술 평론가들을 모아…"
+    },
+    {
+      "id": "daum_bbadaking_234",
+      "title": "새로운 포장지로 탈바꿈한 율법이 우리의 정신,의식,사고속에 깊게 뿌리박고 우…",
+      "author": "환희 평화",
+      "date": "2026-12-12",
+      "url": "https://m.cafe.daum.net/bbadaking/LxKw/234",
+      "mass_date": "2026-12-12",
+      "priest": "김경진",
+      "excerpt": ""
+    },
+    {
+      "id": "daum_bbadaking_2298",
+      "title": "2026년 12월 12일 대림 제2주간 토요일",
+      "author": "박 베로니카",
+      "date": "2026-12-11",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2298",
+      "mass_date": "2026-12-12",
+      "priest": "양승국",
+      "excerpt": "외롭고 쓸쓸하며 박해와 추방이 일상인 예언자의 삶!"
+    },
     {
       "id": "daum_catholicsb_7490",
       "title": "전삼용 요셉 신부 / 대림 제2주간 금요일 - 누가 사기꾼인지 알아내는 법",
@@ -56,46 +96,6 @@
       "date": "2026-12-11",
       "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141538&menu=4770",
       "mass_date": "2026-12-11",
-      "priest": "김건태",
-      "excerpt": "안녕하세요."
-    },
-    {
-      "id": "daum_catholicsb_7489",
-      "title": "전삼용 요셉 신부 / 대림 제2주간 목요일 - 누가 하늘나라에 폭력을 쓰는 사람인가?",
-      "author": "효재마리아(수풀)",
-      "date": "2026-12-09",
-      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7489",
-      "mass_date": "2026-12-10",
-      "priest": "전삼용",
-      "excerpt": "전삼용 요셉 신부님 나해 대림 제2주간 목요일 복음: 마태오 11,11-15…"
-    },
-    {
-      "id": "daum_bbadaking_8020",
-      "title": "2026년 12월 10일 대림 제2주간 목요일",
-      "author": "빠다킹신부",
-      "date": "2026-12-09",
-      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8020",
-      "mass_date": "2026-12-10",
-      "priest": "조명연",
-      "excerpt": "어느 책에서 이런 문장을 읽었습니다."
-    },
-    {
-      "id": "daum_bbadaking_2296",
-      "title": "2026년 12월 10일 대림 제2주간 목요일",
-      "author": "박 베로니카",
-      "date": "2026-12-10",
-      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2296",
-      "mass_date": "2026-12-10",
-      "priest": "양승국",
-      "excerpt": "이 얼마나 기쁜 소식인가요?"
-    },
-    {
-      "id": "2141499",
-      "title": "김건태 신부님_조욱현 신부님 묵상 |1|",
-      "author": "최원석",
-      "date": "2026-12-10",
-      "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141499&menu=4770",
-      "mass_date": "2026-12-10",
       "priest": "김건태",
       "excerpt": "안녕하세요."
     }

@@ -1,9 +1,21 @@
 {
-  "updated": "2026-12-11 19:53",
+  "updated": "2026-12-12 20:02",
   "channelId": "UC-0yMi0sXeG2HYmKCzwM7sQ",
   "channelUrl": "https://www.youtube.com/channel/UC-0yMi0sXeG2HYmKCzwM7sQ",
   "count": 10,
   "videos": [
+    {
+      "videoId": "Rqzhyam11Rw",
+      "date": "2026-12-13",
+      "title": "대림 제3주일",
+      "url": "https://www.youtube.com/watch?v=Rqzhyam11Rw"
+    },
+    {
+      "videoId": "ju6gEPpF09Q",
+      "date": "2026-12-12",
+      "title": "대림 제2주간 토요일",
+      "url": "https://www.youtube.com/watch?v=ju6gEPpF09Q"
+    },
     {
       "videoId": "LGzKQQVgpwc",
       "date": "2026-12-11",
@@ -51,18 +63,6 @@
       "date": "2026-12-04",
       "title": "대림 제1주간 금요일",
       "url": "https://www.youtube.com/watch?v=Z9F_N-lRYA4"
-    },
-    {
-      "videoId": "LPc-JacbduA",
-      "date": "2026-12-03",
-      "title": "목요일 성 프란치스코 하비에르 사제 기념일",
-      "url": "https://www.youtube.com/watch?v=LPc-JacbduA"
-    },
-    {
-      "videoId": "nXz1_ITiMWk",
-      "date": "2026-12-02",
-      "title": "대림 제1주간 수요일",
-      "url": "https://www.youtube.com/watch?v=nXz1_ITiMWk"
     }
   ]
 }

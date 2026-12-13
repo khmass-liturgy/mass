@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12 14:42",
-  "cutoff": "2026-12-11",
+  "updated": "2026-12-13 13:15",
+  "cutoff": "2026-12-12",
   "days": 2,
   "names": [
     "김건태",
@@ -17,8 +17,38 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 8,
+  "count": 7,
   "posts": [
+    {
+      "id": "daum_catholicsb_7492",
+      "title": "전삼용 요셉 신부 / 대림 제3주일 - 빛을 만난 이의 특징: 새롭고 명확한 정체성",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-12",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7492",
+      "mass_date": "2026-12-13",
+      "priest": "전삼용",
+      "excerpt": "전삼용 요셉 신부님 나해 대림 제3주일 복음: 루카 1,6-8.19-28 빛…"
+    },
+    {
+      "id": "daum_bbadaking_8023",
+      "title": "2026년 12월 13일 대림 제3주일(자선주일)",
+      "author": "빠다킹신부",
+      "date": "2026-12-12",
+      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8023",
+      "mass_date": "2026-12-13",
+      "priest": "조명연",
+      "excerpt": "원하는 것과 좋아하는 것을 구별할 필요가 있습니다."
+    },
+    {
+      "id": "daum_bbadaking_2299",
+      "title": "2026년 12월 13일 대림 제3주일(자선주일)",
+      "author": "박 베로니카",
+      "date": "2026-12-12",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2299",
+      "mass_date": "2026-12-13",
+      "priest": "양승국",
+      "excerpt": "나는 길이 아니라 이정표, 주인공이 아니라 조연배우입니다!"
+    },
     {
       "id": "daum_catholicsb_7491",
       "title": "전삼용 요셉 신부 / 나해 대림 제2주간 토요일 - 성령의 땔감은 우리 자신",
@@ -58,46 +88,6 @@
       "mass_date": "2026-12-12",
       "priest": "양승국",
       "excerpt": "외롭고 쓸쓸하며 박해와 추방이 일상인 예언자의 삶!"
-    },
-    {
-      "id": "daum_catholicsb_7490",
-      "title": "전삼용 요셉 신부 / 대림 제2주간 금요일 - 누가 사기꾼인지 알아내는 법",
-      "author": "효재마리아(수풀)",
-      "date": "2026-12-10",
-      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7490",
-      "mass_date": "2026-12-11",
-      "priest": "전삼용",
-      "excerpt": "전삼용 요셉 신부님 나해 대림 제2주간 금요일 복음: 마태오 11,16-19…"
-    },
-    {
-      "id": "daum_bbadaking_8021",
-      "title": "2026년 12월 11일 대림 제2주간 금요일",
-      "author": "빠다킹신부",
-      "date": "2026-12-10",
-      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8021",
-      "mass_date": "2026-12-11",
-      "priest": "조명연",
-      "excerpt": "현대인은 스마트폰과 거의 한 몸처럼 붙어 삽니다."
-    },
-    {
-      "id": "daum_bbadaking_2297",
-      "title": "2026년 12월 11일 대림 제2주간 금요일",
-      "author": "박 베로니카",
-      "date": "2026-12-11",
-      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2297",
-      "mass_date": "2026-12-11",
-      "priest": "양승국",
-      "excerpt": "내려오시는 하느님께 호응하며 올라가는 대림 시기!"
-    },
-    {
-      "id": "2141538",
-      "title": "김건태 신부님_조욱현 신부님 묵상",
-      "author": "최원석",
-      "date": "2026-12-11",
-      "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141538&menu=4770",
-      "mass_date": "2026-12-11",
-      "priest": "김건태",
-      "excerpt": "안녕하세요."
     }
   ]
 }

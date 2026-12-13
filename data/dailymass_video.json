@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-12 11:28",
+  "updated": "2026-12-13 10:10",
   "channel": "cpbc TV · 가톨릭평화방송",
   "playlistId": "PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "count": 14,
   "videos": [
+    {
+      "videoId": "Kv-RNFD3SYQ",
+      "date": "2026-12-13",
+      "liturgy": "대림 제3주일",
+      "priest": "여진천 폰시아노 신부",
+      "url": "https://www.youtube.com/watch?v=Kv-RNFD3SYQ&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
+    },
     {
       "videoId": "1axWeFS_fL0",
       "date": "2026-12-12",
@@ -95,13 +102,6 @@
       "liturgy": "성 안드레아 사도 축일",
       "priest": "트란 티엔 끄엉 안토니오 신부",
       "url": "https://www.youtube.com/watch?v=m9csxNYkrTw&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
-    },
-    {
-      "videoId": "3glUIsMSaGI",
-      "date": "2026-11-29",
-      "liturgy": "대림 제1주일",
-      "priest": "강명호 마르코 신부",
-      "url": "https://www.youtube.com/watch?v=3glUIsMSaGI&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
     }
   ]
 }

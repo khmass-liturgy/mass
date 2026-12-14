@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13 13:15",
-  "cutoff": "2026-12-12",
+  "updated": "2026-12-14 12:40",
+  "cutoff": "2026-12-13",
   "days": 2,
   "names": [
     "김건태",
@@ -17,8 +17,38 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 7,
+  "count": 6,
   "posts": [
+    {
+      "id": "daum_catholicsb_7493",
+      "title": "전삼용 요셉 신부 / 대림 제3주간 월요일 - 어떠한 사람을 봉사자로 뽑을 것인가?",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-13",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7493",
+      "mass_date": "2026-12-14",
+      "priest": "전삼용",
+      "excerpt": "전삼용 요셉 신부님 나해 대림 제3주간 월요일 복음: 마태오 21,23-27…"
+    },
+    {
+      "id": "daum_bbadaking_8024",
+      "title": "2026년 12월 14일 십자가의 성 요한 사제 학자 기념일",
+      "author": "빠다킹신부",
+      "date": "2026-12-13",
+      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8024",
+      "mass_date": "2026-12-14",
+      "priest": "조명연",
+      "excerpt": "어렸을 때, 천자문을 알려주는 노래가 있어서 친구들과 노래를 불렀던 기억이…"
+    },
+    {
+      "id": "daum_bbadaking_2300",
+      "title": "2026년 12월 14일 십자가의 성 요한 사제 학자 기념일",
+      "author": "박 베로니카",
+      "date": "2026-12-14",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2300",
+      "mass_date": "2026-12-14",
+      "priest": "양승국",
+      "excerpt": "힘겨운 시대를 위한 하느님의 선물, 성인성녀!"
+    },
     {
       "id": "daum_catholicsb_7492",
       "title": "전삼용 요셉 신부 / 대림 제3주일 - 빛을 만난 이의 특징: 새롭고 명확한 정체성",
@@ -48,46 +78,6 @@
       "mass_date": "2026-12-13",
       "priest": "양승국",
       "excerpt": "나는 길이 아니라 이정표, 주인공이 아니라 조연배우입니다!"
-    },
-    {
-      "id": "daum_catholicsb_7491",
-      "title": "전삼용 요셉 신부 / 나해 대림 제2주간 토요일 - 성령의 땔감은 우리 자신",
-      "author": "효재마리아(수풀)",
-      "date": "2026-12-11",
-      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7491",
-      "mass_date": "2026-12-12",
-      "priest": "전삼용",
-      "excerpt": "전삼용 요셉 신부님 나해 대림 제2주간 토요일 복음: 마태오 17,10-13…"
-    },
-    {
-      "id": "daum_bbadaking_8022",
-      "title": "2026년 12월 12일 대림 제2주간 토요일",
-      "author": "빠다킹신부",
-      "date": "2026-12-11",
-      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8022",
-      "mass_date": "2026-12-12",
-      "priest": "조명연",
-      "excerpt": "영국 극작가 조지 버나드 쇼는 어느 날 영국의 유명한 예술 평론가들을 모아…"
-    },
-    {
-      "id": "daum_bbadaking_234",
-      "title": "새로운 포장지로 탈바꿈한 율법이 우리의 정신,의식,사고속에 깊게 뿌리박고 우…",
-      "author": "환희 평화",
-      "date": "2026-12-12",
-      "url": "https://m.cafe.daum.net/bbadaking/LxKw/234",
-      "mass_date": "2026-12-12",
-      "priest": "김경진",
-      "excerpt": ""
-    },
-    {
-      "id": "daum_bbadaking_2298",
-      "title": "2026년 12월 12일 대림 제2주간 토요일",
-      "author": "박 베로니카",
-      "date": "2026-12-11",
-      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2298",
-      "mass_date": "2026-12-12",
-      "priest": "양승국",
-      "excerpt": "외롭고 쓸쓸하며 박해와 추방이 일상인 예언자의 삶!"
     }
   ]
 }

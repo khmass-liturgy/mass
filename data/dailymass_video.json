@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-13 10:10",
+  "updated": "2026-12-14 09:54",
   "channel": "cpbc TV · 가톨릭평화방송",
   "playlistId": "PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "count": 14,
   "videos": [
+    {
+      "videoId": "n5KNKRnsths",
+      "date": "2026-12-14",
+      "liturgy": "십자가의 성 요한 사제 학자 기념일",
+      "priest": "구본용 안토니오 신부",
+      "url": "https://www.youtube.com/watch?v=n5KNKRnsths&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
+    },
     {
       "videoId": "Kv-RNFD3SYQ",
       "date": "2026-12-13",
@@ -95,13 +102,6 @@
       "liturgy": "대림 제1주간 화요일",
       "priest": "김병규 대건안드레아 신부",
       "url": "https://www.youtube.com/watch?v=YjGBkdfGhB8&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
-    },
-    {
-      "videoId": "m9csxNYkrTw",
-      "date": "2026-11-30",
-      "liturgy": "성 안드레아 사도 축일",
-      "priest": "트란 티엔 끄엉 안토니오 신부",
-      "url": "https://www.youtube.com/watch?v=m9csxNYkrTw&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
     }
   ]
 }

@@ -1,9 +1,15 @@
 {
-  "updated": "2026-12-14 09:51",
+  "updated": "2026-12-15 00:36",
   "channelId": "UC-0yMi0sXeG2HYmKCzwM7sQ",
   "channelUrl": "https://www.youtube.com/channel/UC-0yMi0sXeG2HYmKCzwM7sQ",
   "count": 10,
   "videos": [
+    {
+      "videoId": "OHmCBxmCfw8",
+      "date": "2026-12-15",
+      "title": "대림 제3주간 화요일",
+      "url": "https://www.youtube.com/watch?v=OHmCBxmCfw8"
+    },
     {
       "videoId": "jHOEZRfPcNA",
       "date": "2026-12-14",
@@ -57,12 +63,6 @@
       "date": "2026-12-06",
       "title": "대림 제2주일",
       "url": "https://www.youtube.com/watch?v=ivNK7mDFtA0"
-    },
-    {
-      "videoId": "BKt4f2nqQi8",
-      "date": "2026-12-05",
-      "title": "토요일 복되신 동정 마리아 신심 미사",
-      "url": "https://www.youtube.com/watch?v=BKt4f2nqQi8"
     }
   ]
 }

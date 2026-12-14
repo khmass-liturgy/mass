@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-13 18:05",
+  "updated": "2026-12-14 09:52",
   "channelId": "UCYqj-Z1LhisC9nAXMv-ZBWw",
   "channelUrl": "https://www.youtube.com/channel/UCYqj-Z1LhisC9nAXMv-ZBWw",
-  "videoId": "H9xwNN1LDOk",
-  "date": "2026-12-13",
-  "label": "2026년 12월 13일대림 제3주일(자선 주일)",
-  "title": "생활성서 듣는 #소금항아리 [2026년 12월 13일 대림 제3주일(자선 주일)](전혜진 요세피나 수녀) #매일미사#복음묵상#Gospel#Korean",
+  "videoId": "Sh1ED7jy1Us",
+  "date": "2026-12-14",
+  "label": "2026년 12월 14일십자가의 성 요한 사제 학자 기념일",
+  "title": "생활성서 듣는 #소금항아리 [2026년 12월 14일 십자가의 성 요한 사제 학자 기념일](전혜진 요세피나 수녀) #매일미사#복음묵상#Gospel#Korean",
   "published": "",
-  "url": "https://www.youtube.com/watch?v=H9xwNN1LDOk",
+  "url": "https://www.youtube.com/watch?v=Sh1ED7jy1Us",
   "count": 10,
   "videos": [
+    {
+      "videoId": "Sh1ED7jy1Us",
+      "date": "2026-12-14",
+      "label": "2026년 12월 14일십자가의 성 요한 사제 학자 기념일",
+      "title": "생활성서 듣는 #소금항아리 [2026년 12월 14일 십자가의 성 요한 사제 학자 기념일](전혜진 요세피나 수녀) #매일미사#복음묵상#Gospel#Korean",
+      "published": "",
+      "url": "https://www.youtube.com/watch?v=Sh1ED7jy1Us"
+    },
     {
       "videoId": "H9xwNN1LDOk",
       "date": "2026-12-13",
@@ -81,14 +89,6 @@
       "title": "생활성서 듣는 #소금항아리 [2026년 12월 5일 대림 제1주간 토요일](박성재 엠마누엘 신부) #매일미사#복음묵상#Gospel#Korean",
       "published": "",
       "url": "https://www.youtube.com/watch?v=hGHn7GLzxHw"
-    },
-    {
-      "videoId": "hwOBGN8mYDg",
-      "date": "2026-12-04",
-      "label": "2026년 12월 4일대림 제1주간 금요일",
-      "title": "생활성서 듣는 #소금항아리 [2026년 12월 4일 대림 제1주간 금요일](박성재 엠마누엘 신부) #매일미사#복음묵상#Gospel#Korean",
-      "published": "",
-      "url": "https://www.youtube.com/watch?v=hwOBGN8mYDg"
     }
   ]
 }

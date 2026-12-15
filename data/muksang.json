@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14 12:40",
-  "cutoff": "2026-12-13",
+  "updated": "2026-12-15 18:57",
+  "cutoff": "2026-12-14",
   "days": 2,
   "names": [
     "김건태",
@@ -17,8 +17,58 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 6,
+  "count": 9,
   "posts": [
+    {
+      "id": "daum_catholicsb_7495",
+      "title": "전삼용 요셉 신부 / 대림 제3주간 수요일 - 공부 잘하는 가장 완전한 방법",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-15",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7495",
+      "mass_date": "2026-12-16",
+      "priest": "전삼용",
+      "excerpt": "전삼용 요셉 신부님 나해 대림 제3주간 수요일 복음: 루카 7,18ㄴ-23…"
+    },
+    {
+      "id": "daum_catholicsb_7494",
+      "title": "전삼용 요셉 신부 / 대림 제3주간 화요일 - 믿음이 자기 암시에 불과하다고?",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-14",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7494",
+      "mass_date": "2026-12-15",
+      "priest": "전삼용",
+      "excerpt": "전삼용 요셉 신부님 2020년 나해 대림 제3주간 화요일 복음: 마태오 21…"
+    },
+    {
+      "id": "daum_bbadaking_8025",
+      "title": "2026년 12월 15일 대림 제3주간 화요일",
+      "author": "빠다킹신부",
+      "date": "2026-12-14",
+      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8025",
+      "mass_date": "2026-12-15",
+      "priest": "조명연",
+      "excerpt": "유대인의 옛 동화에 이런 내용이 있습니다."
+    },
+    {
+      "id": "daum_bbadaking_2301",
+      "title": "2026년 12월 15일 대림 제3주간 화요일",
+      "author": "박 베로니카",
+      "date": "2026-12-15",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2301",
+      "mass_date": "2026-12-15",
+      "priest": "양승국",
+      "excerpt": "우리의 신분이나 걸치고 있는 옷이 천국의 보증수표가 되지 못합니다!"
+    },
+    {
+      "id": "2141744",
+      "title": "김건태 신부님_조욱현 신부님 묵상",
+      "author": "최원석",
+      "date": "2026-12-15",
+      "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141744&menu=4770",
+      "mass_date": "2026-12-15",
+      "priest": "김건태",
+      "excerpt": "안녕하세요."
+    },
     {
       "id": "daum_catholicsb_7493",
       "title": "전삼용 요셉 신부 / 대림 제3주간 월요일 - 어떠한 사람을 봉사자로 뽑을 것인가?",
@@ -50,34 +100,14 @@
       "excerpt": "힘겨운 시대를 위한 하느님의 선물, 성인성녀!"
     },
     {
-      "id": "daum_catholicsb_7492",
-      "title": "전삼용 요셉 신부 / 대림 제3주일 - 빛을 만난 이의 특징: 새롭고 명확한 정체성",
-      "author": "효재마리아(수풀)",
-      "date": "2026-12-12",
-      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7492",
-      "mass_date": "2026-12-13",
-      "priest": "전삼용",
-      "excerpt": "전삼용 요셉 신부님 나해 대림 제3주일 복음: 루카 1,6-8.19-28 빛…"
-    },
-    {
-      "id": "daum_bbadaking_8023",
-      "title": "2026년 12월 13일 대림 제3주일(자선주일)",
-      "author": "빠다킹신부",
-      "date": "2026-12-12",
-      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8023",
-      "mass_date": "2026-12-13",
-      "priest": "조명연",
-      "excerpt": "원하는 것과 좋아하는 것을 구별할 필요가 있습니다."
-    },
-    {
-      "id": "daum_bbadaking_2299",
-      "title": "2026년 12월 13일 대림 제3주일(자선주일)",
-      "author": "박 베로니카",
-      "date": "2026-12-12",
-      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2299",
-      "mass_date": "2026-12-13",
-      "priest": "양승국",
-      "excerpt": "나는 길이 아니라 이정표, 주인공이 아니라 조연배우입니다!"
+      "id": "2141679",
+      "title": "김건태 신부님_조욱현 신부님 묵상",
+      "author": "최원석",
+      "date": "2026-12-14",
+      "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141679&menu=4770",
+      "mass_date": "2026-12-14",
+      "priest": "김건태",
+      "excerpt": "안녕하세요."
     }
   ]
 }

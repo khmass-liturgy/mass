@@ -1,9 +1,15 @@
 {
-  "updated": "2026-12-15 00:36",
+  "updated": "2026-12-16 00:24",
   "channelId": "UC-0yMi0sXeG2HYmKCzwM7sQ",
   "channelUrl": "https://www.youtube.com/channel/UC-0yMi0sXeG2HYmKCzwM7sQ",
   "count": 10,
   "videos": [
+    {
+      "videoId": "Zsv36sy1K7E",
+      "date": "2026-12-16",
+      "title": "대림 제3주간 수요일",
+      "url": "https://www.youtube.com/watch?v=Zsv36sy1K7E"
+    },
     {
       "videoId": "OHmCBxmCfw8",
       "date": "2026-12-15",
@@ -57,12 +63,6 @@
       "date": "2026-12-07",
       "title": "월요일 성 암브로시오 주교 학자 기념일",
       "url": "https://www.youtube.com/watch?v=1bpDKifxJ2k"
-    },
-    {
-      "videoId": "ivNK7mDFtA0",
-      "date": "2026-12-06",
-      "title": "대림 제2주일",
-      "url": "https://www.youtube.com/watch?v=ivNK7mDFtA0"
     }
   ]
 }

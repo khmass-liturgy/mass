@@ -1,17 +1,24 @@
 {
-  "updated": "2026-12-14 14:40",
-  "date": "2026-12-14",
-  "topicIndex": 11,
-  "topic": "서로를 필요로 하는 우리",
-  "query": "모든 것은 연결되어 있다 찬미받으소서",
+  "updated": "2026-12-15 20:59",
+  "date": "2026-12-15",
+  "topicIndex": 12,
+  "topic": "삼위일체와 피조물의 관계",
+  "query": "삼위일체 피조물 찬미받으소서",
   "video": {
-    "videoId": "vxXCyhpHioQ",
-    "title": "[찬미받으소서] - 우리는 서로 연결되어 있습니다.",
-    "channel": "어안채",
-    "duration": 540,
-    "published": "4년 전"
+    "videoId": "W42757_X6kM",
+    "title": "나하빛과 기도하기 | 그리스도인들이 피조물과 함께 드리는 기도 | 프란치스코 교황 회칙 ‘찬미받으소서’",
+    "channel": "나하빛_NaHaBit",
+    "duration": 247,
+    "published": "5년 전"
   },
   "more": [
+    {
+      "videoId": "IECeA4hqyRI",
+      "title": "[교황님과 함께하는] 그리스도인들이 피조물과 함께 드리는 기도 (배경음악 있음, 회칙 '찬미받으소서' 기도문)",
+      "channel": "열일곱이다 - 가톨릭 찬양크루",
+      "duration": 284,
+      "published": "5년 전"
+    },
     {
       "videoId": "jk2_m2MkmLc",
       "title": "찬미받으소서 교리 영상 _ 세 번째",
@@ -20,25 +27,18 @@
       "published": "4년 전"
     },
     {
-      "videoId": "rzZFt1X9UBU",
-      "title": "삼척 탈탈탈기후 미사 26년 7월 15일 -성골롬반외방선교회 함페트릭신부님-",
-      "channel": "samcheok bada",
-      "duration": 519,
-      "published": "4개월 전"
-    },
-    {
-      "videoId": "gPT-nl8ZrFU",
-      "title": "농민주일 | 우리농 왔지요",
-      "channel": "김신부의 Rainbow",
-      "duration": 1017,
-      "published": "3년 전"
-    },
-    {
-      "videoId": "dc4Axh8u-Vk",
-      "title": "강론릴레이-200401사순제5주간수요일-???신부님",
-      "channel": "신소재: 가톨릭 놀이터",
-      "duration": 357,
+      "videoId": "XFMHrhnsad4",
+      "title": "6화. [아일찬] - 아침에 일어나 찬미받으소서! - 05. 접근법과 행동 방식1 (방경석 알로이시오 신부)",
+      "channel": "St.Andrew Kim Korean Church in Seattle",
+      "duration": 1715,
       "published": "6년 전"
+    },
+    {
+      "videoId": "Ah8zUSowUsA",
+      "title": "주일 저녁 [여러분이 행복하기를, 주님께 위로받기를 바랍니다.] 2024년 9월 1일, 연중 제22주일 (이병근 신부) 원당동 성당",
+      "channel": "병근병근 신부",
+      "duration": 721,
+      "published": "2년 전"
     }
   ],
   "topics": [
@@ -592,22 +592,15 @@
       ]
     },
     "삼위일체와 피조물의 관계": {
-      "date": "2026-11-23",
+      "date": "2026-12-15",
       "video": {
-        "videoId": "Q1vv4SYUGSc",
-        "title": "그리스도인들이 피조물과 함께 드리는 기도(프란치스코 교황 회칙 「찬미받으소서」 개정판)",
-        "channel": "로사리아",
-        "duration": 217,
-        "published": "4년 전"
+        "videoId": "W42757_X6kM",
+        "title": "나하빛과 기도하기 | 그리스도인들이 피조물과 함께 드리는 기도 | 프란치스코 교황 회칙 ‘찬미받으소서’",
+        "channel": "나하빛_NaHaBit",
+        "duration": 247,
+        "published": "5년 전"
       },
       "more": [
-        {
-          "videoId": "W42757_X6kM",
-          "title": "나하빛과 기도하기 | 그리스도인들이 피조물과 함께 드리는 기도 | 프란치스코 교황 회칙 ‘찬미받으소서’",
-          "channel": "나하빛_NaHaBit",
-          "duration": 247,
-          "published": "5년 전"
-        },
         {
           "videoId": "IECeA4hqyRI",
           "title": "[교황님과 함께하는] 그리스도인들이 피조물과 함께 드리는 기도 (배경음악 있음, 회칙 '찬미받으소서' 기도문)",
@@ -623,11 +616,18 @@
           "published": "4년 전"
         },
         {
-          "videoId": "vxXCyhpHioQ",
-          "title": "[찬미받으소서] - 우리는 서로 연결되어 있습니다.",
-          "channel": "어안채",
-          "duration": 540,
-          "published": "3년 전"
+          "videoId": "XFMHrhnsad4",
+          "title": "6화. [아일찬] - 아침에 일어나 찬미받으소서! - 05. 접근법과 행동 방식1 (방경석 알로이시오 신부)",
+          "channel": "St.Andrew Kim Korean Church in Seattle",
+          "duration": 1715,
+          "published": "6년 전"
+        },
+        {
+          "videoId": "Ah8zUSowUsA",
+          "title": "주일 저녁 [여러분이 행복하기를, 주님께 위로받기를 바랍니다.] 2024년 9월 1일, 연중 제22주일 (이병근 신부) 원당동 성당",
+          "channel": "병근병근 신부",
+          "duration": 721,
+          "published": "2년 전"
         }
       ]
     },
@@ -1136,6 +1136,10 @@
     {
       "date": "2026-12-14",
       "videoId": "vxXCyhpHioQ"
+    },
+    {
+      "date": "2026-12-15",
+      "videoId": "W42757_X6kM"
     }
   ]
 }

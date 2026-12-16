@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16 14:50",
-  "cutoff": "2026-12-15",
+  "updated": "2026-12-17 05:58",
+  "cutoff": "2026-12-16",
   "days": 2,
   "names": [
     "김건태",
@@ -17,8 +17,38 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 8,
+  "count": 7,
   "posts": [
+    {
+      "id": "daum_catholicsb_7496",
+      "title": "전삼용 요셉 신부 / 나해 12월 17일 - 과거의 모든 기억을 감사의 역사로 바꿔야 하는 이유; 현재의 감사를",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-16",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7496",
+      "mass_date": "2026-12-17",
+      "priest": "전삼용",
+      "excerpt": "마태오 1,1-17 과거의 모든 기억을 감사의 역사로 바꿔야 하는 이유; 현…"
+    },
+    {
+      "id": "daum_bbadaking_8027",
+      "title": "2026년 12월 17일",
+      "author": "빠다킹신부",
+      "date": "2026-12-16",
+      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8027",
+      "mass_date": "2026-12-17",
+      "priest": "조명연",
+      "excerpt": "작심삼일(作心三日)이라는 말을 자주 사용합니다."
+    },
+    {
+      "id": "daum_bbadaking_2304",
+      "title": "2026년 12월 17일 목요일",
+      "author": "박 베로니카",
+      "date": "2026-12-17",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2304",
+      "mass_date": "2026-12-17",
+      "priest": "양승국",
+      "excerpt": "우리 안간과 제대로 엮여버린 하느님!"
+    },
     {
       "id": "daum_catholicsb_7495",
       "title": "전삼용 요셉 신부 / 대림 제3주간 수요일 - 공부 잘하는 가장 완전한 방법",
@@ -58,46 +88,6 @@
       "mass_date": "2026-12-16",
       "priest": "양승국",
       "excerpt": "말보다는 행동으로 보여주시는 주님!"
-    },
-    {
-      "id": "daum_catholicsb_7494",
-      "title": "전삼용 요셉 신부 / 대림 제3주간 화요일 - 믿음이 자기 암시에 불과하다고?",
-      "author": "효재마리아(수풀)",
-      "date": "2026-12-14",
-      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7494",
-      "mass_date": "2026-12-15",
-      "priest": "전삼용",
-      "excerpt": "전삼용 요셉 신부님 2020년 나해 대림 제3주간 화요일 복음: 마태오 21…"
-    },
-    {
-      "id": "daum_bbadaking_8025",
-      "title": "2026년 12월 15일 대림 제3주간 화요일",
-      "author": "빠다킹신부",
-      "date": "2026-12-14",
-      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8025",
-      "mass_date": "2026-12-15",
-      "priest": "조명연",
-      "excerpt": "유대인의 옛 동화에 이런 내용이 있습니다."
-    },
-    {
-      "id": "daum_bbadaking_2301",
-      "title": "2026년 12월 15일 대림 제3주간 화요일",
-      "author": "박 베로니카",
-      "date": "2026-12-15",
-      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2301",
-      "mass_date": "2026-12-15",
-      "priest": "양승국",
-      "excerpt": "우리의 신분이나 걸치고 있는 옷이 천국의 보증수표가 되지 못합니다!"
-    },
-    {
-      "id": "2141744",
-      "title": "김건태 신부님_조욱현 신부님 묵상",
-      "author": "최원석",
-      "date": "2026-12-15",
-      "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141744&menu=4770",
-      "mass_date": "2026-12-15",
-      "priest": "김건태",
-      "excerpt": "안녕하세요."
     }
   ]
 }

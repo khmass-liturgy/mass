@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15 18:57",
-  "cutoff": "2026-12-14",
+  "updated": "2026-12-16 14:50",
+  "cutoff": "2026-12-15",
   "days": 2,
   "names": [
     "김건태",
@@ -17,7 +17,7 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 9,
+  "count": 8,
   "posts": [
     {
       "id": "daum_catholicsb_7495",
@@ -28,6 +28,36 @@
       "mass_date": "2026-12-16",
       "priest": "전삼용",
       "excerpt": "전삼용 요셉 신부님 나해 대림 제3주간 수요일 복음: 루카 7,18ㄴ-23…"
+    },
+    {
+      "id": "daum_bbadaking_8026",
+      "title": "2026년 12월 16일 대림 제3주간 수요일",
+      "author": "빠다킹신부",
+      "date": "2026-12-15",
+      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8026",
+      "mass_date": "2026-12-16",
+      "priest": "조명연",
+      "excerpt": "층간 소음이 사회적으로 큰 이슈가 될 때가 많습니다."
+    },
+    {
+      "id": "daum_bbadaking_235",
+      "title": "우리가 고통받을 때 주님께서도 애끓는 마음 금할 길이 없고 우리가 즐거워할…",
+      "author": "환희 평화",
+      "date": "2026-12-16",
+      "url": "https://m.cafe.daum.net/bbadaking/LxKw/235",
+      "mass_date": "2026-12-16",
+      "priest": "김경진",
+      "excerpt": ""
+    },
+    {
+      "id": "daum_bbadaking_2303",
+      "title": "2026년 12월 16일 대림 제3주간 수요일",
+      "author": "박 베로니카",
+      "date": "2026-12-15",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2303",
+      "mass_date": "2026-12-16",
+      "priest": "양승국",
+      "excerpt": "말보다는 행동으로 보여주시는 주님!"
     },
     {
       "id": "daum_catholicsb_7494",
@@ -66,46 +96,6 @@
       "date": "2026-12-15",
       "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141744&menu=4770",
       "mass_date": "2026-12-15",
-      "priest": "김건태",
-      "excerpt": "안녕하세요."
-    },
-    {
-      "id": "daum_catholicsb_7493",
-      "title": "전삼용 요셉 신부 / 대림 제3주간 월요일 - 어떠한 사람을 봉사자로 뽑을 것인가?",
-      "author": "효재마리아(수풀)",
-      "date": "2026-12-13",
-      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7493",
-      "mass_date": "2026-12-14",
-      "priest": "전삼용",
-      "excerpt": "전삼용 요셉 신부님 나해 대림 제3주간 월요일 복음: 마태오 21,23-27…"
-    },
-    {
-      "id": "daum_bbadaking_8024",
-      "title": "2026년 12월 14일 십자가의 성 요한 사제 학자 기념일",
-      "author": "빠다킹신부",
-      "date": "2026-12-13",
-      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8024",
-      "mass_date": "2026-12-14",
-      "priest": "조명연",
-      "excerpt": "어렸을 때, 천자문을 알려주는 노래가 있어서 친구들과 노래를 불렀던 기억이…"
-    },
-    {
-      "id": "daum_bbadaking_2300",
-      "title": "2026년 12월 14일 십자가의 성 요한 사제 학자 기념일",
-      "author": "박 베로니카",
-      "date": "2026-12-14",
-      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2300",
-      "mass_date": "2026-12-14",
-      "priest": "양승국",
-      "excerpt": "힘겨운 시대를 위한 하느님의 선물, 성인성녀!"
-    },
-    {
-      "id": "2141679",
-      "title": "김건태 신부님_조욱현 신부님 묵상",
-      "author": "최원석",
-      "date": "2026-12-14",
-      "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2141679&menu=4770",
-      "mass_date": "2026-12-14",
       "priest": "김건태",
       "excerpt": "안녕하세요."
     }

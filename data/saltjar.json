@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-16 18:29",
+  "updated": "2026-12-17 07:11",
   "channelId": "UCYqj-Z1LhisC9nAXMv-ZBWw",
   "channelUrl": "https://www.youtube.com/channel/UCYqj-Z1LhisC9nAXMv-ZBWw",
-  "videoId": "nPLLm_3bfH4",
-  "date": "2026-12-16",
-  "label": "2026년 12월 16일대림 제3주간 수요일",
-  "title": "생활성서 듣는 #소금항아리 [2026년 12월 16일 대림 제3주간 수요일](전혜진 요세피나 수녀) #매일미사#복음묵상#Gospel#Korean",
+  "videoId": "ig0fb35TI1Y",
+  "date": "2026-12-17",
+  "label": "2026년 12월 17일",
+  "title": "생활성서 듣는 #소금항아리 [2026년 12월 17일](전혜진 요세피나 수녀) #매일미사#복음묵상#Gospel#Korean",
   "published": "",
-  "url": "https://www.youtube.com/watch?v=nPLLm_3bfH4",
+  "url": "https://www.youtube.com/watch?v=ig0fb35TI1Y",
   "count": 10,
   "videos": [
+    {
+      "videoId": "ig0fb35TI1Y",
+      "date": "2026-12-17",
+      "label": "2026년 12월 17일",
+      "title": "생활성서 듣는 #소금항아리 [2026년 12월 17일](전혜진 요세피나 수녀) #매일미사#복음묵상#Gospel#Korean",
+      "published": "",
+      "url": "https://www.youtube.com/watch?v=ig0fb35TI1Y"
+    },
     {
       "videoId": "nPLLm_3bfH4",
       "date": "2026-12-16",
@@ -81,14 +89,6 @@
       "title": "생활성서 듣는 #소금항아리 [2026년 12월 8일 한국 교회의 수호자, 원죄 없이 잉태되신 복되신 동정 마리아 대축일](박성재 엠마누엘 신부) #매일미사#복음묵상#Gospel",
       "published": "",
       "url": "https://www.youtube.com/watch?v=_pk428Ttxe0"
-    },
-    {
-      "videoId": "-PA0mvuMgCs",
-      "date": "2026-12-07",
-      "label": "2026년 12월 7일성 암브로시오 주교 학자 기념일",
-      "title": "생활성서 듣는 #소금항아리 [2026년 12월 7일 성 암브로시오 주교 학자 기념일](박성재 엠마누엘 신부) #매일미사#복음묵상#Gospel#Korean",
-      "published": "",
-      "url": "https://www.youtube.com/watch?v=-PA0mvuMgCs"
     }
   ]
 }

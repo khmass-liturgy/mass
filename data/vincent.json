@@ -1,9 +1,15 @@
 {
-  "updated": "2026-12-17 10:46",
+  "updated": "2026-12-18 00:46",
   "channelId": "UC-0yMi0sXeG2HYmKCzwM7sQ",
   "channelUrl": "https://www.youtube.com/channel/UC-0yMi0sXeG2HYmKCzwM7sQ",
   "count": 10,
   "videos": [
+    {
+      "videoId": "tq7i-4EVPPQ",
+      "date": "2026-12-18",
+      "title": "금요일",
+      "url": "https://www.youtube.com/watch?v=tq7i-4EVPPQ"
+    },
     {
       "videoId": "_gFu7rz1rVo",
       "date": "2026-12-17",
@@ -57,12 +63,6 @@
       "date": "2026-12-09",
       "title": "대림 제2주간 수요일",
       "url": "https://www.youtube.com/watch?v=Nmh6Z0QKHzc"
-    },
-    {
-      "videoId": "FDG5LXIlNbY",
-      "date": "2026-12-08",
-      "title": "한국 교회의 수호자, 원죄 없이 잉태되신 복되신 동정 마리아 대축일",
-      "url": "https://www.youtube.com/watch?v=FDG5LXIlNbY"
     }
   ]
 }

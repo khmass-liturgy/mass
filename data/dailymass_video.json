@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-17 04:27",
+  "updated": "2026-12-18 00:48",
   "channel": "cpbc TV · 가톨릭평화방송",
   "playlistId": "PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "count": 14,
   "videos": [
+    {
+      "videoId": "cHtCGEdZrfQ",
+      "date": "2026-12-17",
+      "liturgy": "",
+      "priest": "권웅용 라자로 신부",
+      "url": "https://www.youtube.com/watch?v=cHtCGEdZrfQ&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
+    },
     {
       "videoId": "eh7_3MbWF4g",
       "date": "2026-12-16",
@@ -95,13 +102,6 @@
       "liturgy": "대림 제1주간 금요일",
       "priest": "유재선 안드레아 신부",
       "url": "https://www.youtube.com/watch?v=RqH79UJw30M&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
-    },
-    {
-      "videoId": "5hK1jhgoAwI",
-      "date": "2026-12-03",
-      "liturgy": "성 프란치스코 하비에르 사제 기념일",
-      "priest": "김병규 대건안드레아 신부",
-      "url": "https://www.youtube.com/watch?v=5hK1jhgoAwI&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
     }
   ]
 }

@@ -1,9 +1,15 @@
 {
-  "updated": "2026-12-16 18:29",
+  "updated": "2026-12-17 10:46",
   "channelId": "UC-0yMi0sXeG2HYmKCzwM7sQ",
   "channelUrl": "https://www.youtube.com/channel/UC-0yMi0sXeG2HYmKCzwM7sQ",
   "count": 10,
   "videos": [
+    {
+      "videoId": "_gFu7rz1rVo",
+      "date": "2026-12-17",
+      "title": "목요일",
+      "url": "https://www.youtube.com/watch?v=_gFu7rz1rVo"
+    },
     {
       "videoId": "Zsv36sy1K7E",
       "date": "2026-12-16",
@@ -57,12 +63,6 @@
       "date": "2026-12-08",
       "title": "한국 교회의 수호자, 원죄 없이 잉태되신 복되신 동정 마리아 대축일",
       "url": "https://www.youtube.com/watch?v=FDG5LXIlNbY"
-    },
-    {
-      "videoId": "1bpDKifxJ2k",
-      "date": "2026-12-07",
-      "title": "월요일 성 암브로시오 주교 학자 기념일",
-      "url": "https://www.youtube.com/watch?v=1bpDKifxJ2k"
     }
   ]
 }

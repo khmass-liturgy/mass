@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17 18:33",
-  "cutoff": "2026-12-16",
+  "updated": "2026-12-18 02:52",
+  "cutoff": "2026-12-17",
   "days": 2,
   "names": [
     "김건태",
@@ -17,7 +17,7 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 9,
+  "count": 7,
   "posts": [
     {
       "id": "daum_catholicsb_7497",
@@ -28,6 +28,26 @@
       "mass_date": "2026-12-18",
       "priest": "전삼용",
       "excerpt": "전삼용 요셉 신부님 나해 12월 18일 마태오 1,18-24 예수님께서 견디…"
+    },
+    {
+      "id": "daum_bbadaking_8028",
+      "title": "2026년 12월 18일",
+      "author": "빠다킹신부",
+      "date": "2026-12-17",
+      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8028",
+      "mass_date": "2026-12-18",
+      "priest": "조명연",
+      "excerpt": "거미가 있습니다."
+    },
+    {
+      "id": "daum_bbadaking_2305",
+      "title": "2026년 12월 18일 금요일",
+      "author": "박 베로니카",
+      "date": "2026-12-18",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2305",
+      "mass_date": "2026-12-18",
+      "priest": "양승국",
+      "excerpt": "아무 말 없이 충실히 인류 구원사업에 기여하신 성 요셉!"
     },
     {
       "id": "daum_catholicsb_7496",
@@ -68,46 +88,6 @@
       "mass_date": "2026-12-17",
       "priest": "양승국",
       "excerpt": "우리 안간과 제대로 엮여버린 하느님!"
-    },
-    {
-      "id": "daum_catholicsb_7495",
-      "title": "전삼용 요셉 신부 / 대림 제3주간 수요일 - 공부 잘하는 가장 완전한 방법",
-      "author": "효재마리아(수풀)",
-      "date": "2026-12-15",
-      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7495",
-      "mass_date": "2026-12-16",
-      "priest": "전삼용",
-      "excerpt": "전삼용 요셉 신부님 나해 대림 제3주간 수요일 복음: 루카 7,18ㄴ-23…"
-    },
-    {
-      "id": "daum_bbadaking_8026",
-      "title": "2026년 12월 16일 대림 제3주간 수요일",
-      "author": "빠다킹신부",
-      "date": "2026-12-15",
-      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8026",
-      "mass_date": "2026-12-16",
-      "priest": "조명연",
-      "excerpt": "층간 소음이 사회적으로 큰 이슈가 될 때가 많습니다."
-    },
-    {
-      "id": "daum_bbadaking_235",
-      "title": "우리가 고통받을 때 주님께서도 애끓는 마음 금할 길이 없고 우리가 즐거워할…",
-      "author": "환희 평화",
-      "date": "2026-12-16",
-      "url": "https://m.cafe.daum.net/bbadaking/LxKw/235",
-      "mass_date": "2026-12-16",
-      "priest": "김경진",
-      "excerpt": ""
-    },
-    {
-      "id": "daum_bbadaking_2303",
-      "title": "2026년 12월 16일 대림 제3주간 수요일",
-      "author": "박 베로니카",
-      "date": "2026-12-15",
-      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2303",
-      "mass_date": "2026-12-16",
-      "priest": "양승국",
-      "excerpt": "말보다는 행동으로 보여주시는 주님!"
     }
   ]
 }

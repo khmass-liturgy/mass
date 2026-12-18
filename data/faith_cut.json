@@ -1,8 +1,14 @@
 {
-  "updated": "2026-12-13 22:34",
+  "updated": "2026-12-18 14:34",
   "source": "https://www.catholictimes.org/list/96",
   "count": 10,
   "items": [
+    {
+      "title": "대림 제4주일",
+      "url": "https://www.catholictimes.org/article/20261210500045",
+      "date": "2026-12-20",
+      "image": "https://www.catholictimes.org/-/raw/srv-catholictimes/data2/content/image/2026/12/10/.cache/512/20261210500044.png"
+    },
     {
       "title": "대림 제3주일",
       "url": "https://www.catholictimes.org/article/20261203500098",
@@ -56,12 +62,6 @@
       "url": "https://www.catholictimes.org/article/20261008500092",
       "date": "2026-10-18",
       "image": "https://www.catholictimes.org/-/raw/srv-catholictimes/data2/content/image/2026/10/08/.cache/512/20261008500090.png"
-    },
-    {
-      "title": "묵주기도 성월",
-      "url": "https://www.catholictimes.org/article/20261001500110",
-      "date": "2026-10-11",
-      "image": "https://www.catholictimes.org/-/raw/srv-catholictimes/data2/content/image/2026/10/01/.cache/512/20261001500108.png"
     }
   ]
 }

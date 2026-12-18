@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18 18:22",
-  "cutoff": "2026-12-17",
+  "updated": "2026-12-19 02:37",
+  "cutoff": "2026-12-18",
   "days": 2,
   "names": [
     "김건태",
@@ -17,8 +17,28 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 7,
+  "count": 5,
   "posts": [
+    {
+      "id": "daum_catholicsb_7498",
+      "title": "전삼용 요셉 신부 / 나해 12월 19일 - 술을 좋아하면 그리스도를 증거 하기 힘들다",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-18",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7498",
+      "mass_date": "2026-12-19",
+      "priest": "전삼용",
+      "excerpt": "전삼용 요셉 신부님 나해 12월19일 복음: 루카 1,5-25 술을 좋아하면…"
+    },
+    {
+      "id": "daum_bbadaking_8029",
+      "title": "2026년 12월 19일",
+      "author": "빠다킹신부",
+      "date": "2026-12-18",
+      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8029",
+      "mass_date": "2026-12-19",
+      "priest": "조명연",
+      "excerpt": "제2차 세계대전 직후 알프스 지역에는 죽음을 앞둔 결핵 환자들이 평온하게 머…"
+    },
     {
       "id": "daum_catholicsb_7497",
       "title": "전삼용 요셉 신부 / 나해 12월 18일 - 예수님께서 견디지 못하시는 단 한 가지가 있다면?",
@@ -48,46 +68,6 @@
       "mass_date": "2026-12-18",
       "priest": "양승국",
       "excerpt": "아무 말 없이 충실히 인류 구원사업에 기여하신 성 요셉!"
-    },
-    {
-      "id": "daum_catholicsb_7496",
-      "title": "전삼용 요셉 신부 / 나해 12월 17일 - 과거의 모든 기억을 감사의 역사로 바꿔야 하는 이유; 현재의 감사를",
-      "author": "효재마리아(수풀)",
-      "date": "2026-12-16",
-      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7496",
-      "mass_date": "2026-12-17",
-      "priest": "전삼용",
-      "excerpt": "마태오 1,1-17 과거의 모든 기억을 감사의 역사로 바꿔야 하는 이유; 현…"
-    },
-    {
-      "id": "daum_bbadaking_8027",
-      "title": "2026년 12월 17일",
-      "author": "빠다킹신부",
-      "date": "2026-12-16",
-      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8027",
-      "mass_date": "2026-12-17",
-      "priest": "조명연",
-      "excerpt": "작심삼일(作心三日)이라는 말을 자주 사용합니다."
-    },
-    {
-      "id": "daum_bbadaking_236",
-      "title": "예수님 당대에 잘나고 똑똑하고 가진 것이 많았던 자들은 예수님을 무시하고 업…",
-      "author": "환희 평화",
-      "date": "2026-12-17",
-      "url": "https://m.cafe.daum.net/bbadaking/LxKw/236",
-      "mass_date": "2026-12-17",
-      "priest": "김경진",
-      "excerpt": ""
-    },
-    {
-      "id": "daum_bbadaking_2304",
-      "title": "2026년 12월 17일 목요일",
-      "author": "박 베로니카",
-      "date": "2026-12-17",
-      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2304",
-      "mass_date": "2026-12-17",
-      "priest": "양승국",
-      "excerpt": "우리 안간과 제대로 엮여버린 하느님!"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 01:53",
+  "updated": "2026-12-20 08:48",
   "cutoff": "2026-12-19",
   "days": 2,
   "names": [
@@ -17,7 +17,7 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 6,
+  "count": 8,
   "posts": [
     {
       "id": "daum_catholicsb_7499",
@@ -38,6 +38,26 @@
       "mass_date": "2026-12-20",
       "priest": "조명연",
       "excerpt": "얼마 전에 재미있게 읽은 소설책이 있습니다."
+    },
+    {
+      "id": "daum_bbadaking_238",
+      "title": "남자가 아이를 갖는다면???",
+      "author": "환희 평화",
+      "date": "2026-12-20",
+      "url": "https://m.cafe.daum.net/bbadaking/LxKw/238",
+      "mass_date": "2026-12-20",
+      "priest": "김경진",
+      "excerpt": ""
+    },
+    {
+      "id": "daum_bbadaking_2307",
+      "title": "2026년 12월 20일 대림 제4주일",
+      "author": "박 베로니카",
+      "date": "2026-12-20",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2307",
+      "mass_date": "2026-12-20",
+      "priest": "양승국",
+      "excerpt": "그분의 나라는 끝이 없을 것입니다!"
     },
     {
       "id": "daum_catholicsb_7498",

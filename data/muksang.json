@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19 09:14",
+  "updated": "2026-12-19 18:01",
   "cutoff": "2026-12-18",
   "days": 2,
   "names": [
@@ -17,6 +17,87 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 0,
-  "posts": []
+  "count": 8,
+  "posts": [
+    {
+      "id": "daum_catholicsb_7499",
+      "title": "전삼용 요셉 신부 / 대림 제4주일 - 그리스도를 만나려면 믿음과 믿음의 결합으로 좋은 열매를 맺어야",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-19",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7499",
+      "mass_date": "2026-12-20",
+      "priest": "전삼용",
+      "excerpt": "전삼용 요셉 신부님 나해 대림 제 4 주일 복음 : 루카 1,26 - 38…"
+    },
+    {
+      "id": "daum_catholicsb_7498",
+      "title": "전삼용 요셉 신부 / 나해 12월 19일 - 술을 좋아하면 그리스도를 증거 하기 힘들다",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-18",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7498",
+      "mass_date": "2026-12-19",
+      "priest": "전삼용",
+      "excerpt": "전삼용 요셉 신부님 나해 12월19일 복음: 루카 1,5-25 술을 좋아하면…"
+    },
+    {
+      "id": "daum_bbadaking_8029",
+      "title": "2026년 12월 19일",
+      "author": "빠다킹신부",
+      "date": "2026-12-18",
+      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8029",
+      "mass_date": "2026-12-19",
+      "priest": "조명연",
+      "excerpt": "제2차 세계대전 직후 알프스 지역에는 죽음을 앞둔 결핵 환자들이 평온하게 머…"
+    },
+    {
+      "id": "daum_bbadaking_237",
+      "title": "어려운 현실 앞에 서 있던 즈카리야와 엘시사벳의 삶 안에서 하느님의 은총이…",
+      "author": "환희 평화",
+      "date": "2026-12-19",
+      "url": "https://m.cafe.daum.net/bbadaking/LxKw/237",
+      "mass_date": "2026-12-19",
+      "priest": "김경진",
+      "excerpt": ""
+    },
+    {
+      "id": "daum_bbadaking_2306",
+      "title": "2026년 12월 19일 토요일",
+      "author": "박 베로니카",
+      "date": "2026-12-19",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2306",
+      "mass_date": "2026-12-19",
+      "priest": "양승국",
+      "excerpt": "본의 아니게 대침묵 피정을 하면서..."
+    },
+    {
+      "id": "daum_catholicsb_7497",
+      "title": "전삼용 요셉 신부 / 나해 12월 18일 - 예수님께서 견디지 못하시는 단 한 가지가 있다면?",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-17",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7497",
+      "mass_date": "2026-12-18",
+      "priest": "전삼용",
+      "excerpt": "전삼용 요셉 신부님 나해 12월 18일 마태오 1,18-24 예수님께서 견디…"
+    },
+    {
+      "id": "daum_bbadaking_8028",
+      "title": "2026년 12월 18일",
+      "author": "빠다킹신부",
+      "date": "2026-12-17",
+      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8028",
+      "mass_date": "2026-12-18",
+      "priest": "조명연",
+      "excerpt": "거미가 있습니다."
+    },
+    {
+      "id": "daum_bbadaking_2305",
+      "title": "2026년 12월 18일 금요일",
+      "author": "박 베로니카",
+      "date": "2026-12-18",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2305",
+      "mass_date": "2026-12-18",
+      "priest": "양승국",
+      "excerpt": "아무 말 없이 충실히 인류 구원사업에 기여하신 성 요셉!"
+    }
+  ]
 }

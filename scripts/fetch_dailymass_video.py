@@ -23,6 +23,8 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 PLAYLIST_ID = "PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"  # cpbc TV · 매일미사
 PLAYLIST_URL = f"https://www.youtube.com/playlist?list={PLAYLIST_ID}"
@@ -87,11 +89,29 @@ def walk_lockups(node, sink):
             walk_lockups(v, sink)
 
 
+def make_session() -> requests.Session:
+    """일시적인 네트워크 오류·5xx·429 는 잠깐 기다렸다가 다시 받는다.
+    (한 번 끊긴 것으로 그 회차 갱신이 통째로 실패하지 않도록)"""
+    retry = Retry(
+        total=3,
+        connect=3,
+        read=3,
+        backoff_factor=5,  # 5s, 10s, 20s
+        status_forcelist=(429, 500, 502, 503, 504),
+        allowed_methods=frozenset({"GET"}),
+        respect_retry_after_header=True,
+    )
+    s = requests.Session()
+    s.headers.update(HEADERS)
+    s.mount("https://", HTTPAdapter(max_retries=retry))
+    return s
+
+
 def main():
     now = datetime.now(KST)
 
     try:
-        r = requests.get(PLAYLIST_URL, headers=HEADERS, timeout=30)
+        r = make_session().get(PLAYLIST_URL, timeout=30)
         r.raise_for_status()
         m = YT_INITIAL_DATA_RE.search(r.text)
         if not m:

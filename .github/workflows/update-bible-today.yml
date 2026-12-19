@@ -78,22 +78,8 @@ jobs:
           gh release delete bible-audio --cleanup-tag -y 2>/dev/null || true
 
       - name: Commit & push if changed
+        env:
+          SKIP_IF_ONLY_UPDATED: '1'  # 갱신 시각만 바뀐 경우는 커밋하지 않는다.
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/bible_today.json
-          # 갱신 시각만 바뀐 경우는 커밋하지 않는다.
-          if git diff --cached -U0 | grep -E '^[+-] ' | grep -vq '"updated"'; then
-            git commit -m "chore: update 오늘의 성경 한 장 ($(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M KST'))"
-            for i in 1 2 3 4 5; do
-              if git push; then
-                break
-              fi
-              echo "push 실패, origin/main으로 rebase 후 재시도 ($i/5)"
-              git fetch origin main
-              git rebase origin/main
-              sleep 5
-            done
-          else
-            echo "No changes."
-          fi
+          bash scripts/commit_and_push.sh "chore: update 오늘의 성경 한 장 ($(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M KST'))" \
+            data/bible_today.json

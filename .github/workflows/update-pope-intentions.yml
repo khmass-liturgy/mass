@@ -11,6 +11,11 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  # 같은 워크플로가 겹쳐 돌지 않게 한다(예약 실행 + 수동 실행). 다른 워크플로와는 공유하지 않는다.
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -30,16 +35,5 @@ jobs:
 
       - name: Commit & push if changed
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          if [ ! -f data/pope_intentions.json ]; then
-            echo "data/pope_intentions.json 파일이 없습니다. 위 단계 로그를 확인하세요."
-            exit 0
-          fi
-          git add data/pope_intentions.json
-          if git diff --cached --quiet; then
-            echo "No changes."
-          else
-            git commit -m "chore: update Pope's prayer intentions ($(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M KST'))"
-            git push
-          fi
+          bash scripts/commit_and_push.sh "chore: update Pope's prayer intentions ($(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M KST'))" \
+            data/pope_intentions.json

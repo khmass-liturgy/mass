@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-19 23:59",
+  "updated": "2026-12-20 08:52",
   "channel": "cpbc TV · 가톨릭평화방송",
   "playlistId": "PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "count": 14,
   "videos": [
+    {
+      "videoId": "I0O_skviNH8",
+      "date": "2026-12-20",
+      "liturgy": "대림 제4주일",
+      "priest": "반유성 안드레아 신부",
+      "url": "https://www.youtube.com/watch?v=I0O_skviNH8&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
+    },
     {
       "videoId": "LMos7HAesd8",
       "date": "2026-12-19",
@@ -95,13 +102,6 @@
       "liturgy": "성 암브로시오 주교 학자 기념일",
       "priest": "유재선 안드레아 신부",
       "url": "https://www.youtube.com/watch?v=EnO9UQK5nt0&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
-    },
-    {
-      "videoId": "c4CUBJwIlkY",
-      "date": "2026-12-06",
-      "liturgy": "대림 제2주일",
-      "priest": "김동주 카니치오 신부",
-      "url": "https://www.youtube.com/watch?v=c4CUBJwIlkY&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
     }
   ]
 }

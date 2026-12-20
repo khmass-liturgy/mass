@@ -54,10 +54,14 @@ if git diff --cached --quiet; then
   echo "No changes."
   exit 0
 fi
-if [ "${SKIP_IF_ONLY_UPDATED:-0}" = "1" ] \
-   && ! git diff --cached -U0 | grep -E '^[+-] ' | grep -vq '"updated"'; then
-  echo "No changes (갱신 시각만 바뀜)."
-  exit 0
+# grep -q 로 일찍 끝내면 앞쪽 grep 이 Broken pipe 로 실패하고, pipefail 때문에 diff 가 클 때
+# '갱신 시각만 바뀜'으로 잘못 보고 커밋을 건너뛰었다. 끝까지 읽는 grep -c 로 센다.
+if [ "${SKIP_IF_ONLY_UPDATED:-0}" = "1" ]; then
+  changed=$(git diff --cached -U0 | grep -E '^[+-] ' | grep -vc '"updated"' || true)
+  if [ "${changed:-0}" = "0" ]; then
+    echo "No changes (갱신 시각만 바뀜)."
+    exit 0
+  fi
 fi
 git commit -q -m "$MESSAGE"
 

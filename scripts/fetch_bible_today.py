@@ -21,8 +21,12 @@ data/bible_today.json 으로 저장한다. bible_read.html 이 이 본문을 보
 읽어주기 음성 (--audio)
 -----------------------
 기기에 음성 합성(TTS)이 없는 폰(일부 앱 안 브라우저 등)을 위해, 장마다 mp3 를 미리 만든다.
-edge-tts 한국어 음성(3일마다 현수·선희·인준 차례로)으로 장 제목·소제목·절을 하나씩 합성해 이어 붙이고, 각 부분이
+edge-tts 한국어 음성(3일마다 현수·선희·인준 차례로)으로 장 제목·소제목·본문을 합성해 이어 붙이고, 각 부분이
 시작하는 시각(marks)을 함께 적어 둔다 — 화면이 읽는 절을 따라가고, 절을 누르면 그리로 간다.
+본문은 절마다 끊어 합성하지 않고, 소제목 사이의 절들을 한 번에 이어 합성한다(speech_runs). 절마다 따로 만들면
+문장이 다음 절로 이어질 때도(…보고, / 하인들을 불러…) 억양이 끝맺음으로 떨어지고 1.4초씩 쉬어 어색했다.
+절이 시작하는 시각은 합성기가 알려 주는 낱말 경계(WordBoundary)를 본문 글자와 맞춰 찾는다.
+시처럼 행을 바꾼 본문은 행 끝에 쉼표를 넣어 행마다 잠깐 쉬게 한다(say_text).
 edge-tts 출력은 고정 48kbps(CBR) mp3 라 바이트 수로 길이를 바로 계산한다.
 따옴표(“ ” ‘ ’ ′)는 소리로 읽지 않는다 — 현수(다국어) 음성은 닫는 따옴표가 붙으면 끝맺음 억양이 흐트러진다
 (“…있겠습니까?”의 끝이 올라가지 않는 등). 따옴표 안의 말(대화)은 서술과 따로 합성해 제 문장 억양으로
@@ -61,16 +65,24 @@ BYTES_PER_SEC = 48000 / 8   # edge-tts 기본 출력: audio-24khz-48kbitrate-mon
 # 6: 낭독처럼 자연스럽게 — 조금 느린 속도, 절·소제목·장 제목 뒤에 쉼(무음)을 넣는다.
 # 7: 따옴표를 읽지 않고, 따옴표 안의 대화를 따로 합성해 대화 말투로 읽는다.
 # 8: 대화 목소리를 조금 더 높게 (+5Hz → +10Hz, 서술보다 6~7% 높다).
-AUDIO_VER = 8
+# 9: 절마다 끊지 않고 소제목 사이 본문을 이어 읽는다. 시의 행 끝에서 잠깐 쉰다.
+AUDIO_VER = 9
 # 성경 낭독은 뉴스보다 천천히 읽는 편이 자연스럽다.
 TTS_RATE = "-8%"
-# 각 부분을 읽은 뒤 쉬는 시간(초): 장 제목 · 소제목 · 절
-PAUSE_TITLE, PAUSE_HEADING, PAUSE_VERSE = 1.0, 0.8, 0.45
+# 장 제목 · 소제목을 읽은 뒤 쉬는 시간(초)
+PAUSE_TITLE, PAUSE_HEADING = 1.0, 0.8
 # 따옴표 안의 말(대화)은 서술보다 조금 빠르고 높게 — 낭독자가 인물의 말을 살려 읽듯이.
 DLG_RATE, DLG_PITCH = "-4%", "+10Hz"
 # 한 절 안에서 서술과 대화가 바뀌는 곳에 더하는 쉼(초). 앞 조각의 끝 무음은 잘라 내는데, 조각마다 앞뒤에
 # 0.2초쯤 무음이 남아 있어 실제 쉼은 0.5초 남짓이 된다 (따옴표를 그대로 읽힐 때의 쉼과 비슷하다).
 PAUSE_SWITCH = 0.1
+# 덩어리(이어 읽은 본문)가 끝나는 곳에서 끝 무음을 덜어 낸 뒤 더하는 쉼(초).
+# 문장이 끝난 절 뒤 · 문장이 다음 절로 이어지는 절 뒤 · 소제목이나 장 끝 앞.
+# 실제 쉼은 조각 앞뒤에 남는 무음(0.4초쯤)이 더해져, 한 덩어리 안에서 합성기가 쉬는 길이(문장 끝 1.1초쯤,
+# 쉼표 0.4초쯤)와 비슷해진다.
+GAP_SENTENCE, GAP_CLAUSE, GAP_SECTION = 0.6, 0.1, 1.0
+# 한 번에 합성할 본문 길이(글자). 넘으면 절 경계에서 끊는다 (edge-tts 는 4096바이트마다 나눠 보내므로 그보다 짧게).
+MAX_RUN_CHARS = 900
 FRAME_SEC, FRAME_BYTES = 0.024, 144   # 24kHz·48kbps MPEG-2 Layer III 프레임 하나
 PAST_DAYS = 7   # 다시 읽을 수 있게 남겨 두는 지난 날 수
 AHEAD_DAYS = 7  # 미리 받아 두는 앞날 수 (이번 주 월~일이 늘 다 있게)
@@ -140,9 +152,12 @@ def fetch_chapter(d: date) -> dict:
 
 
 def say_text(t: str) -> str:
-    """bible_read.html 의 sayText 와 같다: 시편 번호 '(22)'·대괄호·행 바꿈 정리."""
+    """bible_read.html 의 sayText 와 같다: 시편 번호 '(22)'·대괄호 정리.
+    시처럼 행을 바꾼 곳은 행 끝에 문장부호가 없으면 쉼표를 넣어 잠깐 쉬게 한다 (맏아들\n나의 힘 → 맏아들, 나의 힘)."""
     t = re.sub(r'^\(\d+\)\s*', '', t)
-    return re.sub(r'[\[\]]', '', t).replace('\n', ' ').strip()
+    t = re.sub(r'[\[\]]', '', t).strip()
+    t = re.sub(r'(?<![.,?!;:“”‘’′\s])\n', ',\n', t)
+    return re.sub(r'\s*\n\s*', ' ', t)
 
 
 def speech_chunks(t: str, inq: bool) -> tuple:
@@ -213,16 +228,48 @@ def sino(n: int) -> str:
 
 def speech_parts(day: dict) -> list:
     """읽는 차례 — bible_read.html 의 parts 와 같은 순서(장 제목, 소제목·절).
-    ([(읽을 글, 대화인가)], 읽은 뒤 쉬는 초) 목록을 돌려준다."""
-    parts = [([(f"{day['book']} {sino(day['chapter'])}장", False)], PAUSE_TITLE)]
+    (종류 'title'·'heading'·'verse', [(읽을 글, 대화인가)]) 목록을 돌려준다."""
+    parts = [("title", [(f"{day['book']} {sino(day['chapter'])}장", False)])]
     inq = False   # 장마다 서술에서 시작한다
     for it in day["items"]:
         if "h" in it:
-            parts.append(([(re.sub("[“”‘’′]", "", it["h"]), False)], PAUSE_HEADING))
+            parts.append(("heading", [(re.sub("[“”‘’′]", "", it["h"]), False)]))
         else:
             chunks, inq = speech_chunks(it["t"], inq)
-            parts.append((chunks or [(say_text(it["t"]), False)], PAUSE_VERSE))
+            parts.append(("verse", chunks or [(say_text(it["t"]), False)]))
     return parts
+
+
+def speech_runs(day: dict) -> list:
+    """한 번에 합성할 덩어리로 묶는다. 장 제목·소제목은 하나씩, 본문은 소제목 사이에서
+    서술(또는 대화)이 이어지는 동안 여러 절을 한 덩어리로 묶는다.
+    [{'kind', 'dialogue', 'pieces': [(부분 번호, 읽을 글, 그 부분의 첫 조각인가)]}]"""
+    runs = []
+    for p, (kind, chunks) in enumerate(speech_parts(day)):
+        if kind != "verse":
+            runs.append({"kind": kind, "dialogue": False, "pieces": [(p, chunks[0][0], True)]})
+            continue
+        for k, (text, dialogue) in enumerate(chunks):
+            last = runs[-1] if runs else None
+            if last and last["kind"] == "verse" and last["dialogue"] == dialogue \
+                    and not (k == 0 and sum(len(t) + 1 for _, t, _ in last["pieces"]) > MAX_RUN_CHARS):
+                # 문장부호 없이 끝난 절(…덤벼들었어도)에 다음 절을 이어 붙일 때는 쉼표를 넣어 잠깐 쉬게 한다
+                q, t, first = last["pieces"][-1]
+                if t[-1] not in ".?!,":
+                    last["pieces"][-1] = (q, t + ",", first)
+                last["pieces"].append((p, text, k == 0))
+            else:
+                runs.append({"kind": "verse", "dialogue": dialogue, "pieces": [(p, text, k == 0)]})
+    return runs
+
+
+def gap_after(run: dict, nxt: dict | None) -> float:
+    """본문 덩어리 뒤의 쉼(초) — 끝 무음을 덜어 낸 뒤 더한다."""
+    if nxt is None or nxt["kind"] != "verse":
+        return GAP_SECTION                       # 소제목·장 끝 앞
+    if not nxt["pieces"][0][2]:
+        return PAUSE_SWITCH                      # 같은 절 안에서 서술 ↔ 대화
+    return GAP_SENTENCE if run["pieces"][-1][1][-1] in ".?!" else GAP_CLAUSE
 
 
 def silent_frames(sample: bytes, seconds: float) -> bytes:
@@ -266,12 +313,12 @@ def trim_tail(piece: bytes, end: float | None) -> bytes:
 
 
 async def synth(text: str, voice: str, dialogue: bool = False) -> tuple:
-    """(mp3, 마지막 낱말이 끝나는 초) — 낱말 경계를 못 받으면 끝 시각은 None."""
+    """(mp3, 낱말 경계 [(시작 초, 끝 초, 낱말)]) — 낱말 경계를 못 받으면 빈 목록."""
     import edge_tts
     rate, pitch = (DLG_RATE, DLG_PITCH) if dialogue else (TTS_RATE, "+0Hz")
     for attempt in range(3):
         try:
-            data, end = b"", None
+            data, words = b"", []
             try:
                 comm = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, boundary="WordBoundary")
             except TypeError:   # 낱말 경계를 고르는 인자가 없는 옛 판
@@ -280,26 +327,75 @@ async def synth(text: str, voice: str, dialogue: bool = False) -> tuple:
                 if ch["type"] == "audio":
                     data += ch["data"]
                 elif ch["type"] == "WordBoundary":
-                    end = (ch["offset"] + ch["duration"]) / 1e7
+                    words.append((ch["offset"] / 1e7, (ch["offset"] + ch["duration"]) / 1e7, ch["text"]))
             if data:
-                return data, end
+                return data, words
         except Exception as e:
             print("  tts retry:", e, file=sys.stderr)
         await asyncio.sleep(2 + attempt * 3)
     raise RuntimeError(f"TTS 실패: {text[:30]}")
 
 
+def piece_starts(text: str, words: list, starts: list, length: float) -> list:
+    """덩어리 글(text) 안에서 starts(글자 위치)마다 그 자리를 읽기 시작하는 시각(초)을 찾는다.
+    합성기가 알려 주는 낱말 경계를 본문 낱말과 차례로 짝짓는다. 경계의 낱말 글자가 가끔 어긋나 오므로
+    ('도구. 나'·'구. 나는'), 글자가 같은 것만 짝짓고 어긋난 것은 건너뛴다(앞으로 세 낱말까지 찾아 본다).
+    · 절 첫 낱말이 짝지어졌으면 그 낱말 조금 앞(앞 낱말이 끝난 뒤)이 시작이다.
+    · 못 짝지었으면 앞뒤로 짝지은 낱말 사이에서 가장 길게 쉰 곳 뒤를 시작으로 본다 (절은 대개 쉼 뒤에 시작한다).
+    · 짝지은 낱말이 하나도 없으면 글자 수 비율로 어림한다."""
+    norm = lambda w: re.sub(r"\W", "", w)   # noqa: E731
+    toks = [(m.start(), norm(m.group())) for m in re.finditer(r"\S+", text) if norm(m.group())]
+    match = [None] * len(toks)   # 낱말 → 짝지은 경계 번호
+    ti = 0
+    for b, (_, _, w) in enumerate(words):
+        w = norm(w)
+        for k in range(ti, min(ti + 4, len(toks))):
+            if toks[k][1] == w:
+                match[k], ti = b, k + 1
+                break
+    out = []
+    for c in starts:
+        tc = next((k for k, t in enumerate(toks) if t[0] >= c), None)
+        if tc is None:
+            out.append(length * c / max(1, len(text)))
+        elif match[tc] is not None:
+            b = match[tc]
+            out.append(max(words[b - 1][1] if b else 0.0, words[b][0] - 0.1))
+        else:
+            bp = next((match[k] for k in range(tc - 1, -1, -1) if match[k] is not None), None)
+            bn = next((match[k] for k in range(tc + 1, len(toks)) if match[k] is not None), None)
+            if bp is None and bn is None:
+                out.append(length * c / max(1, len(text)))
+                continue
+            lo, hi = (bp if bp is not None else 0), (bn if bn is not None else len(words) - 1)
+            k = max(range(lo, hi), key=lambda k: words[k + 1][0] - words[k][1], default=None)
+            out.append(words[k + 1][0] - 0.1 if k is not None else words[hi][0] - 0.1)
+    return out
+
+
 async def build_audio(day: dict) -> dict:
     voice, name = voice_for(date.fromisoformat(day["date"]))
-    out, marks = b"", []
-    for chunks, pause in speech_parts(day):
-        marks.append(round(len(out) / BYTES_PER_SEC, 2))
-        for k, (text, dialogue) in enumerate(chunks):
-            piece, end = await synth(text, voice, dialogue)
-            if k + 1 < len(chunks):   # 절 안에서 서술 ↔ 대화가 바뀌는 곳: 끝 무음을 덜고 잠깐만 쉰다
-                out += trim_tail(piece, end) + silent_frames(piece, PAUSE_SWITCH)
-            else:
-                out += piece + silent_frames(piece, pause)   # 읽은 뒤 숨 돌릴 틈
+    runs = speech_runs(day)
+    out, marks = b"", [0.0] * (len(day["items"]) + 1)
+    for r, run in enumerate(runs):
+        base = len(out) / BYTES_PER_SEC
+        text = " ".join(t for _, t, _ in run["pieces"])
+        piece, words = await synth(text, voice, run["dialogue"])
+        offs, c = [], 0
+        for _, t, _ in run["pieces"]:
+            offs.append(c)
+            c += len(t) + 1
+        found = piece_starts(text, words, offs, len(piece) / BYTES_PER_SEC)
+        for k, (p, _, first) in enumerate(run["pieces"]):
+            if first:   # 덩어리 첫 조각은 덩어리 시작에서, 나머지는 그 절 첫 낱말 조금 앞에서
+                marks[p] = round(base + (found[k] if k else 0.0), 2)
+        if run["kind"] == "verse":
+            end = words[-1][1] if words else None
+            out += trim_tail(piece, end) + silent_frames(piece, gap_after(run, runs[r + 1] if r + 1 < len(runs) else None))
+        else:
+            out += piece + silent_frames(piece, PAUSE_TITLE if run["kind"] == "title" else PAUSE_HEADING)
+    for p in range(1, len(marks)):   # 혹시 어림이 어긋나도 시각은 앞으로만 간다
+        marks[p] = max(marks[p], marks[p - 1])
     AUDIO_DIR.mkdir(parents=True, exist_ok=True)
     (AUDIO_DIR / f"{day['date']}.mp3").write_bytes(out)
     # url 은 워크플로가 bible-audio 브랜치에 올린 뒤 그 커밋으로 채운다.

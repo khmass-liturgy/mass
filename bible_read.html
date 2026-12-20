@@ -382,9 +382,12 @@ window.BibleLog = (function(){
   function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function notice(msg){ noticeEl.textContent = msg; noticeEl.hidden = !msg; }
 
-  // 소리 내어 읽을 문장: 시편의 그리스어 번호 '(22)'와 '[ ]' 괄호, 행 바꿈을 정리한다.
+  // 소리 내어 읽을 문장: 시편의 그리스어 번호 '(22)'와 '[ ]' 괄호를 정리한다. scripts/fetch_bible_today.py 의 say_text 와 같다.
+  // 시처럼 행을 바꾼 곳은 행 끝에 문장부호가 없으면 쉼표를 넣어 잠깐 쉬게 한다 (맏아들↵나의 힘 → 맏아들, 나의 힘).
   function sayText(t){
-    return t.replace(/^\(\d+\)\s*/, '').replace(/[\[\]]/g, '').replace(/\n/g, ' ').trim();
+    t = t.replace(/^\(\d+\)\s*/, '').replace(/[\[\]]/g, '').trim();
+    t = t.replace(/([^.,?!;:“”‘’′\s])\n/g, '$1,\n');
+    return t.replace(/\s*\n\s*/g, ' ');
   }
 
   // 한 절을 서술과 대화(따옴표 안의 말)로 나눈다 — scripts/fetch_bible_today.py 의 speech_chunks 와 같다.
@@ -637,7 +640,9 @@ window.BibleLog = (function(){
           html += '<div class="verse" data-i="' + i + '"><span class="vn">' + esc(it.v) + '</span><span class="vt">' + esc(it.t) + '</span></div>';
           var sc = sayChunks(it.t, inq);
           inq = sc.inq;
-          parts.push({ chunks: sc.chunks.length ? sc.chunks : [{ t: sayText(it.t), d: false }], seg: s, pause: 450 });
+          var ch = sc.chunks.length ? sc.chunks : [{ t: sayText(it.t), d: false }];
+          // 문장이 다음 절로 이어지면(…보고,) 잠깐만 쉬고 이어 읽는다
+          parts.push({ chunks: ch, seg: s, pause: /[.?!]$/.test(ch[ch.length - 1].t) ? 450 : 150 });
         }
       });
       if (multi && window.BibleLog) html += '<button class="cdone" type="button" data-k="' + esc(BibleLog.key(day)) + '"></button>';

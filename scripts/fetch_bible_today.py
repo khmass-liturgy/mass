@@ -103,8 +103,8 @@ GOOGLE_KEY = os.environ.get("GOOGLE_TTS_API_KEY", "").strip()
 G_URL = "https://texttospeech.googleapis.com/v1/text:synthesize"
 G_VOICES = [("ko-KR-Chirp3-HD-Charon", "차분한 남성"), ("ko-KR-Chirp3-HD-Sulafat", "따뜻한 여성"),
             ("ko-KR-Chirp3-HD-Alnilam", "부드러운 남성")]
-G_AUDIO_VER = 11      # 10: Google Chirp 3 HD 로 문장마다 합성해 이어 붙인다. 11: 여러 절에 걸친 문장의 절 시작 찾기 개선
-G_RATE = 0.95         # 말 빠르기 (1 = 보통). 합성기가 받지 않으면 빼고 다시 보낸다.
+G_AUDIO_VER = 12      # 10: Google Chirp 3 HD 로 문장마다 합성해 이어 붙인다. 11: 여러 절에 걸친 문장의 절 시작 찾기 개선. 12: 30% 느리게
+G_RATE = 0.65         # 말 빠르기 (1 = 보통). 0.95 는 빠르다고 해서 30% 늦췄다. 합성기가 받지 않으면 빼고 다시 보낸다.
 G_SR, G_KBPS = 24000, 64
 # 쉼(초): 장 제목 뒤 · 소제목 뒤 · 소제목이나 장 끝 앞 · 문장 끝 · 문장이 다음 절로 이어질 때(덩어리를 끊은 곳)
 G_PAUSE_TITLE, G_PAUSE_HEADING, G_PAUSE_SECTION = 1.0, 0.8, 1.2

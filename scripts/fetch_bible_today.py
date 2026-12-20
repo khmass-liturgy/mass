@@ -32,7 +32,7 @@ edge-tts 출력은 고정 48kbps(CBR) mp3 라 바이트 수로 길이를 바로 
 (“…있겠습니까?”의 끝이 올라가지 않는 등). 따옴표 안의 말(대화)은 서술과 따로 합성해 제 문장 억양으로
 읽고, 조금 높고 빠른 말투로 이어 붙인다(speech_chunks). 대화가 여러 절에 걸쳐도 이어서 대화로 읽는다.
 Google 음성 (GOOGLE_TTS_API_KEY 가 있을 때)
-· Chirp 3 HD 한국어 음성(3일마다 차례로)으로 절마다 합성해(g_groups), 앞뒤 무음을 덜어 낸 뒤 정한 길이의
+· Chirp 3 HD 한국어 음성(따뜻한 여성)으로 절마다 합성해(g_groups), 앞뒤 무음을 덜어 낸 뒤 정한 길이의
   쉼(문장 끝 · 쉼표로 이어지는 절 · 소제목 앞뒤)을 넣어 이어 붙인다. 절마다 따로 만들므로 절 시작 시각이 정확하다.
 · 24kHz PCM 으로 받아 lameenc 로 64kbps mp3 를 만든다. 키가 틀렸거나 합성이 안 되면 edge-tts 로 만든다.
 mp3 는 main 을 키우지 않도록 'bible-audio' 브랜치에 받은 날짜의 파일만 커밋 하나로
@@ -97,11 +97,11 @@ FRAME_SEC, FRAME_BYTES = 0.024, 144   # 24kHz·48kbps MPEG-2 Layer III 프레임
 
 # ── Google Cloud Text-to-Speech (Chirp 3 HD) ──────────────────────────────────────────
 # 저장소 비밀값 GOOGLE_TTS_API_KEY 가 있으면 Google 의 Chirp 3 HD 한국어 음성으로 녹음한다
-# (없거나 시험 합성이 실패하면 위의 edge-tts 로 만든다). 3일마다 목소리를 바꾼다.
+# (없거나 시험 합성이 실패하면 위의 edge-tts 로 만든다).
 GOOGLE_KEY = os.environ.get("GOOGLE_TTS_API_KEY", "").strip()
 G_URL = "https://texttospeech.googleapis.com/v1/text:synthesize"
-G_VOICES = [("ko-KR-Chirp3-HD-Charon", "차분한 남성"), ("ko-KR-Chirp3-HD-Sulafat", "따뜻한 여성"),
-            ("ko-KR-Chirp3-HD-Alnilam", "부드러운 남성")]
+# 세 목소리(차분한 남성 Charon · 따뜻한 여성 Sulafat · 부드러운 남성 Alnilam)를 들어 보고 따뜻한 여성으로 정했다.
+G_VOICES = [("ko-KR-Chirp3-HD-Sulafat", "따뜻한 여성")]
 G_AUDIO_VER = 14      # 10: Google Chirp 3 HD 로 문장마다 합성해 이어 붙인다. 11: 여러 절에 걸친 문장의 절 시작 찾기 개선. 12: 30% 느리게. 13: 절마다 따로 합성. 14: 조금 빠르게(0.75)
 G_RATE = 0.75         # 말 빠르기 (1 = 보통). 0.95 는 빠르고 0.65 는 느리다고 해서 그 사이로. 합성기가 받지 않으면 빼고 다시 보낸다.
 G_SR, G_KBPS = 24000, 64

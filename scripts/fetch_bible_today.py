@@ -655,9 +655,18 @@ def main() -> int:
     if want_audio:
         if GOOGLE_KEY:   # 키가 맞고 합성이 되는지 짧게 시험한다. 안 되면 이번에는 edge-tts 로 만든다.
             try:
+                r = requests.get(G_URL.replace("text:synthesize", "voices"), params={"languageCode": "ko-KR"},
+                                 headers={"X-Goog-Api-Key": GOOGLE_KEY}, timeout=30)
+                if r.status_code != 200:
+                    raise RuntimeError(f"voices {r.status_code}: {r.text[:300]}")
+                names = [v["name"] for v in r.json().get("voices", [])]
+                print("Google 한국어 Chirp 3 HD 음성:", ", ".join(sorted(n for n in names if "Chirp3-HD" in n)))
+                missing = [v for v, _ in G_VOICES if v not in names]
+                if missing:
+                    raise RuntimeError(f"쓰려는 음성이 없습니다: {missing}")
                 g_synth("성경", G_VOICES[0][0])
                 USE_GOOGLE = True
-                print("Google Chirp 3 HD 음성으로 만듭니다.")
+                print("Google Chirp 3 HD 음성으로 만듭니다. 말 빠르기 조절:", "됨" if _g_opts["rate"] else "안 됨")
             except Exception as e:
                 print("Google TTS 를 쓸 수 없어 edge-tts 로 만듭니다:", e, file=sys.stderr)
         # 'bible-audio' 브랜치를 이번 파일들로 통째로 덮어쓰므로(워크플로), 날마다 모든 날의
@@ -665,7 +674,7 @@ def main() -> int:
         for day in days:
             try:
                 day["audio"] = reuse_audio(old.get(day["date"]), day) or make_audio(day)
-                print("  audio:", day["date"], day["audio"]["duration"], "s")
+                print("  audio:", day["date"], day["audio"]["duration"], "s", day["audio"]["voice"])
             except Exception as e:
                 print("bible audio failed:", e, file=sys.stderr)   # 음성 없이도 본문은 저장한다
 

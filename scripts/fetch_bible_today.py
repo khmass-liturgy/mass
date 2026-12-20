@@ -103,7 +103,7 @@ GOOGLE_KEY = os.environ.get("GOOGLE_TTS_API_KEY", "").strip()
 G_URL = "https://texttospeech.googleapis.com/v1/text:synthesize"
 G_VOICES = [("ko-KR-Chirp3-HD-Charon", "차분한 남성"), ("ko-KR-Chirp3-HD-Sulafat", "따뜻한 여성"),
             ("ko-KR-Chirp3-HD-Alnilam", "부드러운 남성")]
-G_AUDIO_VER = 10      # 10: Google Chirp 3 HD 로 문장마다 합성해 이어 붙인다.
+G_AUDIO_VER = 11      # 10: Google Chirp 3 HD 로 문장마다 합성해 이어 붙인다. 11: 여러 절에 걸친 문장의 절 시작 찾기 개선
 G_RATE = 0.95         # 말 빠르기 (1 = 보통). 합성기가 받지 않으면 빼고 다시 보낸다.
 G_SR, G_KBPS = 24000, 64
 # 쉼(초): 장 제목 뒤 · 소제목 뒤 · 소제목이나 장 끝 앞 · 문장 끝 · 문장이 다음 절로 이어질 때(덩어리를 끊은 곳)
@@ -498,9 +498,10 @@ def g_weight(t: str) -> float:
     return len(re.findall(r"\w", t)) + 3 * len(re.findall(r"[,;:]", t)) + 5 * len(re.findall(r"[.?!]", t))
 
 
-def g_inner_starts(x, texts: list) -> list:
+def g_inner_starts(x, texts: list, durs: list | None = None) -> list:
     """한 번에 합성한 여러 절(texts) 가운데 둘째 절부터 시작 시각(초)을 찾는다.
-    글자 수로 어림한 시각에서 가장 가까운 쉼(0.12초 이상 무음) 끝을 고른다. 절은 대개 쉼 뒤에 시작한다."""
+    절마다 따로 합성해 잰 길이(durs) 비율로 어림한 시각에서 가장 가까운 쉼(0.12초 이상 무음) 끝을 고른다.
+    durs 가 없으면 글자 수로 어림한다. 절은 대개 쉼 뒤에 시작한다."""
     q = g_quiet(x)
     gaps, k = [], 0          # (쉼 시작, 쉼 끝) — 앞뒤 끝의 무음은 뺀다
     while k < len(q):
@@ -514,12 +515,14 @@ def g_inner_starts(x, texts: list) -> list:
         else:
             k += 1
     dur = len(x) / G_SR
-    total = sum(g_weight(t) for t in texts) or 1
+    w = durs if durs else [g_weight(t) for t in texts]
+    total = sum(w) or 1
+    win = max(0.6, dur * 0.08) if durs else max(1.5, dur * 0.2)
     out, acc, prev = [], 0.0, 0.0
-    for t in texts[:-1]:
-        acc += g_weight(t)
+    for wk in w[:-1]:
+        acc += wk
         est = dur * acc / total
-        cands = [g for g in gaps if g[1] > prev + 0.2 and abs(g[1] - est) <= max(1.5, dur * 0.2)]
+        cands = [g for g in gaps if g[1] > prev + 0.2 and abs(g[1] - est) <= win]
         if cands:
             g = min(cands, key=lambda g: abs(g[1] - est) - min(0.3, (g[1] - g[0]) * 0.5))
             s = max(g[0], g[1] - 0.06)
@@ -567,7 +570,9 @@ def build_audio_google(day: dict) -> dict:
         base = n / G_SR
         marks[grp["parts"][0][0]] = round(base, 2)
         if len(grp["parts"]) > 1:
-            for (p, _), s in zip(grp["parts"][1:], g_inner_starts(x, [t for _, t in grp["parts"]])):
+            # 문장이 여러 절에 걸치면 절마다 따로도 합성해 길이를 잰다 (어디서 절이 바뀌는지 어림하는 데만 쓴다)
+            durs = [len(g_trim(g_synth(t, voice))) / G_SR for _, t in grp["parts"]]
+            for (p, _), s in zip(grp["parts"][1:], g_inner_starts(x, [t for _, t in grp["parts"]], durs)):
                 marks[p] = round(base + s, 2)
         nxt = groups[g + 1] if g + 1 < len(groups) else None
         if grp["kind"] == "title":

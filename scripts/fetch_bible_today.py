@@ -102,7 +102,7 @@ GOOGLE_KEY = os.environ.get("GOOGLE_TTS_API_KEY", "").strip()
 G_URL = "https://texttospeech.googleapis.com/v1/text:synthesize"
 # 세 목소리(차분한 남성 Charon · 따뜻한 여성 Sulafat · 부드러운 남성 Alnilam)를 들어 보고 따뜻한 여성으로 정했다.
 G_VOICES = [("ko-KR-Chirp3-HD-Sulafat", "따뜻한 여성")]
-G_AUDIO_VER = 14      # 10: Google Chirp 3 HD 로 문장마다 합성해 이어 붙인다. 11: 여러 절에 걸친 문장의 절 시작 찾기 개선. 12: 30% 느리게. 13: 절마다 따로 합성. 14: 조금 빠르게(0.75)
+G_AUDIO_VER = 15      # 10: Google Chirp 3 HD 로 문장마다 합성해 이어 붙인다. 11: 여러 절에 걸친 문장의 절 시작 찾기 개선. 12: 30% 느리게. 13: 절마다 따로 합성. 14: 조금 빠르게(0.75). 15: 절 첫머리 숨소리 줄이기
 G_RATE = 0.75         # 말 빠르기 (1 = 보통). 0.95 는 빠르고 0.65 는 느리다고 해서 그 사이로. 합성기가 받지 않으면 빼고 다시 보낸다.
 G_SR, G_KBPS = 24000, 64
 # 쉼(초): 장 제목 뒤 · 소제목 뒤 · 소제목이나 장 끝 앞 · 문장 끝 · 문장이 다음 절로 이어질 때(덩어리를 끊은 곳)
@@ -485,14 +485,31 @@ def g_quiet(x):
 
 
 def g_trim(x):
-    """앞뒤 무음을 덜어 낸다 (말소리 앞 0.04초 · 뒤 0.08초는 남긴다)."""
-    q = g_quiet(x)
-    act = (~q).nonzero()[0]
-    if len(act) == 0:
-        return x
+    """앞뒤 무음과 숨소리를 덜어 낸다.
+    Chirp 3 HD 는 절 첫머리에서 숨을 0.5~1초 들이쉬어(말소리보다 30~40dB 작다) 절 사이가 길게 늘어졌다.
+    또렷한 말소리(큰 소리의 10% 이상)가 시작하기 전은 0.12초만 남기고(약한 첫소리 'ㅅ·ㅎ' 몫),
+    끝난 뒤는 잦아드는 소리 0.25초까지만 남긴다."""
+    import numpy as np
     hop = G_SR // 100
-    a = max(0, act[0] * hop - int(0.04 * G_SR))
-    b = min(len(x), (act[-1] + 1) * hop + int(0.08 * G_SR))
+    n = len(x) // hop
+    if n == 0:
+        return x
+    e = np.sqrt((x[:n * hop].astype(np.float32).reshape(n, hop) ** 2).mean(axis=1))
+    ref = float(np.percentile(e, 95))
+    loud = (e >= ref * 0.10).nonzero()[0]
+    if len(loud) == 0:
+        return x
+    soft = e >= max(ref * 0.02, 30.0)
+    i = loud[0]
+    lo = max(0, i - 12)
+    while i > lo and soft[i - 1]:
+        i -= 1
+    j = loud[-1] + 1
+    hi = min(n, j + 25)
+    while j < hi and soft[j]:
+        j += 1
+    a = max(0, i * hop - int(0.03 * G_SR))
+    b = min(len(x), j * hop + int(0.06 * G_SR))
     return x[a:b]
 
 

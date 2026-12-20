@@ -32,9 +32,12 @@ jobs:
           python-version: '3.12'
 
       - name: Install dependencies
-        run: pip install requests edge-tts
+        run: pip install requests edge-tts numpy lameenc
 
+      # 저장소 비밀값 GOOGLE_TTS_API_KEY 가 있으면 Google Chirp 3 HD 음성으로, 없으면 edge-tts 로 녹음한다.
       - name: Fetch 지난 7일·오늘·앞으로 7일 성경 본문 + 읽어주기 음성
+        env:
+          GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
         run: python scripts/fetch_bible_today.py --audio
 
       # 음성 mp3 는 main 을 키우지 않도록 'bible-audio' 브랜치에 받은 날짜(최대 15일)의 파일만 담은

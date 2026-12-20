@@ -31,6 +31,11 @@ edge-tts 출력은 고정 48kbps(CBR) mp3 라 바이트 수로 길이를 바로 
 따옴표(“ ” ‘ ’ ′)는 소리로 읽지 않는다 — 현수(다국어) 음성은 닫는 따옴표가 붙으면 끝맺음 억양이 흐트러진다
 (“…있겠습니까?”의 끝이 올라가지 않는 등). 따옴표 안의 말(대화)은 서술과 따로 합성해 제 문장 억양으로
 읽고, 조금 높고 빠른 말투로 이어 붙인다(speech_chunks). 대화가 여러 절에 걸쳐도 이어서 대화로 읽는다.
+Google 음성 (GOOGLE_TTS_API_KEY 가 있을 때)
+· Chirp 3 HD 한국어 음성(3일마다 차례로)으로 문장마다 합성한다 — 문장이 끝나는 절까지 이어 묶고(g_groups),
+  앞뒤 무음을 덜어 낸 뒤 정한 길이의 쉼을 넣어 이어 붙인다. 낱말 경계를 주지 않으므로, 한 문장이 여러 절에
+  걸치면 둘째 절부터는 글자 수로 어림한 곳에서 가장 가까운 쉼을 절 시작으로 본다(g_inner_starts).
+· 24kHz PCM 으로 받아 lameenc 로 64kbps mp3 를 만든다. 키가 틀렸거나 합성이 안 되면 edge-tts 로 만든다.
 mp3 는 main 을 키우지 않도록 'bible-audio' 브랜치에 받은 날짜의 파일만 커밋 하나로
 덮어써 올리고(워크플로), jsDelivr(커밋 고정 주소, audio/mpeg)로 재생한다.
 이미 만든 날의 음성은 지난 JSON 의 주소에서 내려받아 다시 쓰고, 못 받으면 새로 만든다.
@@ -39,9 +44,14 @@ GitHub Release 파일은 늘 application/octet-stream 으로 내려와 아이폰
 
 import asyncio
 import html
+import base64
+import io
 import json
+import os
 import re
 import sys
+import time
+import wave
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -58,8 +68,9 @@ VOICES = [("ko-KR-HyunsuMultilingualNeural", "현수"), ("ko-KR-SunHiNeural", "�
 VOICE_DAYS = 3
 
 
-def voice_for(d: date):
-    return VOICES[(d - EPOCH).days // VOICE_DAYS % len(VOICES)]
+def voice_for(d: date, google: bool = False):
+    v = G_VOICES if google else VOICES
+    return v[(d - EPOCH).days // VOICE_DAYS % len(v)]
 BYTES_PER_SEC = 48000 / 8   # edge-tts 기본 출력: audio-24khz-48kbitrate-mono-mp3
 # JSON 의 audio 형식 표시. 음성 만드는 방식(목소리·저장 위치 등)을 바꾸면 올린다.
 # 6: 낭독처럼 자연스럽게 — 조금 느린 속도, 절·소제목·장 제목 뒤에 쉼(무음)을 넣는다.
@@ -84,6 +95,24 @@ GAP_SENTENCE, GAP_CLAUSE, GAP_SECTION = 0.6, 0.1, 1.0
 # 한 번에 합성할 본문 길이(글자). 넘으면 절 경계에서 끊는다 (edge-tts 는 4096바이트마다 나눠 보내므로 그보다 짧게).
 MAX_RUN_CHARS = 900
 FRAME_SEC, FRAME_BYTES = 0.024, 144   # 24kHz·48kbps MPEG-2 Layer III 프레임 하나
+
+# ── Google Cloud Text-to-Speech (Chirp 3 HD) ──────────────────────────────────────────
+# 저장소 비밀값 GOOGLE_TTS_API_KEY 가 있으면 Google 의 Chirp 3 HD 한국어 음성으로 녹음한다
+# (없거나 시험 합성이 실패하면 위의 edge-tts 로 만든다). 3일마다 목소리를 바꾼다.
+GOOGLE_KEY = os.environ.get("GOOGLE_TTS_API_KEY", "").strip()
+G_URL = "https://texttospeech.googleapis.com/v1/text:synthesize"
+G_VOICES = [("ko-KR-Chirp3-HD-Charon", "차분한 남성"), ("ko-KR-Chirp3-HD-Sulafat", "따뜻한 여성"),
+            ("ko-KR-Chirp3-HD-Alnilam", "부드러운 남성")]
+G_AUDIO_VER = 10      # 10: Google Chirp 3 HD 로 문장마다 합성해 이어 붙인다.
+G_RATE = 0.95         # 말 빠르기 (1 = 보통). 합성기가 받지 않으면 빼고 다시 보낸다.
+G_SR, G_KBPS = 24000, 64
+# 쉼(초): 장 제목 뒤 · 소제목 뒤 · 소제목이나 장 끝 앞 · 문장 끝 · 문장이 다음 절로 이어질 때(덩어리를 끊은 곳)
+G_PAUSE_TITLE, G_PAUSE_HEADING, G_PAUSE_SECTION = 1.0, 0.8, 1.2
+G_PAUSE_SENTENCE, G_PAUSE_CLAUSE = 0.55, 0.25
+G_MAX_CHARS = 500     # 한 번에 합성할 글 길이 상한 (요청 하나는 5000바이트까지)
+G_QUOTES = True       # 따옴표를 그대로 보내 대화 억양을 합성기에 맡긴다.
+USE_GOOGLE = False    # main 에서 시험 합성이 되면 켠다
+
 PAST_DAYS = 7   # 다시 읽을 수 있게 남겨 두는 지난 날 수
 AHEAD_DAYS = 7  # 미리 받아 두는 앞날 수 (이번 주 월~일이 늘 다 있게)
 
@@ -403,18 +432,192 @@ async def build_audio(day: dict) -> dict:
             "duration": round(len(out) / BYTES_PER_SEC, 1), "marks": marks}
 
 
+_g_opts = {"rate": True}
+
+
+def g_synth(text: str, voice: str):
+    """Google Chirp 3 HD 로 합성해 24kHz 16비트 모노 PCM(numpy int16 배열)을 돌려준다."""
+    import numpy as np
+    for attempt in range(5):
+        cfg = {"audioEncoding": "LINEAR16", "sampleRateHertz": G_SR}
+        if _g_opts["rate"]:
+            cfg["speakingRate"] = G_RATE
+        body = {"input": {"text": text}, "voice": {"languageCode": "ko-KR", "name": voice}, "audioConfig": cfg}
+        try:
+            r = requests.post(G_URL, json=body, headers={"X-Goog-Api-Key": GOOGLE_KEY}, timeout=90)
+        except requests.RequestException as e:
+            print("  google tts retry:", e, file=sys.stderr)
+            time.sleep(2 + attempt * 3)
+            continue
+        if r.status_code == 200:
+            raw = base64.b64decode(r.json()["audioContent"])
+            if raw[:4] == b"RIFF":
+                with wave.open(io.BytesIO(raw)) as w:
+                    if (w.getframerate(), w.getsampwidth(), w.getnchannels()) != (G_SR, 2, 1):
+                        raise RuntimeError(f"Google TTS 형식이 다릅니다: {w.getparams()}")
+                    raw = w.readframes(w.getnframes())
+            return np.frombuffer(raw, dtype="<i2").astype(np.int16)
+        msg = r.text[:300]
+        if r.status_code == 400 and _g_opts["rate"] and re.search(r"(?i)speaking.?rate|\bpace\b", msg):
+            _g_opts["rate"] = False          # 이 음성이 말 빠르기 조절을 받지 않으면 빼고 보낸다
+            print("  google tts: speakingRate 없이 다시 보냅니다:", msg, file=sys.stderr)
+            continue
+        if r.status_code in (429, 500, 502, 503, 504):
+            print("  google tts retry:", r.status_code, msg, file=sys.stderr)
+            time.sleep(5 + attempt * 10)
+            continue
+        raise RuntimeError(f"Google TTS {r.status_code}: {msg}")
+    raise RuntimeError(f"Google TTS 실패: {text[:30]}")
+
+
+def g_quiet(x):
+    """10ms 마다 소리가 없는가(True)를 돌려준다. 큰 말소리(95백분위)보다 34dB 넘게 작으면 무음으로 본다."""
+    import numpy as np
+    hop = G_SR // 100
+    n = len(x) // hop
+    if n == 0:
+        return np.zeros(0, dtype=bool)
+    e = np.sqrt((x[:n * hop].astype(np.float32).reshape(n, hop) ** 2).mean(axis=1))
+    return e < max(float(np.percentile(e, 95)) * 0.02, 30.0)
+
+
+def g_trim(x):
+    """앞뒤 무음을 덜어 낸다 (말소리 앞 0.04초 · 뒤 0.08초는 남긴다)."""
+    q = g_quiet(x)
+    act = (~q).nonzero()[0]
+    if len(act) == 0:
+        return x
+    hop = G_SR // 100
+    a = max(0, act[0] * hop - int(0.04 * G_SR))
+    b = min(len(x), (act[-1] + 1) * hop + int(0.08 * G_SR))
+    return x[a:b]
+
+
+def g_weight(t: str) -> float:
+    """읽는 데 걸리는 시간 어림: 글자 하나 1, 쉼표 등 3, 문장 끝 5."""
+    return len(re.findall(r"\w", t)) + 3 * len(re.findall(r"[,;:]", t)) + 5 * len(re.findall(r"[.?!]", t))
+
+
+def g_inner_starts(x, texts: list) -> list:
+    """한 번에 합성한 여러 절(texts) 가운데 둘째 절부터 시작 시각(초)을 찾는다.
+    글자 수로 어림한 시각에서 가장 가까운 쉼(0.12초 이상 무음) 끝을 고른다. 절은 대개 쉼 뒤에 시작한다."""
+    q = g_quiet(x)
+    gaps, k = [], 0          # (쉼 시작, 쉼 끝) — 앞뒤 끝의 무음은 뺀다
+    while k < len(q):
+        if q[k]:
+            j = k
+            while j < len(q) and q[j]:
+                j += 1
+            if k > 0 and j < len(q) and j - k >= 12:
+                gaps.append((k / 100, j / 100))
+            k = j
+        else:
+            k += 1
+    dur = len(x) / G_SR
+    total = sum(g_weight(t) for t in texts) or 1
+    out, acc, prev = [], 0.0, 0.0
+    for t in texts[:-1]:
+        acc += g_weight(t)
+        est = dur * acc / total
+        cands = [g for g in gaps if g[1] > prev + 0.2 and abs(g[1] - est) <= max(1.5, dur * 0.2)]
+        if cands:
+            g = min(cands, key=lambda g: abs(g[1] - est) - min(0.3, (g[1] - g[0]) * 0.5))
+            s = max(g[0], g[1] - 0.06)
+        else:
+            s = est
+        out.append(s)
+        prev = s
+    return out
+
+
+def g_groups(day: dict) -> list:
+    """한 번에 합성할 덩어리: 장 제목 · 소제목 하나씩, 본문은 문장이 끝나는 절까지 이어 묶는다.
+    [{'kind', 'parts': [(부분 번호, 읽을 글)], 'end': 문장이 끝났는가}]"""
+    groups = [{"kind": "title", "parts": [(0, f"{day['book']} {sino(day['chapter'])}장")], "end": True}]
+    for p, it in enumerate(day["items"], start=1):
+        if "h" in it:
+            groups.append({"kind": "heading", "parts": [(p, re.sub("[“”‘’′]", "", it["h"]))], "end": True})
+            continue
+        t = say_text(it["t"])
+        if not G_QUOTES:
+            t = re.sub(r"\s+", " ", re.sub("[“”‘’′]", "", t)).strip()
+        last = groups[-1]
+        if last["kind"] == "verse" and not last["end"] \
+                and sum(len(s) + 1 for _, s in last["parts"]) + len(t) <= G_MAX_CHARS:
+            q, s = last["parts"][-1]
+            if not re.search(r"[.?!,;:][”’′]*$", s):   # 문장부호 없이 끝난 절에 이어 붙일 때는 쉼표로 잠깐 쉰다
+                last["parts"][-1] = (q, s + ",")
+            last["parts"].append((p, t))
+        else:
+            last = {"kind": "verse", "parts": [(p, t)]}
+            groups.append(last)
+        last["end"] = bool(re.search(r"[.?!][”’′]*$", t))
+    return groups
+
+
+def build_audio_google(day: dict) -> dict:
+    import lameenc
+    import numpy as np
+    voice, name = voice_for(date.fromisoformat(day["date"]), google=True)
+    groups = g_groups(day)
+    pcm, n, marks = [], 0, [0.0] * (len(day["items"]) + 1)
+    silence = lambda s: np.zeros(int(s * G_SR), dtype=np.int16)   # noqa: E731
+    for g, grp in enumerate(groups):
+        x = g_trim(g_synth(" ".join(t for _, t in grp["parts"]), voice))
+        base = n / G_SR
+        marks[grp["parts"][0][0]] = round(base, 2)
+        if len(grp["parts"]) > 1:
+            for (p, _), s in zip(grp["parts"][1:], g_inner_starts(x, [t for _, t in grp["parts"]])):
+                marks[p] = round(base + s, 2)
+        nxt = groups[g + 1] if g + 1 < len(groups) else None
+        if grp["kind"] == "title":
+            pause = G_PAUSE_TITLE
+        elif grp["kind"] == "heading":
+            pause = G_PAUSE_HEADING
+        elif nxt is None or nxt["kind"] != "verse":
+            pause = G_PAUSE_SECTION
+        else:
+            pause = G_PAUSE_SENTENCE if grp["end"] else G_PAUSE_CLAUSE
+        for a in (x, silence(pause)):
+            pcm.append(a)
+            n += len(a)
+    for p in range(1, len(marks)):   # 시각은 앞으로만 간다
+        marks[p] = max(marks[p], marks[p - 1])
+    enc = lameenc.Encoder()
+    enc.set_bit_rate(G_KBPS)
+    enc.set_in_sample_rate(G_SR)
+    enc.set_channels(1)
+    enc.set_quality(2)
+    mp3 = enc.encode(np.concatenate(pcm).tobytes()) + enc.flush()
+    AUDIO_DIR.mkdir(parents=True, exist_ok=True)
+    (AUDIO_DIR / f"{day['date']}.mp3").write_bytes(mp3)
+    return {"ver": G_AUDIO_VER, "file": f"{day['date']}.mp3", "voice": voice, "voice_name": name,
+            "kbps": G_KBPS, "duration": round(n / G_SR, 1), "marks": marks}
+
+
+def make_audio(day: dict) -> dict:
+    if USE_GOOGLE:
+        try:
+            return build_audio_google(day)
+        except Exception as e:
+            print("  google tts failed, edge-tts instead:", day["date"], e, file=sys.stderr)
+    return asyncio.run(build_audio(day))
+
+
 def reuse_audio(old: dict | None, day: dict) -> dict | None:
-    """지난번에 만든 같은 장의 음성을 그 주소에서 내려받아 다시 쓴다. 못 쓰면 None."""
+    """지난번에 만든 같은 장의 음성을 그 주소에서 내려받아 다시 쓴다. 못 쓰면 None.
+    Google 음성을 쓰는 동안은 Google 로 만든 것만, 아니면 edge-tts 로 만든 것만 다시 쓴다."""
     a = (old or {}).get("audio")
-    voice, name = voice_for(date.fromisoformat(day["date"]))
-    if not a or a.get("ver") != AUDIO_VER or not a.get("url") or old.get("code") != day["code"] \
+    voice, name = voice_for(date.fromisoformat(day["date"]), google=USE_GOOGLE)
+    if not a or a.get("ver") != (G_AUDIO_VER if USE_GOOGLE else AUDIO_VER) or not a.get("url") \
+            or old.get("code") != day["code"] \
             or old.get("chapter") != day["chapter"] or old.get("items") != day["items"] \
             or a.get("voice", VOICES[0][0]) != voice:   # 목소리를 적기 전 파일은 모두 현수
         return None
     try:
         r = requests.get(a["url"], timeout=60)
         r.raise_for_status()
-        if abs(len(r.content) / BYTES_PER_SEC - a["duration"]) > 1:
+        if abs(len(r.content) / (a.get("kbps", 48) * 125) - a["duration"]) > 1.5:
             return None
     except Exception as e:
         print("  audio reuse failed:", day["date"], e, file=sys.stderr)
@@ -427,6 +630,7 @@ def reuse_audio(old: dict | None, day: dict) -> dict | None:
 
 
 def main() -> int:
+    global USE_GOOGLE
     want_audio = "--audio" in sys.argv
     today = datetime.now(KST).date()
     try:
@@ -449,11 +653,18 @@ def main() -> int:
                 days.append({x: v for x, v in old[d.isoformat()].items() if x != "audio"})
 
     if want_audio:
+        if GOOGLE_KEY:   # 키가 맞고 합성이 되는지 짧게 시험한다. 안 되면 이번에는 edge-tts 로 만든다.
+            try:
+                g_synth("성경", G_VOICES[0][0])
+                USE_GOOGLE = True
+                print("Google Chirp 3 HD 음성으로 만듭니다.")
+            except Exception as e:
+                print("Google TTS 를 쓸 수 없어 edge-tts 로 만듭니다:", e, file=sys.stderr)
         # 'bible-audio' 브랜치를 이번 파일들로 통째로 덮어쓰므로(워크플로), 날마다 모든 날의
         # mp3 가 build/bible_audio 에 있어야 한다 — 지난번 것을 내려받거나 새로 만든다.
         for day in days:
             try:
-                day["audio"] = reuse_audio(old.get(day["date"]), day) or asyncio.run(build_audio(day))
+                day["audio"] = reuse_audio(old.get(day["date"]), day) or make_audio(day)
                 print("  audio:", day["date"], day["audio"]["duration"], "s")
             except Exception as e:
                 print("bible audio failed:", e, file=sys.stderr)   # 음성 없이도 본문은 저장한다

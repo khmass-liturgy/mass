@@ -32,9 +32,8 @@ edge-tts 출력은 고정 48kbps(CBR) mp3 라 바이트 수로 길이를 바로 
 (“…있겠습니까?”의 끝이 올라가지 않는 등). 따옴표 안의 말(대화)은 서술과 따로 합성해 제 문장 억양으로
 읽고, 조금 높고 빠른 말투로 이어 붙인다(speech_chunks). 대화가 여러 절에 걸쳐도 이어서 대화로 읽는다.
 Google 음성 (GOOGLE_TTS_API_KEY 가 있을 때)
-· Chirp 3 HD 한국어 음성(3일마다 차례로)으로 문장마다 합성한다 — 문장이 끝나는 절까지 이어 묶고(g_groups),
-  앞뒤 무음을 덜어 낸 뒤 정한 길이의 쉼을 넣어 이어 붙인다. 낱말 경계를 주지 않으므로, 한 문장이 여러 절에
-  걸치면 둘째 절부터는 글자 수로 어림한 곳에서 가장 가까운 쉼을 절 시작으로 본다(g_inner_starts).
+· Chirp 3 HD 한국어 음성(3일마다 차례로)으로 절마다 합성해(g_groups), 앞뒤 무음을 덜어 낸 뒤 정한 길이의
+  쉼(문장 끝 · 쉼표로 이어지는 절 · 소제목 앞뒤)을 넣어 이어 붙인다. 절마다 따로 만들므로 절 시작 시각이 정확하다.
 · 24kHz PCM 으로 받아 lameenc 로 64kbps mp3 를 만든다. 키가 틀렸거나 합성이 안 되면 edge-tts 로 만든다.
 mp3 는 main 을 키우지 않도록 'bible-audio' 브랜치에 받은 날짜의 파일만 커밋 하나로
 덮어써 올리고(워크플로), jsDelivr(커밋 고정 주소, audio/mpeg)로 재생한다.
@@ -103,13 +102,17 @@ GOOGLE_KEY = os.environ.get("GOOGLE_TTS_API_KEY", "").strip()
 G_URL = "https://texttospeech.googleapis.com/v1/text:synthesize"
 G_VOICES = [("ko-KR-Chirp3-HD-Charon", "차분한 남성"), ("ko-KR-Chirp3-HD-Sulafat", "따뜻한 여성"),
             ("ko-KR-Chirp3-HD-Alnilam", "부드러운 남성")]
-G_AUDIO_VER = 12      # 10: Google Chirp 3 HD 로 문장마다 합성해 이어 붙인다. 11: 여러 절에 걸친 문장의 절 시작 찾기 개선. 12: 30% 느리게
+G_AUDIO_VER = 13      # 10: Google Chirp 3 HD 로 문장마다 합성해 이어 붙인다. 11: 여러 절에 걸친 문장의 절 시작 찾기 개선. 12: 30% 느리게. 13: 절마다 따로 합성
 G_RATE = 0.65         # 말 빠르기 (1 = 보통). 0.95 는 빠르다고 해서 30% 늦췄다. 합성기가 받지 않으면 빼고 다시 보낸다.
 G_SR, G_KBPS = 24000, 64
 # 쉼(초): 장 제목 뒤 · 소제목 뒤 · 소제목이나 장 끝 앞 · 문장 끝 · 문장이 다음 절로 이어질 때(덩어리를 끊은 곳)
 G_PAUSE_TITLE, G_PAUSE_HEADING, G_PAUSE_SECTION = 1.0, 0.8, 1.2
 G_PAUSE_SENTENCE, G_PAUSE_CLAUSE = 0.55, 0.25
 G_MAX_CHARS = 500     # 한 번에 합성할 글 길이 상한 (요청 하나는 5000바이트까지)
+# 문장이 다음 절로 이어질 때 두 절을 한 번에 합성할까. Chirp 3 HD 는 절이 바뀌는 곳에서 거의 쉬지 않아
+# 소리로는 둘째 절 시작을 못 찾았다(15장에 13곳 어긋남). 절마다 따로 합성하면 절 시작이 정확하고,
+# 쉼표로 끝난 절은 합성기가 이어지는 억양으로 읽는다.
+G_JOIN_VERSES = False
 G_QUOTES = True       # 따옴표를 그대로 보내 대화 억양을 합성기에 맡긴다.
 USE_GOOGLE = False    # main 에서 시험 합성이 되면 켠다
 
@@ -545,7 +548,7 @@ def g_groups(day: dict) -> list:
         if not G_QUOTES:
             t = re.sub(r"\s+", " ", re.sub("[“”‘’′]", "", t)).strip()
         last = groups[-1]
-        if last["kind"] == "verse" and not last["end"] \
+        if G_JOIN_VERSES and last["kind"] == "verse" and not last["end"] \
                 and sum(len(s) + 1 for _, s in last["parts"]) + len(t) <= G_MAX_CHARS:
             q, s = last["parts"][-1]
             if not re.search(r"[.?!,;:][”’′]*$", s):   # 문장부호 없이 끝난 절에 이어 붙일 때는 쉼표로 잠깐 쉰다

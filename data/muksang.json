@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 09:19",
+  "updated": "2026-12-21 19:21",
   "cutoff": "2026-12-20",
   "days": 2,
   "names": [
@@ -17,6 +17,17 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 0,
-  "posts": []
+  "count": 1,
+  "posts": [
+    {
+      "id": "2142029",
+      "title": "김건태 신부님_조욱현 신부님 묵상",
+      "author": "최원석",
+      "date": "2026-12-21",
+      "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2142029&menu=4770",
+      "mass_date": "2026-12-21",
+      "priest": "김건태",
+      "excerpt": "안녕하세요."
+    }
+  ]
 }

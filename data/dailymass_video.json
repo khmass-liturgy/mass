@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-21 00:14",
+  "updated": "2026-12-21 09:23",
   "channel": "cpbc TV · 가톨릭평화방송",
   "playlistId": "PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "count": 14,
   "videos": [
+    {
+      "videoId": "6NLHBGybuyc",
+      "date": "2026-12-21",
+      "liturgy": "",
+      "priest": "김만식 요셉 신부",
+      "url": "https://www.youtube.com/watch?v=6NLHBGybuyc&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
+    },
     {
       "videoId": "I0O_skviNH8",
       "date": "2026-12-20",
@@ -95,13 +102,6 @@
       "liturgy": "한국 교회의 수호자, 원죄 없이 잉태되신 복되신 동정 마리아 대축일",
       "priest": "최봉용 베드로 신부",
       "url": "https://www.youtube.com/watch?v=ZKZrWAhIgWc&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
-    },
-    {
-      "videoId": "EnO9UQK5nt0",
-      "date": "2026-12-07",
-      "liturgy": "성 암브로시오 주교 학자 기념일",
-      "priest": "유재선 안드레아 신부",
-      "url": "https://www.youtube.com/watch?v=EnO9UQK5nt0&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
     }
   ]
 }

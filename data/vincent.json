@@ -1,9 +1,15 @@
 {
-  "updated": "2026-12-21 16:14",
+  "updated": "2026-12-22 03:54",
   "channelId": "UC-0yMi0sXeG2HYmKCzwM7sQ",
   "channelUrl": "https://www.youtube.com/channel/UC-0yMi0sXeG2HYmKCzwM7sQ",
   "count": 10,
   "videos": [
+    {
+      "videoId": "76RGQ7Qscf4",
+      "date": "2026-12-22",
+      "title": "화요일",
+      "url": "https://www.youtube.com/watch?v=76RGQ7Qscf4"
+    },
     {
       "videoId": "j2rmMweD7P4",
       "date": "2026-12-21",
@@ -57,12 +63,6 @@
       "date": "2026-12-13",
       "title": "대림 제3주일",
       "url": "https://www.youtube.com/watch?v=Rqzhyam11Rw"
-    },
-    {
-      "videoId": "ju6gEPpF09Q",
-      "date": "2026-12-12",
-      "title": "대림 제2주간 토요일",
-      "url": "https://www.youtube.com/watch?v=ju6gEPpF09Q"
     }
   ]
 }

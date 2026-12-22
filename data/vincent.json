@@ -1,9 +1,15 @@
 {
-  "updated": "2026-12-22 11:39",
+  "updated": "2026-12-23 01:42",
   "channelId": "UC-0yMi0sXeG2HYmKCzwM7sQ",
   "channelUrl": "https://www.youtube.com/channel/UC-0yMi0sXeG2HYmKCzwM7sQ",
   "count": 10,
   "videos": [
+    {
+      "videoId": "WTBd3mM4G98",
+      "date": "2026-12-23",
+      "title": "수요일",
+      "url": "https://www.youtube.com/watch?v=WTBd3mM4G98"
+    },
     {
       "videoId": "76RGQ7Qscf4",
       "date": "2026-12-22",
@@ -57,12 +63,6 @@
       "date": "2026-12-14",
       "title": "월요일 십자가의 성 요한 사제 학자 기념일",
       "url": "https://www.youtube.com/watch?v=jHOEZRfPcNA"
-    },
-    {
-      "videoId": "Rqzhyam11Rw",
-      "date": "2026-12-13",
-      "title": "대림 제3주일",
-      "url": "https://www.youtube.com/watch?v=Rqzhyam11Rw"
     }
   ]
 }

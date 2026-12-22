@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 05:58",
+  "updated": "2026-12-22 11:37",
   "cutoff": "2026-12-21",
   "days": 2,
   "names": [
@@ -17,7 +17,7 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 7,
+  "count": 9,
   "posts": [
     {
       "id": "daum_catholicsb_7501",
@@ -38,6 +38,26 @@
       "mass_date": "2026-12-22",
       "priest": "조명연",
       "excerpt": "시간이 정말 빠르게 지나간다고 말씀하시는 분도 있고, 시간이 정말 안 간다고…"
+    },
+    {
+      "id": "daum_bbadaking_2310",
+      "title": "2026년 12월 22일",
+      "author": "박 베로니카",
+      "date": "2026-12-22",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2310",
+      "mass_date": "2026-12-22",
+      "priest": "양승국",
+      "excerpt": "기쁨 충만한 두 여인의 행복한 얼굴!"
+    },
+    {
+      "id": "daum_bbadaking_2309",
+      "title": "2026년 12월 21일",
+      "author": "서현.",
+      "date": "2026-12-22",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2309",
+      "mass_date": "2026-12-21",
+      "priest": "양승국",
+      "excerpt": "주님 성령의 인도 안에서 서로 위로하고 격려하며..."
     },
     {
       "id": "daum_catholicsb_7500",

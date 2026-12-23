@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-23 01:45",
+  "updated": "2026-12-23 10:24",
   "channel": "cpbc TV · 가톨릭평화방송",
   "playlistId": "PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "count": 14,
   "videos": [
+    {
+      "videoId": "xkE8jjEUbg8",
+      "date": "2026-12-23",
+      "liturgy": "",
+      "priest": "이정우 도미니코 신부",
+      "url": "https://www.youtube.com/watch?v=xkE8jjEUbg8&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
+    },
     {
       "videoId": "DWlXPlJOOVY",
       "date": "2026-12-22",
@@ -95,13 +102,6 @@
       "liturgy": "대림 제2주간 목요일",
       "priest": "구본용 안토니오 신부",
       "url": "https://www.youtube.com/watch?v=eCKszaEQu_4&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
-    },
-    {
-      "videoId": "unUognZSskg",
-      "date": "2026-12-09",
-      "liturgy": "대림 제2주간 수요일",
-      "priest": "도윤호 세례자 요한 신부",
-      "url": "https://www.youtube.com/watch?v=unUognZSskg&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
     }
   ]
 }

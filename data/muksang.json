@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 04:05",
+  "updated": "2026-12-23 10:12",
   "cutoff": "2026-12-22",
   "days": 2,
   "names": [
@@ -17,6 +17,87 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 0,
-  "posts": []
+  "count": 8,
+  "posts": [
+    {
+      "id": "daum_catholicsb_7502",
+      "title": "전삼용 요셉 신부 / 나해 12월 23일 - 세례명이 왜 중요한가? 이름은 무의식을 담는 그릇",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-22",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7502",
+      "mass_date": "2026-12-23",
+      "priest": "전삼용",
+      "excerpt": "전삼용 요셉 신부님 나해 12월23일 복음: 루카 1,57-66 세례명이 왜…"
+    },
+    {
+      "id": "daum_bbadaking_8033",
+      "title": "2026년 12월 23일",
+      "author": "빠다킹신부",
+      "date": "2026-12-22",
+      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8033",
+      "mass_date": "2026-12-23",
+      "priest": "조명연",
+      "excerpt": "감각적인 행복과 정신적인 행복이 있습니다."
+    },
+    {
+      "id": "daum_bbadaking_240",
+      "title": "살아보니 사는 건 만만치 않고 넘어야 할 산들이 많습니다. 작은 산 큰 산들…",
+      "author": "환희 평화",
+      "date": "2026-12-23",
+      "url": "https://m.cafe.daum.net/bbadaking/LxKw/240",
+      "mass_date": "2026-12-23",
+      "priest": "김경진",
+      "excerpt": ""
+    },
+    {
+      "id": "daum_bbadaking_2311",
+      "title": "2026년 12월 23일",
+      "author": "박 베로니카",
+      "date": "2026-12-23",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2311",
+      "mass_date": "2026-12-23",
+      "priest": "양승국",
+      "excerpt": "약속에 충실하신 주님을 향해 부단히 시선을 들어 올립시다!"
+    },
+    {
+      "id": "daum_catholicsb_7501",
+      "title": "전삼용 요셉 신부 / 나해 12월 22일 - 나는 왜 기쁜가? 나의 완성됨으로 부르는 노래, 마니피캇",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-21",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7501",
+      "mass_date": "2026-12-22",
+      "priest": "전삼용",
+      "excerpt": "전삼용 요셉 신부님 나해 대림 제4주간 화요일 복음: 루카 1,46-56 나…"
+    },
+    {
+      "id": "daum_bbadaking_8032",
+      "title": "2026년 12월 22일",
+      "author": "빠다킹신부",
+      "date": "2026-12-21",
+      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8032",
+      "mass_date": "2026-12-22",
+      "priest": "조명연",
+      "excerpt": "시간이 정말 빠르게 지나간다고 말씀하시는 분도 있고, 시간이 정말 안 간다고…"
+    },
+    {
+      "id": "daum_bbadaking_2310",
+      "title": "2026년 12월 22일",
+      "author": "박 베로니카",
+      "date": "2026-12-22",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2310",
+      "mass_date": "2026-12-22",
+      "priest": "양승국",
+      "excerpt": "기쁨 충만한 두 여인의 행복한 얼굴!"
+    },
+    {
+      "id": "daum_bbadaking_2309",
+      "title": "2026년 12월 21일",
+      "author": "서현.",
+      "date": "2026-12-22",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2309",
+      "mass_date": "2026-12-21",
+      "priest": "양승국",
+      "excerpt": "주님 성령의 인도 안에서 서로 위로하고 격려하며..."
+    }
+  ]
 }

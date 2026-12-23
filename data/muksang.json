@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 10:12",
+  "updated": "2026-12-23 18:47",
   "cutoff": "2026-12-22",
   "days": 2,
   "names": [
@@ -17,8 +17,28 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 8,
+  "count": 10,
   "posts": [
+    {
+      "id": "daum_catholicsb_7503",
+      "title": "전삼용 요셉 신부 / 12월 24일 - ‘즈카르야의 노래’ 부를 자격; 내 자녀가 세례자 요한이 된다면",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-23",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7503",
+      "mass_date": "2026-12-24",
+      "priest": "전삼용",
+      "excerpt": "나해 12월 24일 루카 1,67-79 ‘즈카르야의 노래’ 부를 자격; 내…"
+    },
+    {
+      "id": "daum_catholicsb_7504",
+      "title": "전삼용 요셉 신부 / 성탄 대축일(24일 밤 미사) - 나의 양식이 그리스도가 되게",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-23",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7504",
+      "mass_date": "2026-12-23",
+      "priest": "전삼용",
+      "excerpt": "성탄 대축일 성야 미사 루카 2,1-14 나의 양식이 그리스도가 되게 찬미…"
+    },
     {
       "id": "daum_catholicsb_7502",
       "title": "전삼용 요셉 신부 / 나해 12월 23일 - 세례명이 왜 중요한가? 이름은 무의식을 담는 그릇",

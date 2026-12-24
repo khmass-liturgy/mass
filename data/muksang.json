@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 03:54",
+  "updated": "2026-12-24 10:18",
   "cutoff": "2026-12-23",
   "days": 2,
   "names": [
@@ -17,7 +17,7 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 7,
+  "count": 8,
   "posts": [
     {
       "id": "daum_catholicsb_7503",
@@ -38,6 +38,16 @@
       "mass_date": "2026-12-24",
       "priest": "조명연",
       "excerpt": "인간이 다른 동물보다 뇌가 커진 이유는 무엇일까요?"
+    },
+    {
+      "id": "daum_bbadaking_2312",
+      "title": "2026년 12월 24일",
+      "author": "박 베로니카",
+      "date": "2026-12-24",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2312",
+      "mass_date": "2026-12-24",
+      "priest": "양승국",
+      "excerpt": "성탄절을 맞아 아기 예수님처럼 말랑말랑해집시다!"
     },
     {
       "id": "daum_catholicsb_7504",

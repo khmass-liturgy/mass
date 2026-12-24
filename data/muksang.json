@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24 19:03",
-  "cutoff": "2026-12-23",
+  "updated": "2026-12-25 03:36",
+  "cutoff": "2026-12-24",
   "days": 2,
   "names": [
     "김건태",
@@ -17,6 +17,67 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 0,
-  "posts": []
+  "count": 6,
+  "posts": [
+    {
+      "id": "daum_catholicsb_7505",
+      "title": "전삼용 요셉 신부 / 12월25일 주님 성탄 대축일 낮 미사 - 산타클로스가 되는 것이 가장 큰 행복임을 되새기는 날",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-24",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7505",
+      "mass_date": "2026-12-25",
+      "priest": "전삼용",
+      "excerpt": "전삼용 요셉 신부님 주님 성탄 대축일-낮 미사 요한 1,1-18 산타클로스가…"
+    },
+    {
+      "id": "daum_bbadaking_8035",
+      "title": "2026년 12월 25일 예수 성탄 대축일",
+      "author": "빠다킹신부",
+      "date": "2026-12-24",
+      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8035",
+      "mass_date": "2026-12-25",
+      "priest": "조명연",
+      "excerpt": "1950~60년대 전 세계 남성들의 가슴을 설레게 했던 여배우가 있습니다."
+    },
+    {
+      "id": "daum_bbadaking_2313",
+      "title": "2026년 12월 25일 예수 성탄 대축일",
+      "author": "박 베로니카",
+      "date": "2026-12-24",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2313",
+      "mass_date": "2026-12-25",
+      "priest": "양승국",
+      "excerpt": "꼴찌들에게 희망을 선물하기 위한 아기 예수님의 탄생!"
+    },
+    {
+      "id": "daum_catholicsb_7503",
+      "title": "전삼용 요셉 신부 / 12월 24일 - ‘즈카르야의 노래’ 부를 자격; 내 자녀가 세례자 요한이 된다면",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-23",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7503",
+      "mass_date": "2026-12-24",
+      "priest": "전삼용",
+      "excerpt": "나해 12월 24일 루카 1,67-79 ‘즈카르야의 노래’ 부를 자격; 내…"
+    },
+    {
+      "id": "daum_bbadaking_8034",
+      "title": "2026년 12월 24일",
+      "author": "빠다킹신부",
+      "date": "2026-12-23",
+      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8034",
+      "mass_date": "2026-12-24",
+      "priest": "조명연",
+      "excerpt": "인간이 다른 동물보다 뇌가 커진 이유는 무엇일까요?"
+    },
+    {
+      "id": "daum_bbadaking_2312",
+      "title": "2026년 12월 24일",
+      "author": "박 베로니카",
+      "date": "2026-12-24",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2312",
+      "mass_date": "2026-12-24",
+      "priest": "양승국",
+      "excerpt": "성탄절을 맞아 아기 예수님처럼 말랑말랑해집시다!"
+    }
+  ]
 }

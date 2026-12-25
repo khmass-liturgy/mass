@@ -1,8 +1,14 @@
 {
-  "updated": "2026-12-20 14:15",
+  "updated": "2026-12-25 15:22",
   "source": "https://www.catholictimes.org/list/96",
   "count": 10,
   "items": [
+    {
+      "title": "주님 성탄 대축일",
+      "url": "https://www.catholictimes.org/article/20261217500126",
+      "date": "2026-12-25",
+      "image": "https://www.catholictimes.org/-/raw/srv-catholictimes/data2/content/image/2026/12/17/.cache/512/20261217500124.png"
+    },
     {
       "title": "대림 제4주일",
       "url": "https://www.catholictimes.org/article/20261210500045",
@@ -56,12 +62,6 @@
       "url": "https://www.catholictimes.org/article/20261015500154",
       "date": "2026-10-25",
       "image": "https://www.catholictimes.org/-/raw/srv-catholictimes/data2/content/image/2026/10/15/.cache/512/20261015500152.png"
-    },
-    {
-      "title": "전교 주일",
-      "url": "https://www.catholictimes.org/article/20261008500092",
-      "date": "2026-10-18",
-      "image": "https://www.catholictimes.org/-/raw/srv-catholictimes/data2/content/image/2026/10/08/.cache/512/20261008500090.png"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 03:37",
+  "updated": "2026-12-26 10:01",
   "cutoff": "2026-12-25",
   "days": 2,
   "names": [
@@ -17,6 +17,67 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 0,
-  "posts": []
+  "count": 6,
+  "posts": [
+    {
+      "id": "daum_catholicsb_7506",
+      "title": "전삼용 요셉 신부 / 12월 26일 성 스테파노 첫 순교자 축일 - 종교인과 신앙인의 차이; 배척 아니면 포용",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-25",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7506",
+      "mass_date": "2026-12-26",
+      "priest": "전삼용",
+      "excerpt": "전삼용 요셉 신부님 나해 성 스테파노 첫 순교자 축일 복음: 마태오 10,1…"
+    },
+    {
+      "id": "daum_bbadaking_8036",
+      "title": "2026년 12월 26일 성 스테파노 첫 순교자 축일",
+      "author": "빠다킹신부",
+      "date": "2026-12-25",
+      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8036",
+      "mass_date": "2026-12-26",
+      "priest": "조명연",
+      "excerpt": "미국의 방송인인 데이비드 브랭클리는 우리가 깊이 생각할 만한 말을 남겼습니다…"
+    },
+    {
+      "id": "daum_bbadaking_2314",
+      "title": "2026년 12월 26일 성 스테파노 첫 순교자 축일",
+      "author": "박 베로니카",
+      "date": "2026-12-25",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2314",
+      "mass_date": "2026-12-26",
+      "priest": "양승국",
+      "excerpt": "환회와 기쁨은 고통이나 죽음과 늘 연결되어 있습니다!"
+    },
+    {
+      "id": "daum_catholicsb_7505",
+      "title": "전삼용 요셉 신부 / 12월25일 주님 성탄 대축일 낮 미사 - 산타클로스가 되는 것이 가장 큰 행복임을 되새기는 날",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-24",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7505",
+      "mass_date": "2026-12-25",
+      "priest": "전삼용",
+      "excerpt": "전삼용 요셉 신부님 주님 성탄 대축일-낮 미사 요한 1,1-18 산타클로스가…"
+    },
+    {
+      "id": "daum_bbadaking_8035",
+      "title": "2026년 12월 25일 예수 성탄 대축일",
+      "author": "빠다킹신부",
+      "date": "2026-12-24",
+      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8035",
+      "mass_date": "2026-12-25",
+      "priest": "조명연",
+      "excerpt": "1950~60년대 전 세계 남성들의 가슴을 설레게 했던 여배우가 있습니다."
+    },
+    {
+      "id": "daum_bbadaking_2313",
+      "title": "2026년 12월 25일 예수 성탄 대축일",
+      "author": "박 베로니카",
+      "date": "2026-12-24",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2313",
+      "mass_date": "2026-12-25",
+      "priest": "양승국",
+      "excerpt": "꼴찌들에게 희망을 선물하기 위한 아기 예수님의 탄생!"
+    }
+  ]
 }

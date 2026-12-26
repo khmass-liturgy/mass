@@ -537,7 +537,7 @@
   .link-card:hover .lc-go{color:var(--navy);transform:translateX(3px);}
   .link-card .lc-name{font-family:'Noto Serif KR',serif;font-size:.92rem;font-weight:700;color:var(--navy);}
   .link-card .lc-desc{font-size:.73rem;color:var(--muted);line-height:1.4;}
-  /* 두 줄 묶음 카드(떼제·생활성가, 성가집·묵상성가, 신문 대표기사·기획특집, 구약·신약, 성경과외 신부, 영상·언론·누리집·도서 묶음): 카드 안의 두 줄이 각각 링크 */
+  /* 두 줄 묶음 카드(생활성가·묵상성가, 신문 대표기사·기획특집, 구약·신약, 성경과외 신부, 영상·언론·누리집·도서 묶음): 카드 안의 두 줄이 각각 링크 */
   .music-duo .duo-row{display:flex;align-items:flex-start;gap:7px;text-decoration:none;color:inherit;
     margin:0 -6px;padding:5px 6px;border-radius:8px;transition:background .15s;position:relative;z-index:1;}
   .music-duo .duo-row + .duo-row{border-top:1px dashed rgba(160,110,60,.25);border-radius:0 0 8px 8px;}
@@ -2204,7 +2204,7 @@ window.WeatherFx = (function(){
     </div>
     <div class="link-grid">
 
-      <!-- 기도문과 성경 소리로 듣기 (떼제 · 생활성가 카드와 같은 모양) -->
+      <!-- 기도문과 성경 소리로 듣기 (생활성가 · 묵상성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="prayerBibleDuo">
         <div class="lc-top"><span class="lc-icon">🙏</span></div>
         <div class="lc-name">기도 · 성경 듣기</div>
@@ -2220,7 +2220,7 @@ window.WeatherFx = (function(){
         </a>
       </div>
 
-      <!-- 가톨릭신문 대표기사와 기획특집을 한 카드에 (떼제 · 생활성가 카드와 같은 모양) -->
+      <!-- 가톨릭신문 대표기사와 기획특집을 한 카드에 (생활성가 · 묵상성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="ctimesDuo">
         <div class="lc-top"><span class="lc-icon">📰</span></div>
         <div class="lc-name">가톨릭신문 기사</div>
@@ -2238,7 +2238,7 @@ window.WeatherFx = (function(){
         </a>
       </div>
 
-      <!-- 보면서 묵상하는 신앙 콘텐츠 — 만화 복음·신앙 한 컷 줄은 주말에만 스크립트가 보이게 한다 (떼제 · 생활성가 카드와 같은 모양) -->
+      <!-- 보면서 묵상하는 신앙 콘텐츠 — 만화 복음·신앙 한 컷 줄은 주말에만 스크립트가 보이게 한다 (생활성가 · 묵상성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="seeFaithDuo">
         <div class="lc-top"><span class="lc-icon">🎬</span></div>
         <div class="lc-name">영상 · 만화 · 그림</div>
@@ -2457,29 +2457,13 @@ window.WeatherFx = (function(){
       })();
       </script>
 
-      <!-- 떼제 성가와 생활성가를 한 카드에 — 줄마다 따로 누르는 링크라 카드 자체는 <div> 다 -->
+      <!-- 생활성가 · 묵상성가를 한 카드에 — 줄마다 따로 누르는 링크라 카드 자체는 <div> 다 -->
       <div class="link-card music-duo" id="musicCard">
-        <div class="lc-top"><span class="lc-icon">🕯️</span></div>
-        <div class="lc-name">떼제 · 생활성가</div>
-        <a class="duo-row" id="taizeCard" href="https://www.youtube.com/channel/UChsu1sFF1boxTdEyX3pY2FA/playlists" target="_blank" rel="noopener">
-          <span class="duo-tag">떼제</span>
-          <span class="lc-desc" id="taizeDesc">3~5분가량의 떼제 성가를 날마다 한 곡씩 골라 보여 줍니다</span>
-          <span class="duo-go" aria-hidden="true">→</span>
-        </a>
+        <div class="lc-top"><span class="lc-icon">🎵</span></div>
+        <div class="lc-name">생활성가 · 묵상성가</div>
         <a class="duo-row" id="songCard" href="https://www.youtube.com/results?search_query=%EA%B0%80%ED%86%A8%EB%A6%AD+%EC%83%9D%ED%99%9C%EC%84%B1%EA%B0%80" target="_blank" rel="noopener">
           <span class="duo-tag">생활성가</span>
           <span class="lc-desc" id="songDesc">사랑받는 생활성가를 날마다 한 곡씩 골라 보여 줍니다</span>
-          <span class="duo-go" aria-hidden="true">→</span>
-        </a>
-      </div>
-
-      <!-- 가톨릭 성가집과 오늘의 묵상성가를 한 카드에 (떼제 · 생활성가 카드와 같은 모양) -->
-      <div class="link-card music-duo" id="hymnCard">
-        <div class="lc-top"><span class="lc-icon">🎶</span></div>
-        <div class="lc-name">성가집 · 묵상성가</div>
-        <a class="duo-row" href="holy_songs.html">
-          <span class="duo-tag">성가집</span>
-          <span class="lc-desc">528곡 번호·제목 검색 · ▶ 누를 때만 재생 · 악보(단성/혼성) (마리아사랑넷)</span>
           <span class="duo-go" aria-hidden="true">→</span>
         </a>
         <a class="duo-row" id="meditationCard" href="https://youtu.be/Tpwp1OZEoZY" target="_blank" rel="noopener">
@@ -2488,6 +2472,13 @@ window.WeatherFx = (function(){
           <span class="duo-go" aria-hidden="true">→</span>
         </a>
       </div>
+
+      <!-- 가톨릭 성가집 (holy_songs.html) — 카드 하나 -->
+      <a class="link-card" id="hymnCard" href="holy_songs.html">
+        <div class="lc-top"><span class="lc-icon">🎶</span><span class="lc-go">→</span></div>
+        <div class="lc-name">가톨릭 성가집</div>
+        <div class="lc-desc">528곡 번호·제목으로 찾아 듣기 · 🧾 악보보기</div>
+      </a>
 
       <!-- 설명(bibleReadDesc)은 아래 '성경' 카드 스크립트가 오늘의 장으로 채운다. -->
 
@@ -2603,93 +2594,10 @@ window.WeatherFx = (function(){
     })();
     </script>
 
-    <script>
-    // 오늘의 떼제 음악 — 3~5분가량의 성가 목록에서 하루에 한 곡씩 골라 보여 준다.
-    // 같은 날에는 몇 번을 열어도 같은 곡이 나오고, 날짜가 바뀌면 다른 곡으로 넘어간다.
-    // (회전 방식은 가톨릭신문 기획특집 카드와 같다 — 공유 .js 파일이 없는 구조라 그대로 옮겨 썼다)
-    (function(){
-      var card = document.getElementById('taizeCard');
-      var desc = document.getElementById('taizeDesc');
-      if (!card || !desc) return;
-
-      function kstDayNumber(){
-        var ymd = new Date().toLocaleDateString('sv-SE', { timeZone: 'Asia/Seoul' }).split('-');
-        return Math.round(Date.UTC(+ymd[0], +ymd[1] - 1, +ymd[2]) / 86400000);
-      }
-
-      function rng(seed){
-        return function(){
-          seed = seed + 0x6D2B79F5 | 0;
-          var t = Math.imul(seed ^ seed >>> 15, 1 | seed);
-          t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
-          return ((t ^ t >>> 14) >>> 0) / 4294967296;
-        };
-      }
-
-      function shuffled(cycle, n){
-        var order = [];
-        for (var i = 0; i < n; i++) order.push(i);
-        var rand = rng((cycle * 2654435761) % 2147483647);
-        for (var k = n - 1; k > 0; k--){
-          var j = Math.floor(rand() * (k + 1));
-          var tmp = order[k]; order[k] = order[j]; order[j] = tmp;
-        }
-        return order;
-      }
-
-      function pickIndex(day, n){
-        if (n <= 1) return 0;
-        if (n === 2) return day % 2;
-        var cycle = Math.floor(day / n);
-        var pos = day - cycle * n;
-        var order = shuffled(cycle, n);
-        if (order[0] === shuffled(cycle - 1, n)[n - 1]){
-          var tmp = order[0]; order[0] = order[1]; order[1] = tmp;
-        }
-        return order[pos];
-      }
-
-      // 보여 주기 직전에 YouTube oEmbed 로 영상이 아직 살아 있는지 확인한다.
-      // 삭제·비공개면 404/400 이 오고, 그러면 순서상 다음 곡으로 넘어간다.
-      // (나라별 재생 제한은 oEmbed 로는 안 잡힌다 — 그건 수집 단계(fetch_taize.py)에서 한국 기준으로 거른다.)
-      // (401 은 '퍼가기 금지'일 뿐 YouTube 에서는 재생되므로 통과.
-      //  네트워크 오류 등 판단이 안 될 때도 통과 — 점검 실패로 카드가 비면 안 된다.)
-      function isAlive(it){
-        return fetch('https://www.youtube.com/oembed?format=json&url=' +
-                     encodeURIComponent('https://www.youtube.com/watch?v=' + it.videoId))
-          .then(function(r){ return !(r.status === 404 || r.status === 400); })
-          .catch(function(){ return true; });
-      }
-
-      function show(it){
-        if (it.url) card.href = it.url;
-        var m = Math.floor(it.duration / 60), s = it.duration % 60;
-        var len = m + ':' + (s < 10 ? '0' : '') + s;
-        desc.textContent = it.title + (it.album ? ' · ' + it.album : '') + ' (' + len + ')';
-      }
-
-      fetch('data/taize.json', {cache:'no-store'})
-        .then(function(r){ return r.json(); })
-        .then(function(d){
-          var items = (d && d.items) ? d.items : [];
-          if (!items.length) return;
-          var start = pickIndex(kstDayNumber(), items.length);
-          var tries = Math.min(items.length, 5);
-          // 같은 날엔 같은 순서로 후보를 시도하므로 결과도 같다.
-          (function next(k){
-            var it = items[(start + k) % items.length];
-            if (!it || !it.title) return;
-            if (!it.videoId || k >= tries - 1) return show(it);
-            isAlive(it).then(function(ok){ ok ? show(it) : next(k + 1); });
-          })(0);
-        })
-        .catch(function(){ /* 못 불러오면 채널 재생목록으로 가는 기본 링크를 그대로 둔다 */ });
-    })();
-    </script>
 
     <script>
     // 오늘의 생활성가 — 조회수가 많은 가톨릭 생활성가 영상을 골라 둔 목록(data/saenghwal_songs.json)에서
-    // 하루에 한 곡씩 보여 준다. 고르는 방식은 바로 위 떼제 카드와 같다(같은 날엔 같은 곡).
+    // 하루에 한 곡씩 보여 준다 (같은 날엔 같은 곡).
     (function(){
       var link = document.getElementById('songCard');
       var desc = document.getElementById('songDesc');
@@ -2710,7 +2618,7 @@ window.WeatherFx = (function(){
       function shuffled(cycle, n){
         var order = [];
         for (var i = 0; i < n; i++) order.push(i);
-        var rand = rng(((cycle + 7919) * 2654435761) % 2147483647);   // 떼제 카드와 다른 순서
+        var rand = rng(((cycle + 7919) * 2654435761) % 2147483647);
         for (var k = n - 1; k > 0; k--){
           var j = Math.floor(rand() * (k + 1));
           var tmp = order[k]; order[k] = order[j]; order[j] = tmp;
@@ -2770,7 +2678,7 @@ window.WeatherFx = (function(){
     //   · 성체성가는 일 년 내내 사흘에 한 번씩 낸다 (성체 성혈 대축일 주간에는 날마다).
     //   · 대림·성탄·사순·부활 시기에는 나머지 날에 그 시기 성가를 낸다.
     //   · 연중 시기의 성월 성가가 15곡보다 적으면(예: 11월 위령 성가) 성월 성가와 일반 묵상성가를 하루씩 번갈아 낸다.
-    //   · 목록은 떼제 카드처럼 섞어서 돌리고, 한 바퀴를 다 돌기 전에는 같은 곡이 다시 나오지 않는다.
+    //   · 목록은 섞어서 돌리고, 한 바퀴를 다 돌기 전에는 같은 곡이 다시 나오지 않는다.
     // 곡 목록과 시기 분류는 data/meditation_music.json (scripts/fetch_meditation_music.py 가 갱신).
     // 우선순위: 성체 성혈 대축일이 든 주에는 성체성가
     //          → 전례 시기(대림·성탄·사순·부활 — 부활 시기가 5·6월과 겹치면 성모·성심 성가도 함께)
@@ -3004,7 +2912,7 @@ window.WeatherFx = (function(){
       <h2 class="group-title"><a href="https://bbs.catholic.or.kr/bbsm/bbs_list.asp?menu=4770" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;"><span class="gt-icon" aria-hidden="true">🌹</span>신부님 묵상글 모음</a></h2>
       <span class="group-sub">오늘 복음을 신부님들의 묵상으로</span>
     </div>
-    <!-- 오늘 글을 묶음 카드 한 장에 한 줄씩 (떼제 · 생활성가 카드와 같은 모양) -->
+    <!-- 오늘 글을 묶음 카드 한 장에 한 줄씩 (생활성가 · 묵상성가 카드와 같은 모양) -->
     <div class="link-grid muksang-grid">
       <div class="link-card music-duo muksang-duo" id="muksangCard">
         <div class="lc-top"><span class="lc-icon">🌹</span></div>
@@ -3055,7 +2963,8 @@ window.WeatherFx = (function(){
         '<span>✦ <strong>가톨릭신문 대표기사·기획특집</strong> 신문 톱기사와 기획특집을 날마다 한 편씩 골라 보여 줍니다. 기획특집 줄은 연재 「신앙 속 예술, 예술 속 신앙」과 하루씩 번갈아 나옵니다</span>',
         '<span>✦ <strong>신앙 한 컷 (새 카드)</strong> 가톨릭신문 신앙 한 컷 그림을 토·일에 보여 줍니다. 그림을 누르면 원문 기사로 이동합니다</span>',
         '<span>✦ <strong>만화로 보는 복음</strong> 주일 복음을 만화로 풀어낸 가스펠툰을 토·일에 보여 줍니다</span>',
-        '<span>✦ <strong>떼제·생활성가·묵상성가</strong> 떼제 성가와 사랑받는 생활성가, 묵상 성가를 날마다 또는 주마다 한 곡씩 골라 줍니다</span>',
+        '<span>✦ <strong>생활성가·묵상성가</strong> 사랑받는 생활성가와 시기에 맞는 묵상 성가를 날마다 한 곡씩 골라 줍니다</span>',
+        '<span>✦ <strong>가톨릭 성가집</strong> 528곡을 번호·제목으로 찾아 듣고 🧾 악보보기로 악보를 봅니다</span>',
         '<span>✦ <strong>미니다큐 가톨릭발전소</strong> 시기에 맞는 가톨릭 미니 다큐멘터리 영상을 한 편씩 골라 줍니다</span>',
         '<span>✦ <strong>성경공부</strong> 구약·신약 성경과 성경과외 해주는 신부 자료를 모아 두었습니다</span>',
         '<span>✦ <strong>오늘의 성경 라틴어·히브리어</strong> 성경 속 라틴어 구절과 히브리어 낱말을 날마다 하나씩 쉽게 풀어 줍니다</span>',
@@ -3214,7 +3123,7 @@ window.WeatherFx = (function(){
     </div>
     <div class="link-grid">
 
-      <!-- 교황청 소식과 교황 회칙 (떼제 · 생활성가 카드와 같은 모양) -->
+      <!-- 교황청 소식과 교황 회칙 (생활성가 · 묵상성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="vaticanDuo">
         <div class="lc-top"><span class="lc-icon">🏛</span></div>
         <div class="lc-name">교황청 · 교황 회칙</div>
@@ -3230,7 +3139,7 @@ window.WeatherFx = (function(){
         </a>
       </div>
 
-      <!-- 성경 오늘의 한 장과 가톨릭대사전 (떼제 · 생활성가 카드와 같은 모양) -->
+      <!-- 성경 오늘의 한 장과 가톨릭대사전 (생활성가 · 묵상성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="bibleDictDuo">
         <div class="lc-top"><span class="lc-icon">✝️</span></div>
         <div class="lc-name">성경 · 가톨릭대사전</div>
@@ -3297,7 +3206,7 @@ window.WeatherFx = (function(){
       })();
       </script>
 
-      <!-- 전례력 등급과 미사 지침 (떼제 · 생활성가 카드와 같은 모양) -->
+      <!-- 전례력 등급과 미사 지침 (생활성가 · 묵상성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="liturgyDuo">
         <div class="lc-top"><span class="lc-icon">🎖️</span></div>
         <div class="lc-name">전례 · 미사</div>
@@ -3313,7 +3222,7 @@ window.WeatherFx = (function(){
         </a>
       </div>
 
-      <!-- 교회 교리서와 법전 (떼제 · 생활성가 카드와 같은 모양) -->
+      <!-- 교회 교리서와 법전 (생활성가 · 묵상성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="doctrineDuo">
         <div class="lc-top"><span class="lc-icon">📜</span></div>
         <div class="lc-name">교리서 · 교회법전</div>
@@ -3457,7 +3366,7 @@ window.WeatherFx = (function(){
       })();
       </script>
 
-      <!-- 구약성경과 신약성경 강의를 한 카드에 (떼제 · 생활성가 카드와 같은 모양) -->
+      <!-- 구약성경과 신약성경 강의를 한 카드에 (생활성가 · 묵상성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="bibleDuo">
         <div class="lc-top"><span class="lc-icon">📚</span></div>
         <div class="lc-name">구약성경 · 신약성경</div>
@@ -3473,7 +3382,7 @@ window.WeatherFx = (function(){
         </a>
       </div>
 
-      <!-- 성경과외 해주는 신부님의 통독 가이드와 채널을 한 카드에 (떼제 · 생활성가 카드와 같은 모양) -->
+      <!-- 성경과외 해주는 신부님의 통독 가이드와 채널을 한 카드에 (생활성가 · 묵상성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="studyBibleDuo">
         <div class="lc-top"><span class="lc-icon">✏️</span></div>
         <div class="lc-name">성경과외 해주는 신부</div>
@@ -3505,7 +3414,7 @@ window.WeatherFx = (function(){
       </summary>
       <div class="link-grid">
 
-      <!-- 매일미사 영상과 성경 낭독 (떼제 · 생활성가 카드와 같은 모양) -->
+      <!-- 매일미사 영상과 성경 낭독 (생활성가 · 묵상성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="massBibleAudioDuo">
         <div class="lc-top"><span class="lc-icon">🎥</span></div>
         <div class="lc-name">매일미사 · 성경듣기</div>
@@ -3521,7 +3430,7 @@ window.WeatherFx = (function(){
         </a>
       </div>
 
-      <!-- 가톨릭 방송·뉴스 유튜브 채널 (떼제 · 생활성가 카드와 같은 모양) -->
+      <!-- 가톨릭 방송·뉴스 유튜브 채널 (생활성가 · 묵상성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="mediaNewsDuo">
         <div class="lc-top"><span class="lc-icon">📺</span></div>
         <div class="lc-name">방송 · 뉴스 채널</div>
@@ -3542,7 +3451,7 @@ window.WeatherFx = (function(){
         </a>
       </div>
 
-      <!-- 성가 듣기·찾기 (떼제 · 생활성가 카드와 같은 모양) -->
+      <!-- 성가 듣기·찾기 (생활성가 · 묵상성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="hymnSearchDuo">
         <div class="lc-top"><span class="lc-icon">🎵</span></div>
         <div class="lc-name">음악 · 성가 검색</div>
@@ -3603,7 +3512,7 @@ window.WeatherFx = (function(){
       </summary>
       <div class="link-grid">
 
-      <!-- 가톨릭 신문·언론 (떼제 · 생활성가 카드와 같은 모양) -->
+      <!-- 가톨릭 신문·언론 (생활성가 · 묵상성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="pressDuo">
         <div class="lc-top"><span class="lc-icon">📰</span></div>
         <div class="lc-name">가톨릭 언론</div>
@@ -3619,7 +3528,7 @@ window.WeatherFx = (function(){
         </a>
       </div>
 
-      <!-- 교회 공식·종합 누리집 (떼제 · 생활성가 카드와 같은 모양) -->
+      <!-- 교회 공식·종합 누리집 (생활성가 · 묵상성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="churchSiteDuo">
         <div class="lc-top"><span class="lc-icon">⛪</span></div>
         <div class="lc-name">교회 누리집</div>
@@ -3640,7 +3549,7 @@ window.WeatherFx = (function(){
         </a>
       </div>
 
-      <!-- 성당·성지 찾기와 주보 (떼제 · 생활성가 카드와 같은 모양) -->
+      <!-- 성당·성지 찾기와 주보 (생활성가 · 묵상성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="placeDuo">
         <div class="lc-top"><span class="lc-icon">📍</span></div>
         <div class="lc-name">성당 · 성지 · 주보</div>
@@ -3678,7 +3587,7 @@ window.WeatherFx = (function(){
       </summary>
       <div class="link-grid">
 
-      <!-- 도서·성물 구매처 (떼제 · 생활성가 카드와 같은 모양) -->
+      <!-- 도서·성물 구매처 (생활성가 · 묵상성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="bookShopDuo">
         <div class="lc-top"><span class="lc-icon">📚</span></div>
         <div class="lc-name">가톨릭 도서 · 성물</div>
@@ -3699,7 +3608,7 @@ window.WeatherFx = (function(){
         </a>
       </div>
 
-      <!-- 소리책·영상 콘텐츠 (떼제 · 생활성가 카드와 같은 모양) -->
+      <!-- 소리책·영상 콘텐츠 (생활성가 · 묵상성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="audioBookDuo">
         <div class="lc-top"><span class="lc-icon">🎧</span></div>
         <div class="lc-name">소리책 · 신앙 콘텐츠</div>

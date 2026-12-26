@@ -53,7 +53,9 @@ main{max-width:680px;margin:0 auto;padding:18px 16px}
 .song-n{flex:none;width:40px;font-family:var(--serif);font-weight:700;font-size:16px;color:var(--marian);text-align:center}
 .song-main{flex:1;min-width:0}
 .song-t{font-size:15px;font-weight:500;word-break:keep-all}
-.sheet-quick{display:inline-block;margin-left:6px;vertical-align:1px;font-size:11.5px;font-weight:400;text-decoration:none;white-space:nowrap;border:1px solid var(--line);background:#fff;border-radius:12px;padding:1px 8px;color:var(--marian)}
+/* 악보보기 단추 — 손가락으로 누르기 쉽게 크게 (높이 34px 이상) */
+.sheet-quick{display:inline-flex;align-items:center;gap:4px;margin-top:6px;min-height:34px;box-sizing:border-box;font-size:14px;font-weight:700;text-decoration:none;white-space:nowrap;border:1.5px solid var(--marian);background:#fff;border-radius:18px;padding:5px 14px;color:var(--marian)}
+.sheet-quick:active{background:var(--marian);color:#fff}
 .song-k{font-size:11.5px;color:var(--muted);margin-top:1px}
 .fav{flex:none;width:34px;height:34px;border:none;background:none;font-size:20px;line-height:1;color:#C9CFD8;cursor:pointer;padding:0}
 .fav.on{color:var(--gold)}
@@ -64,7 +66,7 @@ main{max-width:680px;margin:0 auto;padding:18px 16px}
 .song-more{padding:0 14px 12px 66px}
 .song-more audio{width:100%;height:40px}
 .sheets{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
-.sheets a{font-size:13px;text-decoration:none;border:1px solid var(--line);background:#fff;border-radius:16px;padding:4px 12px}
+.sheets a{display:inline-flex;align-items:center;min-height:38px;box-sizing:border-box;font-size:14.5px;font-weight:700;text-decoration:none;border:1.5px solid var(--marian);background:#fff;border-radius:20px;padding:7px 16px;color:var(--marian)}
 .empty{padding:28px 16px;text-align:center;color:var(--muted);font-size:14px}
 .more-btn[hidden]{display:none}
 .more-btn{display:block;width:100%;margin-top:12px;padding:12px;border:1.5px solid var(--line);border-radius:var(--radius);background:var(--card);font-family:var(--sans);font-size:14px;color:var(--marian);cursor:pointer}
@@ -141,8 +143,8 @@ footer{max-width:680px;margin:8px auto 0;padding:0 16px;font-size:12px;color:var
     var more = document.createElement('div');
     more.className = 'song-more';
     var sheets = '';
-    if (s.jpg) sheets += '<a href="' + esc(s.jpg) + '" target="_blank" rel="noopener">🧾 악보(단성)</a>';
-    if (s.jpg_m) sheets += '<a href="' + esc(s.jpg_m) + '" target="_blank" rel="noopener">🧾 악보(혼성)</a>';
+    if (s.jpg) sheets += '<a href="' + esc(s.jpg) + '" target="_blank" rel="noopener">🧾 악보보기(단성)</a>';
+    if (s.jpg_m) sheets += '<a href="' + esc(s.jpg_m) + '" target="_blank" rel="noopener">🧾 악보보기(혼성)</a>';
     more.innerHTML = sheets ? '<div class="sheets">' + sheets + '</div>' : '';
     if (s.mp3) {
       more.insertBefore(audio, more.firstChild);
@@ -156,11 +158,12 @@ footer{max-width:680px;margin:8px auto 0;padding:0 16px;font-size:12px;color:var
 
   function rowHtml(s){
     var hasSheet = s.jpg || s.jpg_m;
-    var label = s.mp3 ? '듣기' : (hasSheet ? '악보 보기' : '');
+    var label = s.mp3 ? '듣기' : (hasSheet ? '악보보기' : '');
     return '<div class="song-row"><span class="song-n">' + s.n + '</span>'
       + '<div class="song-main"><div class="song-t">' + esc(s.t)
-      + (s.jpg ? ' <a class="sheet-quick" href="' + esc(s.jpg) + '" target="_blank" rel="noopener" aria-label="' + esc(s.t) + ' 단성 악보">🧾 악보</a>' : '')
-      + '</div><div class="song-k">' + esc(s.k) + '</div></div>'
+      + '</div><div class="song-k">' + esc(s.k) + '</div>'
+      + (s.jpg ? '<a class="sheet-quick" href="' + esc(s.jpg) + '" target="_blank" rel="noopener" aria-label="' + esc(s.t) + ' 악보보기">🧾 악보보기</a>' : '')
+      + '</div>'
       + '<button class="fav' + (favs[s.n] ? ' on' : '') + '" type="button" aria-pressed="' + !!favs[s.n] + '" aria-label="즐겨찾기">'
       + (favs[s.n] ? '★' : '☆') + '</button>'
       + '<button class="play" type="button" aria-label="' + label + '"' + (s.mp3 || hasSheet ? '' : ' disabled') + '>'

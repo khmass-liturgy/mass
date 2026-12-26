@@ -537,7 +537,7 @@
   .link-card:hover .lc-go{color:var(--navy);transform:translateX(3px);}
   .link-card .lc-name{font-family:'Noto Serif KR',serif;font-size:.92rem;font-weight:700;color:var(--navy);}
   .link-card .lc-desc{font-size:.73rem;color:var(--muted);line-height:1.4;}
-  /* 두 줄 묶음 카드(생활성가·묵상성가, 신문 대표기사·기획특집, 구약·신약, 성경과외 신부, 영상·언론·누리집·도서 묶음): 카드 안의 두 줄이 각각 링크 */
+  /* 두 줄 묶음 카드(기도·성경 듣기·성가, 신문 대표기사·기획특집, 구약·신약, 성경과외 신부, 영상·언론·누리집·도서 묶음): 카드 안의 두 줄이 각각 링크 */
   .music-duo .duo-row{display:flex;align-items:flex-start;gap:7px;text-decoration:none;color:inherit;
     margin:0 -6px;padding:5px 6px;border-radius:8px;transition:background .15s;position:relative;z-index:1;}
   .music-duo .duo-row + .duo-row{border-top:1px dashed rgba(160,110,60,.25);border-radius:0 0 8px 8px;}
@@ -2204,7 +2204,7 @@ window.WeatherFx = (function(){
     </div>
     <div class="link-grid">
 
-      <!-- 기도문·성경 소리로 듣기·가톨릭 성가집 (생활성가 · 묵상성가 카드와 같은 모양) -->
+      <!-- 기도문·성경 소리로 듣기, 그리고 성가(가톨릭 성가집·생활성가·묵상성가) — 성가 세 줄은 같은 초록 꼬리표 -->
       <div class="link-card music-duo" id="prayerBibleDuo">
         <div class="lc-top"><span class="lc-icon">🙏</span></div>
         <div class="lc-name">기도 · 성경 듣기 · 성가</div>
@@ -2223,9 +2223,19 @@ window.WeatherFx = (function(){
           <span class="lc-desc">가톨릭 성가 528곡 찾아 듣기 · 🧾 악보보기</span>
           <span class="duo-go" aria-hidden="true">→</span>
         </a>
+        <a class="duo-row" id="songCard" href="https://www.youtube.com/results?search_query=%EA%B0%80%ED%86%A8%EB%A6%AD+%EC%83%9D%ED%99%9C%EC%84%B1%EA%B0%80" target="_blank" rel="noopener">
+          <span class="duo-tag">생활성가</span>
+          <span class="lc-desc" id="songDesc">사랑받는 생활성가를 날마다 한 곡씩 골라 보여 줍니다</span>
+          <span class="duo-go" aria-hidden="true">→</span>
+        </a>
+        <a class="duo-row" id="meditationCard" href="https://youtu.be/Tpwp1OZEoZY" target="_blank" rel="noopener">
+          <span class="duo-tag">묵상성가</span>
+          <span class="lc-desc" id="meditationDesc">가톨릭 묵상 음악을 날마다 한 곡씩 골라 보여 줍니다</span>
+          <span class="duo-go" aria-hidden="true">→</span>
+        </a>
       </div>
 
-      <!-- 가톨릭신문 대표기사와 기획특집을 한 카드에 (생활성가 · 묵상성가 카드와 같은 모양) -->
+      <!-- 가톨릭신문 대표기사와 기획특집을 한 카드에 (기도 · 성경 듣기 · 성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="ctimesDuo">
         <div class="lc-top"><span class="lc-icon">📰</span></div>
         <div class="lc-name">가톨릭신문 기사</div>
@@ -2243,7 +2253,7 @@ window.WeatherFx = (function(){
         </a>
       </div>
 
-      <!-- 보면서 묵상하는 신앙 콘텐츠 — 만화 복음·신앙 한 컷 줄은 주말에만 스크립트가 보이게 한다 (생활성가 · 묵상성가 카드와 같은 모양) -->
+      <!-- 보면서 묵상하는 신앙 콘텐츠 — 만화 복음·신앙 한 컷 줄은 주말에만 스크립트가 보이게 한다 (기도 · 성경 듣기 · 성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="seeFaithDuo">
         <div class="lc-top"><span class="lc-icon">🎬</span></div>
         <div class="lc-name">영상 · 만화 · 그림</div>
@@ -2461,22 +2471,6 @@ window.WeatherFx = (function(){
           .catch(function(){ /* 못 불러오면 재생목록 링크를 그대로 둔다 */ });
       })();
       </script>
-
-      <!-- 생활성가 · 묵상성가를 한 카드에 — 줄마다 따로 누르는 링크라 카드 자체는 <div> 다 -->
-      <div class="link-card music-duo" id="musicCard">
-        <div class="lc-top"><span class="lc-icon">🎵</span></div>
-        <div class="lc-name">생활성가 · 묵상성가</div>
-        <a class="duo-row" id="songCard" href="https://www.youtube.com/results?search_query=%EA%B0%80%ED%86%A8%EB%A6%AD+%EC%83%9D%ED%99%9C%EC%84%B1%EA%B0%80" target="_blank" rel="noopener">
-          <span class="duo-tag">생활성가</span>
-          <span class="lc-desc" id="songDesc">사랑받는 생활성가를 날마다 한 곡씩 골라 보여 줍니다</span>
-          <span class="duo-go" aria-hidden="true">→</span>
-        </a>
-        <a class="duo-row" id="meditationCard" href="https://youtu.be/Tpwp1OZEoZY" target="_blank" rel="noopener">
-          <span class="duo-tag">묵상성가</span>
-          <span class="lc-desc" id="meditationDesc">가톨릭 묵상 음악을 날마다 한 곡씩 골라 보여 줍니다</span>
-          <span class="duo-go" aria-hidden="true">→</span>
-        </a>
-      </div>
 
       <!-- 설명(bibleReadDesc)은 아래 '성경' 카드 스크립트가 오늘의 장으로 채운다. -->
 
@@ -2910,7 +2904,7 @@ window.WeatherFx = (function(){
       <h2 class="group-title"><a href="https://bbs.catholic.or.kr/bbsm/bbs_list.asp?menu=4770" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;"><span class="gt-icon" aria-hidden="true">🌹</span>신부님 묵상글 모음</a></h2>
       <span class="group-sub">오늘 복음을 신부님들의 묵상으로</span>
     </div>
-    <!-- 오늘 글을 묶음 카드 한 장에 한 줄씩 (생활성가 · 묵상성가 카드와 같은 모양) -->
+    <!-- 오늘 글을 묶음 카드 한 장에 한 줄씩 (기도 · 성경 듣기 · 성가 카드와 같은 모양) -->
     <div class="link-grid muksang-grid">
       <div class="link-card music-duo muksang-duo" id="muksangCard">
         <div class="lc-top"><span class="lc-icon">🌹</span></div>
@@ -3121,7 +3115,7 @@ window.WeatherFx = (function(){
     </div>
     <div class="link-grid">
 
-      <!-- 교황청 소식과 교황 회칙 (생활성가 · 묵상성가 카드와 같은 모양) -->
+      <!-- 교황청 소식과 교황 회칙 (기도 · 성경 듣기 · 성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="vaticanDuo">
         <div class="lc-top"><span class="lc-icon">🏛</span></div>
         <div class="lc-name">교황청 · 교황 회칙</div>
@@ -3137,7 +3131,7 @@ window.WeatherFx = (function(){
         </a>
       </div>
 
-      <!-- 성경 오늘의 한 장과 가톨릭대사전 (생활성가 · 묵상성가 카드와 같은 모양) -->
+      <!-- 성경 오늘의 한 장과 가톨릭대사전 (기도 · 성경 듣기 · 성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="bibleDictDuo">
         <div class="lc-top"><span class="lc-icon">✝️</span></div>
         <div class="lc-name">성경 · 가톨릭대사전</div>
@@ -3204,7 +3198,7 @@ window.WeatherFx = (function(){
       })();
       </script>
 
-      <!-- 전례력 등급과 미사 지침 (생활성가 · 묵상성가 카드와 같은 모양) -->
+      <!-- 전례력 등급과 미사 지침 (기도 · 성경 듣기 · 성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="liturgyDuo">
         <div class="lc-top"><span class="lc-icon">🎖️</span></div>
         <div class="lc-name">전례 · 미사</div>
@@ -3220,7 +3214,7 @@ window.WeatherFx = (function(){
         </a>
       </div>
 
-      <!-- 교회 교리서와 법전 (생활성가 · 묵상성가 카드와 같은 모양) -->
+      <!-- 교회 교리서와 법전 (기도 · 성경 듣기 · 성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="doctrineDuo">
         <div class="lc-top"><span class="lc-icon">📜</span></div>
         <div class="lc-name">교리서 · 교회법전</div>
@@ -3364,7 +3358,7 @@ window.WeatherFx = (function(){
       })();
       </script>
 
-      <!-- 구약성경과 신약성경 강의를 한 카드에 (생활성가 · 묵상성가 카드와 같은 모양) -->
+      <!-- 구약성경과 신약성경 강의를 한 카드에 (기도 · 성경 듣기 · 성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="bibleDuo">
         <div class="lc-top"><span class="lc-icon">📚</span></div>
         <div class="lc-name">구약성경 · 신약성경</div>
@@ -3380,7 +3374,7 @@ window.WeatherFx = (function(){
         </a>
       </div>
 
-      <!-- 성경과외 해주는 신부님의 통독 가이드와 채널을 한 카드에 (생활성가 · 묵상성가 카드와 같은 모양) -->
+      <!-- 성경과외 해주는 신부님의 통독 가이드와 채널을 한 카드에 (기도 · 성경 듣기 · 성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="studyBibleDuo">
         <div class="lc-top"><span class="lc-icon">✏️</span></div>
         <div class="lc-name">성경과외 해주는 신부</div>
@@ -3412,7 +3406,7 @@ window.WeatherFx = (function(){
       </summary>
       <div class="link-grid">
 
-      <!-- 매일미사 영상과 성경 낭독 (생활성가 · 묵상성가 카드와 같은 모양) -->
+      <!-- 매일미사 영상과 성경 낭독 (기도 · 성경 듣기 · 성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="massBibleAudioDuo">
         <div class="lc-top"><span class="lc-icon">🎥</span></div>
         <div class="lc-name">매일미사 · 성경듣기</div>
@@ -3428,7 +3422,7 @@ window.WeatherFx = (function(){
         </a>
       </div>
 
-      <!-- 가톨릭 방송·뉴스 유튜브 채널 (생활성가 · 묵상성가 카드와 같은 모양) -->
+      <!-- 가톨릭 방송·뉴스 유튜브 채널 (기도 · 성경 듣기 · 성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="mediaNewsDuo">
         <div class="lc-top"><span class="lc-icon">📺</span></div>
         <div class="lc-name">방송 · 뉴스 채널</div>
@@ -3449,7 +3443,7 @@ window.WeatherFx = (function(){
         </a>
       </div>
 
-      <!-- 성가 듣기·찾기 (생활성가 · 묵상성가 카드와 같은 모양) -->
+      <!-- 성가 듣기·찾기 (기도 · 성경 듣기 · 성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="hymnSearchDuo">
         <div class="lc-top"><span class="lc-icon">🎵</span></div>
         <div class="lc-name">음악 · 성가 검색</div>
@@ -3510,7 +3504,7 @@ window.WeatherFx = (function(){
       </summary>
       <div class="link-grid">
 
-      <!-- 가톨릭 신문·언론 (생활성가 · 묵상성가 카드와 같은 모양) -->
+      <!-- 가톨릭 신문·언론 (기도 · 성경 듣기 · 성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="pressDuo">
         <div class="lc-top"><span class="lc-icon">📰</span></div>
         <div class="lc-name">가톨릭 언론</div>
@@ -3526,7 +3520,7 @@ window.WeatherFx = (function(){
         </a>
       </div>
 
-      <!-- 교회 공식·종합 누리집 (생활성가 · 묵상성가 카드와 같은 모양) -->
+      <!-- 교회 공식·종합 누리집 (기도 · 성경 듣기 · 성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="churchSiteDuo">
         <div class="lc-top"><span class="lc-icon">⛪</span></div>
         <div class="lc-name">교회 누리집</div>
@@ -3547,7 +3541,7 @@ window.WeatherFx = (function(){
         </a>
       </div>
 
-      <!-- 성당·성지 찾기와 주보 (생활성가 · 묵상성가 카드와 같은 모양) -->
+      <!-- 성당·성지 찾기와 주보 (기도 · 성경 듣기 · 성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="placeDuo">
         <div class="lc-top"><span class="lc-icon">📍</span></div>
         <div class="lc-name">성당 · 성지 · 주보</div>
@@ -3585,7 +3579,7 @@ window.WeatherFx = (function(){
       </summary>
       <div class="link-grid">
 
-      <!-- 도서·성물 구매처 (생활성가 · 묵상성가 카드와 같은 모양) -->
+      <!-- 도서·성물 구매처 (기도 · 성경 듣기 · 성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="bookShopDuo">
         <div class="lc-top"><span class="lc-icon">📚</span></div>
         <div class="lc-name">가톨릭 도서 · 성물</div>
@@ -3606,7 +3600,7 @@ window.WeatherFx = (function(){
         </a>
       </div>
 
-      <!-- 소리책·영상 콘텐츠 (생활성가 · 묵상성가 카드와 같은 모양) -->
+      <!-- 소리책·영상 콘텐츠 (기도 · 성경 듣기 · 성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="audioBookDuo">
         <div class="lc-top"><span class="lc-icon">🎧</span></div>
         <div class="lc-name">소리책 · 신앙 콘텐츠</div>

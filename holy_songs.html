@@ -44,6 +44,12 @@ main{max-width:680px;margin:0 auto;padding:18px 16px}
 .chip.fav-chip{color:var(--gold);border-color:var(--gold-soft)}
 .chip.fav-chip.on{background:var(--gold);border-color:var(--gold);color:#fff}
 .chip.on{background:var(--marian);border-color:var(--marian);color:#fff;font-weight:500}
+/* 곡 번호대 단추 — 한 줄에 고르게 나눠 크게 (다시 누르면 풀린다) */
+.ranges{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-top:10px}
+.range{min-height:46px;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.15;border:1.5px solid var(--marian);background:var(--card);border-radius:10px;font-family:var(--sans);font-size:15px;font-weight:700;color:var(--marian);cursor:pointer;padding:2px;white-space:nowrap}
+.range small{display:block;font-size:10.5px;font-weight:500;opacity:.85}
+.range.on{background:var(--marian);color:#fff}
+@media (max-width:380px){.ranges{gap:4px}}
 .count{font-size:12.5px;color:var(--muted);margin:8px 2px}
 
 .list{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 3px 10px rgba(30,53,87,.06)}
@@ -89,6 +95,14 @@ footer{max-width:680px;margin:8px auto 0;padding:0 16px;font-size:12px;color:var
     <input type="search" id="q" placeholder="성가 번호 또는 제목 (예: 27, 성모)" autocomplete="off">
     <span class="icon">🔍</span>
   </div>
+  <div class="ranges" id="ranges" role="group" aria-label="곡 번호대">
+    <button class="range" type="button" data-r="1">1<small>~99</small></button>
+    <button class="range" type="button" data-r="100">100<small>번대</small></button>
+    <button class="range" type="button" data-r="200">200<small>번대</small></button>
+    <button class="range" type="button" data-r="300">300<small>번대</small></button>
+    <button class="range" type="button" data-r="400">400<small>번대</small></button>
+    <button class="range" type="button" data-r="500">500<small>번대</small></button>
+  </div>
   <div class="chips" id="chips"></div>
   <div class="count" id="count">성가 목록을 불러오는 중…</div>
   <div class="list" id="list"></div>
@@ -111,7 +125,7 @@ footer{max-width:680px;margin:8px auto 0;padding:0 16px;font-size:12px;color:var
     try { localStorage.setItem(FAV_KEY, JSON.stringify(Object.keys(favs).map(Number).sort(function(a, b){ return a - b; }))); } catch (e) {}
   }
   var PAGE = 60;   // 한 번에 그리는 곡 수 (528곡을 한꺼번에 그리지 않는다)
-  var songs = [], filtered = [], shown = 0, cat = '', openEl = null;
+  var songs = [], filtered = [], shown = 0, cat = '', range = 0, openEl = null;   // range: 0 = 번호대 없음, 1 = 1~99, 100 = 100~199 …
   var listEl = document.getElementById('list');
   var countEl = document.getElementById('count');
   var moreBtn = document.getElementById('moreBtn');
@@ -203,6 +217,7 @@ footer{max-width:680px;margin:8px auto 0;padding:0 16px;font-size:12px;color:var
     filtered = songs.filter(function(s){
       if (cat === '★') { if (!favs[s.n]) return false; }
       else if (cat && s.k !== cat) return false;
+      if (range && (s.n < range || s.n >= (range === 1 ? 100 : range + 100))) return false;
       if (!q) return true;
       if (/^\d+$/.test(q)) return String(s.n).indexOf(q) === 0;
       return norm(s.t).indexOf(q) >= 0;
@@ -211,7 +226,7 @@ footer{max-width:680px;margin:8px auto 0;padding:0 16px;font-size:12px;color:var
     if (/^\d+$/.test(q)) filtered.sort(function(a, b){ return (b.n === +q) - (a.n === +q) || a.n - b.n; });
     listEl.innerHTML = '';
     shown = 0;
-    countEl.textContent = filtered.length + '곡' + (cat ? ' · ' + (cat === '★' ? '즐겨찾기' : cat) : '') + (q ? ' · "' + qEl.value.trim() + '" 검색' : '');
+    countEl.textContent = filtered.length + '곡' + (range ? ' · ' + (range === 1 ? '1~99번' : range + '번대') : '') + (cat ? ' · ' + (cat === '★' ? '즐겨찾기' : cat) : '') + (q ? ' · "' + qEl.value.trim() + '" 검색' : '');
     if (!filtered.length) { listEl.innerHTML = '<div class="empty">' + (cat === '★' && !q ? '즐겨찾기한 성가가 없습니다. 곡 옆 ☆를 눌러 추가하세요.' : '찾는 성가가 없습니다.') + '</div>'; moreBtn.hidden = true; return; }
     renderMore();
   }
@@ -238,6 +253,16 @@ footer{max-width:680px;margin:8px auto 0;padding:0 16px;font-size:12px;color:var
       apply();
     });
   }
+
+  // 곡 번호대 단추: 누르면 그 번호대만, 같은 단추를 다시 누르면 전체 번호로 돌아간다.
+  document.getElementById('ranges').addEventListener('click', function(e){
+    var b = e.target.closest('.range');
+    if (!b) return;
+    var r = +b.getAttribute('data-r');
+    range = range === r ? 0 : r;
+    Array.prototype.forEach.call(this.children, function(c){ c.classList.toggle('on', +c.getAttribute('data-r') === range); });
+    apply();
+  });
 
   moreBtn.addEventListener('click', renderMore);
   var t;

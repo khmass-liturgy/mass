@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 10:01",
+  "updated": "2026-12-26 18:40",
   "cutoff": "2026-12-25",
   "days": 2,
   "names": [
@@ -17,8 +17,18 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 6,
+  "count": 8,
   "posts": [
+    {
+      "id": "daum_catholicsb_7507",
+      "title": "전삼용 요셉 신부 / 예수, 마리아, 요셉의 성가정 축일 – 가정의 붕괴, 해법은 없는가?",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-26",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7507",
+      "mass_date": "2026-12-26",
+      "priest": "전삼용",
+      "excerpt": "전삼용 요셉 신부님 예수, 마리아, 요셉의 성가정 축일 루카 2,22-40…"
+    },
     {
       "id": "daum_catholicsb_7506",
       "title": "전삼용 요셉 신부 / 12월 26일 성 스테파노 첫 순교자 축일 - 종교인과 신앙인의 차이; 배척 아니면 포용",
@@ -48,6 +58,16 @@
       "mass_date": "2026-12-26",
       "priest": "양승국",
       "excerpt": "환회와 기쁨은 고통이나 죽음과 늘 연결되어 있습니다!"
+    },
+    {
+      "id": "2142294",
+      "title": "김건태 신부님_조욱현 신부님 묵상",
+      "author": "최원석",
+      "date": "2026-12-26",
+      "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2142294&menu=4770",
+      "mass_date": "2026-12-26",
+      "priest": "김건태",
+      "excerpt": "안녕하세요."
     },
     {
       "id": "daum_catholicsb_7505",

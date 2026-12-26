@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-26 18:55",
+  "updated": "2026-12-27 03:51",
   "channelId": "UCYqj-Z1LhisC9nAXMv-ZBWw",
   "channelUrl": "https://www.youtube.com/channel/UCYqj-Z1LhisC9nAXMv-ZBWw",
-  "videoId": "aA9fQAFrKsM",
-  "date": "2026-12-26",
-  "label": "2026년 12월 26일토요일 성 스테파노 첫 순교자 축일",
-  "title": "생활성서 듣는 #소금항아리 [2026년 12월 26일 토요일 성 스테파노 첫 순교자 축일](송승진 사도요한 신부) #매일미사#복음묵상#Gospel#Korean",
+  "videoId": "nhAYs-od3MM",
+  "date": "2026-12-27",
+  "label": "2026년 12월 27일예수, 마리아, 요셉의 성가정 축일",
+  "title": "생활성서 듣는 #소금항아리 [2026년 12월 27일 예수, 마리아, 요셉의 성가정 축일](송승진 사도요한 신부) #매일미사#복음묵상#Gospel#Korean",
   "published": "",
-  "url": "https://www.youtube.com/watch?v=aA9fQAFrKsM",
+  "url": "https://www.youtube.com/watch?v=nhAYs-od3MM",
   "count": 10,
   "videos": [
+    {
+      "videoId": "nhAYs-od3MM",
+      "date": "2026-12-27",
+      "label": "2026년 12월 27일예수, 마리아, 요셉의 성가정 축일",
+      "title": "생활성서 듣는 #소금항아리 [2026년 12월 27일 예수, 마리아, 요셉의 성가정 축일](송승진 사도요한 신부) #매일미사#복음묵상#Gospel#Korean",
+      "published": "",
+      "url": "https://www.youtube.com/watch?v=nhAYs-od3MM"
+    },
     {
       "videoId": "aA9fQAFrKsM",
       "date": "2026-12-26",
@@ -81,14 +89,6 @@
       "title": "생활성서 듣는 #소금항아리 [2026년 12월 18일](전혜진 요세피나 수녀) #매일미사#복음묵상#Gospel#Korean",
       "published": "",
       "url": "https://www.youtube.com/watch?v=1kN5BqFdX8M"
-    },
-    {
-      "videoId": "ig0fb35TI1Y",
-      "date": "2026-12-17",
-      "label": "2026년 12월 17일",
-      "title": "생활성서 듣는 #소금항아리 [2026년 12월 17일](전혜진 요세피나 수녀) #매일미사#복음묵상#Gospel#Korean",
-      "published": "",
-      "url": "https://www.youtube.com/watch?v=ig0fb35TI1Y"
     }
   ]
 }

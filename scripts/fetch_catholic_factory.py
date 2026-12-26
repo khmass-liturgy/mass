@@ -44,9 +44,12 @@ HEADERS = {
 INITIAL_DATA_RE = re.compile(r"var ytInitialData = (\{.*?\});</script>", re.S)
 
 # 제목에 적힌 시기 표시로 분류한다. 예: '[순교자 성월 묵상] ...', '[사순시기 묵상] ...'
-MARTYRS_RE = re.compile(r"순교자\s*성월")
+MARTYRS_RE = re.compile(r"순교자")
 LENT_RE = re.compile(r"사순\s*시기")
 ADVENT_RE = re.compile(r"대림\s*시기")
+# 시기 표시가 없어도 성탄·부활 이야기인 영상('[크리스마스 특집]', '고요한 밤 거룩한 밤', '부활절 풍습' 등)
+CHRISTMAS_RE = re.compile(r"크리스마스|성탄|고요한 밤")
+EASTER_RE = re.compile(r"부활")
 
 # 재생목록에는 대림 시기 영상이 2편뿐이라 대림 동안 같은 영상이 번갈아 나왔다.
 # 같은 채널(천주교 서울대교구 사목국)의 다른 대림 묵상 영상과 다른 가톨릭 채널의 짧은 대림 묵상을
@@ -247,6 +250,10 @@ def classify(title: str) -> str:
         return "lent"
     if ADVENT_RE.search(title):
         return "advent"
+    if CHRISTMAS_RE.search(title):
+        return "christmas"
+    if EASTER_RE.search(title):
+        return "easter"
     return "general"
 
 
@@ -288,10 +295,13 @@ def main() -> int:
         groups[it["group"]].append({"title": it["title"], "videoId": it["videoId"], "url": it["url"]})
     for key, extra in (("advent", EXTRA_ADVENT), ("lent", EXTRA_LENT), ("christmas", EXTRA_CHRISTMAS),
                        ("easter", EXTRA_EASTER), ("martyrs", EXTRA_MARTYRS)):
-        have = {it["videoId"] for it in groups[key]}
+        have = {it["videoId"]: it for it in groups[key]}
         for vid, title, *more in extra:
-            if vid not in have:
-                item = {"title": title, "videoId": vid, "url": f"https://www.youtube.com/watch?v={vid}"}
+            if vid in have:
+                have[vid]["title"] = title   # 재생목록 영상이면 다듬은 짧은 제목으로 보여 준다
+            else:
+                # 다른 채널 영상: 미니다큐 카드는 가톨릭발전소 영상만 보여 주므로 지금은 쓰지 않는다 (extra 표시)
+                item = {"title": title, "videoId": vid, "url": f"https://www.youtube.com/watch?v={vid}", "extra": True}
                 if more and isinstance(more[0], int) and key == "advent":
                     item["week"] = more[0]   # 대림 제몇 주에 보여 줄 영상
                 elif more and isinstance(more[0], int):

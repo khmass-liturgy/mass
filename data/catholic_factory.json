@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 03:56",
+  "updated": "2026-12-26 12:01",
   "source": "https://www.youtube.com/playlist?list=PL3MR_mHrWxazXvh82RdqRF774UdygRE0q",
   "count": 70,
   "groups": {
@@ -20,9 +20,15 @@
         "url": "https://www.youtube.com/watch?v=HdQIqx5PPsQ"
       },
       {
+        "title": "땀의 순교자 최양업 신부, 당신이 몰랐던 24가지 사실 / 미니다큐 가톨릭발전소",
+        "videoId": "rdQdz70ocY4",
+        "url": "https://www.youtube.com/watch?v=rdQdz70ocY4"
+      },
+      {
         "title": "9월은 왜 순교자 성월일까? — 교리상식 / 아씨시TV",
         "videoId": "pXSztZUJ994",
         "url": "https://www.youtube.com/watch?v=pXSztZUJ994",
+        "extra": true,
         "feast": "month",
         "off": 0
       },
@@ -30,6 +36,7 @@
         "title": "도전! 가톨릭 퀴즈 — 내일은 한국 순교자 대축일, 퀴즈 풀고 미사 드리러 가자! / cpbc",
         "videoId": "XciieTGBxag",
         "url": "https://www.youtube.com/watch?v=XciieTGBxag",
+        "extra": true,
         "feast": "martyrs",
         "off": -1
       },
@@ -37,6 +44,7 @@
         "title": "[대축일] 성 김대건 안드레아 사제와 성 정하상 바오로와 동료 순교자들 — 한국 최초의 사제 김대건 안드레아 (애니메이션) / 바오로 애니",
         "videoId": "n-X7_3CQsaU",
         "url": "https://www.youtube.com/watch?v=n-X7_3CQsaU",
+        "extra": true,
         "feast": "martyrs",
         "off": 0
       },
@@ -44,168 +52,195 @@
         "title": "오늘날의 순교의 의미 — 한국 순교자 대축일, 오늘 다시 주님께 / cpbc",
         "videoId": "V55OjKUMZbU",
         "url": "https://www.youtube.com/watch?v=V55OjKUMZbU",
+        "extra": true,
         "feast": "martyrs",
         "off": 1
       },
       {
         "title": "[순교자 성월 묵상] 무명 순교자들을 기억하시나요? (이현수 신부) / 서울대교구 사목국",
         "videoId": "Ylq2bck2cTk",
-        "url": "https://www.youtube.com/watch?v=Ylq2bck2cTk"
-      },
-      {
-        "title": "땀의 순교자 최양업 신부, 당신이 몰랐던 24가지 사실 / 미니다큐 가톨릭발전소",
-        "videoId": "rdQdz70ocY4",
-        "url": "https://www.youtube.com/watch?v=rdQdz70ocY4"
+        "url": "https://www.youtube.com/watch?v=Ylq2bck2cTk",
+        "extra": true
       },
       {
         "title": "한국의 순교 성인 — 가톨릭 영상 교리 31 / 한국천주교주교회의",
         "videoId": "eFdZJBmHt0s",
-        "url": "https://www.youtube.com/watch?v=eFdZJBmHt0s"
+        "url": "https://www.youtube.com/watch?v=eFdZJBmHt0s",
+        "extra": true
       },
       {
         "title": "한국 천주교회 — 가톨릭 영상 교리 03 / 한국천주교주교회의",
         "videoId": "QHEpu7FiaVc",
-        "url": "https://www.youtube.com/watch?v=QHEpu7FiaVc"
+        "url": "https://www.youtube.com/watch?v=QHEpu7FiaVc",
+        "extra": true
       },
       {
         "title": "박해의 칼날 앞에서도 신앙을 증거한 한국교회 103위 성인 — 신앙선조들 이야기 ① / 가톨릭신문",
         "videoId": "2gmlCAlbv80",
-        "url": "https://www.youtube.com/watch?v=2gmlCAlbv80"
+        "url": "https://www.youtube.com/watch?v=2gmlCAlbv80",
+        "extra": true
       },
       {
         "title": "수백 년의 시간을 넘어 124위 순교 복자를 기억하다 — 신앙선조들 이야기 ② / 가톨릭신문",
         "videoId": "bAVJSYrtq6E",
-        "url": "https://www.youtube.com/watch?v=bAVJSYrtq6E"
+        "url": "https://www.youtube.com/watch?v=bAVJSYrtq6E",
+        "extra": true
       },
       {
         "title": "한국 최초의 사제, 김대건 안드레아 — 신앙선조들 이야기 ③ / 가톨릭신문",
         "videoId": "2a6c9ti79D4",
-        "url": "https://www.youtube.com/watch?v=2a6c9ti79D4"
+        "url": "https://www.youtube.com/watch?v=2a6c9ti79D4",
+        "extra": true
       },
       {
         "title": "한국의 두 번째 사제, 최양업 토마스 — 신앙선조들 이야기 ④ / 가톨릭신문",
         "videoId": "MX3U37-NeLM",
-        "url": "https://www.youtube.com/watch?v=MX3U37-NeLM"
+        "url": "https://www.youtube.com/watch?v=MX3U37-NeLM",
+        "extra": true
       },
       {
         "title": "박해의 시대, 불꽃이 된 정하상 바오로 (3분 뮤지컬) / 피앗스튜디오",
         "videoId": "VqyrXA9RPuk",
-        "url": "https://www.youtube.com/watch?v=VqyrXA9RPuk"
+        "url": "https://www.youtube.com/watch?v=VqyrXA9RPuk",
+        "extra": true
       },
       {
         "title": "열세 살 순교자, 성 유대철 베드로 (애니메이션) / 바오로 애니",
         "videoId": "UgiV-gMXiWE",
-        "url": "https://www.youtube.com/watch?v=UgiV-gMXiWE"
+        "url": "https://www.youtube.com/watch?v=UgiV-gMXiWE",
+        "extra": true
       },
       {
         "title": "조선에서 가장 오래 선교한 성 다블뤼 안토니오 주교 — 피어라, 신앙의 꽃 / cpbc",
         "videoId": "bYUTQ_5ZH6c",
-        "url": "https://www.youtube.com/watch?v=bYUTQ_5ZH6c"
+        "url": "https://www.youtube.com/watch?v=bYUTQ_5ZH6c",
+        "extra": true
       },
       {
         "title": "103위 성인 가운데 가장 높은 관직에 올랐던 성 남종삼 요한 — 피어라, 신앙의 꽃 / cpbc",
         "videoId": "Dcfz04NEcDk",
-        "url": "https://www.youtube.com/watch?v=Dcfz04NEcDk"
+        "url": "https://www.youtube.com/watch?v=Dcfz04NEcDk",
+        "extra": true
       },
       {
         "title": "배교자에서 순교자로, 성 우세영 알렉시오 — 피어라, 신앙의 꽃 / cpbc",
         "videoId": "fYfXUjpsDQk",
-        "url": "https://www.youtube.com/watch?v=fYfXUjpsDQk"
+        "url": "https://www.youtube.com/watch?v=fYfXUjpsDQk",
+        "extra": true
       },
       {
         "title": "열여덟 살에 순교한 성 조윤호 요셉 — 피어라, 신앙의 꽃 / cpbc",
         "videoId": "EK0mJNPSuL8",
-        "url": "https://www.youtube.com/watch?v=EK0mJNPSuL8"
+        "url": "https://www.youtube.com/watch?v=EK0mJNPSuL8",
+        "extra": true
       },
       {
         "title": "여인의 몸으로 순교한 성녀 정정혜 엘리사벳 — 피어라, 신앙의 꽃 / cpbc",
         "videoId": "M_WU_e-w_VI",
-        "url": "https://www.youtube.com/watch?v=M_WU_e-w_VI"
+        "url": "https://www.youtube.com/watch?v=M_WU_e-w_VI",
+        "extra": true
       },
       {
         "title": "김대건 신부의 아버지, 성 김제준 이냐시오 — 피어라, 신앙의 꽃 / cpbc",
         "videoId": "va-WBFRamNM",
-        "url": "https://www.youtube.com/watch?v=va-WBFRamNM"
+        "url": "https://www.youtube.com/watch?v=va-WBFRamNM",
+        "extra": true
       },
       {
         "title": "자매 순교자, 성녀 김효임 골룸바와 성녀 김효주 아녜스 — 피어라, 신앙의 꽃 / cpbc",
         "videoId": "qPVz_5D8hIY",
-        "url": "https://www.youtube.com/watch?v=qPVz_5D8hIY"
+        "url": "https://www.youtube.com/watch?v=qPVz_5D8hIY",
+        "extra": true
       },
       {
         "title": "이 땅에 신앙의 씨앗을 뿌린 성 모방 신부와 성 샤스탕 신부 — 피어라, 신앙의 꽃 / cpbc",
         "videoId": "ny1gqCS079Q",
-        "url": "https://www.youtube.com/watch?v=ny1gqCS079Q"
+        "url": "https://www.youtube.com/watch?v=ny1gqCS079Q",
+        "extra": true
       },
       {
         "title": "목자를 구하려고 목숨 바친 양들 — 124위 순교열전 2회 / cpbc",
         "videoId": "P3yydr4CCKQ",
-        "url": "https://www.youtube.com/watch?v=P3yydr4CCKQ"
+        "url": "https://www.youtube.com/watch?v=P3yydr4CCKQ",
+        "extra": true
       },
       {
         "title": "성 김대건 안드레아, 바티칸 성 베드로 대성당에 우뚝 서다 / 가톨릭신문",
         "videoId": "9RiU0QlR5FI",
-        "url": "https://www.youtube.com/watch?v=9RiU0QlR5FI"
+        "url": "https://www.youtube.com/watch?v=9RiU0QlR5FI",
+        "extra": true
       },
       {
         "title": "김대건 신부님과 조선전도 / 가톨릭신문",
         "videoId": "mKwAmN0dcOM",
-        "url": "https://www.youtube.com/watch?v=mKwAmN0dcOM"
+        "url": "https://www.youtube.com/watch?v=mKwAmN0dcOM",
+        "extra": true
       },
       {
         "title": "유흥식 라자로 대주교에게 물었습니다 — 저에게 김대건 신부님은? / cpbc",
         "videoId": "b5lNNIlzGgo",
-        "url": "https://www.youtube.com/watch?v=b5lNNIlzGgo"
+        "url": "https://www.youtube.com/watch?v=b5lNNIlzGgo",
+        "extra": true
       },
       {
         "title": "103위 성인화, 36년 만에 완성되다 / cpbc 뉴스",
         "videoId": "3MIl3u_WRLs",
-        "url": "https://www.youtube.com/watch?v=3MIl3u_WRLs"
+        "url": "https://www.youtube.com/watch?v=3MIl3u_WRLs",
+        "extra": true
       },
       {
         "title": "한국의 성지 — 서소문 성지 / cpbc",
         "videoId": "i4A1Dnx16NU",
-        "url": "https://www.youtube.com/watch?v=i4A1Dnx16NU"
+        "url": "https://www.youtube.com/watch?v=i4A1Dnx16NU",
+        "extra": true
       },
       {
         "title": "한국의 성지 — 새남터 성지 / cpbc",
         "videoId": "W68tS2z7658",
-        "url": "https://www.youtube.com/watch?v=W68tS2z7658"
+        "url": "https://www.youtube.com/watch?v=W68tS2z7658",
+        "extra": true
       },
       {
         "title": "한국의 성지 — 절두산 성지 / cpbc",
         "videoId": "RycdNRiSprE",
-        "url": "https://www.youtube.com/watch?v=RycdNRiSprE"
+        "url": "https://www.youtube.com/watch?v=RycdNRiSprE",
+        "extra": true
       },
       {
         "title": "순교자가 누구게? 순교자들을 기억하는 날 — 말씀찐친 / 인천교구 청소년사목국",
         "videoId": "QiKBxd7TNhA",
-        "url": "https://www.youtube.com/watch?v=QiKBxd7TNhA"
+        "url": "https://www.youtube.com/watch?v=QiKBxd7TNhA",
+        "extra": true
       },
       {
         "title": "순교자 성월 기도 — 한국 순교자들을 위한 기도 / 제이슨티비",
         "videoId": "7f0It_dgniE",
-        "url": "https://www.youtube.com/watch?v=7f0It_dgniE"
+        "url": "https://www.youtube.com/watch?v=7f0It_dgniE",
+        "extra": true
       },
       {
         "title": "귀천 (순교자의 기도) — 생활성가 MV / 열일곱이다",
         "videoId": "8X3VIPS4j_I",
-        "url": "https://www.youtube.com/watch?v=8X3VIPS4j_I"
+        "url": "https://www.youtube.com/watch?v=8X3VIPS4j_I",
+        "extra": true
       },
       {
         "title": "차라리 — 정약종 아우구스티노의 순교 (순교자 성월 특송) / 야훼이레",
         "videoId": "KksAuWcMFNk",
-        "url": "https://www.youtube.com/watch?v=KksAuWcMFNk"
+        "url": "https://www.youtube.com/watch?v=KksAuWcMFNk",
+        "extra": true
       },
       {
         "title": "순교자 찬가 — 가톨릭 성가 283번 / Hymns Catholic",
         "videoId": "6f8N2jwhgpo",
-        "url": "https://www.youtube.com/watch?v=6f8N2jwhgpo"
+        "url": "https://www.youtube.com/watch?v=6f8N2jwhgpo",
+        "extra": true
       },
       {
         "title": "병인 순교자 노래 — 가톨릭 성가 289번, 대전교구 사제들 깐또레스 / 천주교대전교구",
         "videoId": "IqWEqFL2Haw",
-        "url": "https://www.youtube.com/watch?v=IqWEqFL2Haw"
+        "url": "https://www.youtube.com/watch?v=IqWEqFL2Haw",
+        "extra": true
       }
     ],
     "lent": [
@@ -217,152 +252,182 @@
       {
         "title": "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제1처. 예수님께서 사형 선고 받으심을 묵상합시다 / 서울대교구 사목국",
         "videoId": "btHyXhgtmKA",
-        "url": "https://www.youtube.com/watch?v=btHyXhgtmKA"
+        "url": "https://www.youtube.com/watch?v=btHyXhgtmKA",
+        "extra": true
       },
       {
         "title": "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제2처. 예수님께서 십자가 지심을 묵상합시다 / 서울대교구 사목국",
         "videoId": "NTdldLachFA",
-        "url": "https://www.youtube.com/watch?v=NTdldLachFA"
+        "url": "https://www.youtube.com/watch?v=NTdldLachFA",
+        "extra": true
       },
       {
         "title": "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제3처. 예수님께서 기력이 떨어져 넘어지심을 묵상합시다 / 서울대교구 사목국",
         "videoId": "CwoyhFWrL78",
-        "url": "https://www.youtube.com/watch?v=CwoyhFWrL78"
+        "url": "https://www.youtube.com/watch?v=CwoyhFWrL78",
+        "extra": true
       },
       {
         "title": "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제4처. 예수님께서 성모님을 만나심을 묵상합시다 / 서울대교구 사목국",
         "videoId": "_DlmJr9ILLU",
-        "url": "https://www.youtube.com/watch?v=_DlmJr9ILLU"
+        "url": "https://www.youtube.com/watch?v=_DlmJr9ILLU",
+        "extra": true
       },
       {
         "title": "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제5처. 시몬이 예수님을 도와 십자가 짐을 묵상합시다 / 서울대교구 사목국",
         "videoId": "sDs7dcdHR1Q",
-        "url": "https://www.youtube.com/watch?v=sDs7dcdHR1Q"
+        "url": "https://www.youtube.com/watch?v=sDs7dcdHR1Q",
+        "extra": true
       },
       {
         "title": "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제6처. 베로니카, 수건으로 예수님의 얼굴을 닦아드림을 묵상합시다 / 서울대교구 사목국",
         "videoId": "tgtMYW52stY",
-        "url": "https://www.youtube.com/watch?v=tgtMYW52stY"
+        "url": "https://www.youtube.com/watch?v=tgtMYW52stY",
+        "extra": true
       },
       {
         "title": "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제7처. 기력이 다하신 예수님께서 두 번째 넘어지심을 묵상합시다 / 서울대교구 사목국",
         "videoId": "1ZkQEFei05A",
-        "url": "https://www.youtube.com/watch?v=1ZkQEFei05A"
+        "url": "https://www.youtube.com/watch?v=1ZkQEFei05A",
+        "extra": true
       },
       {
         "title": "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제8처. 예수님께서 예루살렘 부인들을 위로하심을 묵상합시다 / 서울대교구 사목국",
         "videoId": "DrrGWKdwOpc",
-        "url": "https://www.youtube.com/watch?v=DrrGWKdwOpc"
+        "url": "https://www.youtube.com/watch?v=DrrGWKdwOpc",
+        "extra": true
       },
       {
         "title": "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제9처. 예수님께서 세 번째 넘어지심을 묵상합시다 / 서울대교구 사목국",
         "videoId": "8Su9DS_YGyU",
-        "url": "https://www.youtube.com/watch?v=8Su9DS_YGyU"
+        "url": "https://www.youtube.com/watch?v=8Su9DS_YGyU",
+        "extra": true
       },
       {
         "title": "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제10처. 예수님께서 옷 벗김 당하심을 묵상합시다 / 서울대교구 사목국",
         "videoId": "aNrX4z5lA3o",
-        "url": "https://www.youtube.com/watch?v=aNrX4z5lA3o"
+        "url": "https://www.youtube.com/watch?v=aNrX4z5lA3o",
+        "extra": true
       },
       {
         "title": "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제11처. 예수님께서 십자가에 못박히심을 묵상합시다 / 서울대교구 사목국",
         "videoId": "Z_HGGylUSVo",
-        "url": "https://www.youtube.com/watch?v=Z_HGGylUSVo"
+        "url": "https://www.youtube.com/watch?v=Z_HGGylUSVo",
+        "extra": true
       },
       {
         "title": "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제12처. 예수님께서 십자가 위에서 돌아가심을 묵상합시다 / 서울대교구 사목국",
         "videoId": "QuiRP9B-OlQ",
-        "url": "https://www.youtube.com/watch?v=QuiRP9B-OlQ"
+        "url": "https://www.youtube.com/watch?v=QuiRP9B-OlQ",
+        "extra": true
       },
       {
         "title": "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제13처. 제자들이 예수님 시신을 십자가에서 내림을 묵상합시다 / 서울대교구 사목국",
         "videoId": "RPDIWRmDljQ",
-        "url": "https://www.youtube.com/watch?v=RPDIWRmDljQ"
+        "url": "https://www.youtube.com/watch?v=RPDIWRmDljQ",
+        "extra": true
       },
       {
         "title": "[사순 묵상] 예수님과 함께 걷는 십자가의 길 — 제14처. 예수님께서 무덤에 묻히심을 묵상합시다 / 서울대교구 사목국",
         "videoId": "z1idV3rPePo",
-        "url": "https://www.youtube.com/watch?v=z1idV3rPePo"
+        "url": "https://www.youtube.com/watch?v=z1idV3rPePo",
+        "extra": true
       },
       {
         "title": "[사순시기 묵상] 칠극 1. 교만을 이기는 겸손 — 마음의 일곱 가지 병을 치유하는 방법 / 서울대교구 사목국",
         "videoId": "HOwTGl5ynoI",
-        "url": "https://www.youtube.com/watch?v=HOwTGl5ynoI"
+        "url": "https://www.youtube.com/watch?v=HOwTGl5ynoI",
+        "extra": true
       },
       {
         "title": "[사순시기 묵상] '사랑'에 관한 50가지 질문 — 코린토1서 13장 / 서울대교구 사목국",
         "videoId": "2LGYWXKRerw",
-        "url": "https://www.youtube.com/watch?v=2LGYWXKRerw"
+        "url": "https://www.youtube.com/watch?v=2LGYWXKRerw",
+        "extra": true
       },
       {
         "title": "재의 수요일 — 먼지에서 숨으로 (3분 뮤지컬) / 피앗스튜디오",
         "videoId": "5QxwTvWk94s",
-        "url": "https://www.youtube.com/watch?v=5QxwTvWk94s"
+        "url": "https://www.youtube.com/watch?v=5QxwTvWk94s",
+        "extra": true
       },
       {
         "title": "광야의 유혹, 지금 당신에게 던지는 주님의 질문 — 사순 묵상 3분 뮤지컬 / 피앗스튜디오",
         "videoId": "3X5Aty3y9oE",
-        "url": "https://www.youtube.com/watch?v=3X5Aty3y9oE"
+        "url": "https://www.youtube.com/watch?v=3X5Aty3y9oE",
+        "extra": true
       },
       {
         "title": "거룩한 변모 — 지금 당신에게 필요한 변화의 시간 (사순 묵상 3분 뮤지컬) / 피앗스튜디오",
         "videoId": "Rn2wYibxa10",
-        "url": "https://www.youtube.com/watch?v=Rn2wYibxa10"
+        "url": "https://www.youtube.com/watch?v=Rn2wYibxa10",
+        "extra": true
       },
       {
         "title": "어둠 속의 빛, 구원의 노래 — 사순 묵상 3분 뮤지컬 / 피앗스튜디오",
         "videoId": "CAJWgroCUd4",
-        "url": "https://www.youtube.com/watch?v=CAJWgroCUd4"
+        "url": "https://www.youtube.com/watch?v=CAJWgroCUd4",
+        "extra": true
       },
       {
         "title": "나는 부활이요 생명이다 — 라자로의 부활 (사순 묵상 3분 뮤지컬) / 피앗스튜디오",
         "videoId": "UBl4053s4Hk",
-        "url": "https://www.youtube.com/watch?v=UBl4053s4Hk"
+        "url": "https://www.youtube.com/watch?v=UBl4053s4Hk",
+        "extra": true
       },
       {
         "title": "'사순' 말이 좀 어렵죠? 사순의 뜻과 사순 시기의 의미 (김덕재 안드레아 신부) / cpbc",
         "videoId": "TukNAdA8EGI",
-        "url": "https://www.youtube.com/watch?v=TukNAdA8EGI"
+        "url": "https://www.youtube.com/watch?v=TukNAdA8EGI",
+        "extra": true
       },
       {
         "title": "사순 시기는 왜 40일인가요? — 가톨릭은 상식이지! / cpbc",
         "videoId": "KbAlJWnzmiM",
-        "url": "https://www.youtube.com/watch?v=KbAlJWnzmiM"
+        "url": "https://www.youtube.com/watch?v=KbAlJWnzmiM",
+        "extra": true
       },
       {
         "title": "왜 사순 시기에는 대영광송, 알렐루야를 안 하나요? — 가톨릭은 상식이지! / cpbc",
         "videoId": "qCi85USFUUg",
-        "url": "https://www.youtube.com/watch?v=qCi85USFUUg"
+        "url": "https://www.youtube.com/watch?v=qCi85USFUUg",
+        "extra": true
       },
       {
         "title": "사순 시기와 부활 대축일은 왜 매년 바뀌나요? — 가톨릭은 상식이지! / cpbc",
         "videoId": "OTyufAGXr2g",
-        "url": "https://www.youtube.com/watch?v=OTyufAGXr2g"
+        "url": "https://www.youtube.com/watch?v=OTyufAGXr2g",
+        "extra": true
       },
       {
         "title": "성주간은 어떤 시기인가요? — 가톨릭은 상식이지! / cpbc",
         "videoId": "WzvNKYxsSpY",
-        "url": "https://www.youtube.com/watch?v=WzvNKYxsSpY"
+        "url": "https://www.youtube.com/watch?v=WzvNKYxsSpY",
+        "extra": true
       },
       {
         "title": "사순 시기를 여는 재의 수요일 — 재의 의미는? / cpbc 뉴스",
         "videoId": "NuGV3QPU6nQ",
-        "url": "https://www.youtube.com/watch?v=NuGV3QPU6nQ"
+        "url": "https://www.youtube.com/watch?v=NuGV3QPU6nQ",
+        "extra": true
       },
       {
         "title": "사순 시기에는 왜 단식을 하나요? / cpbc 뉴스",
         "videoId": "DuGv1SeEfzs",
-        "url": "https://www.youtube.com/watch?v=DuGv1SeEfzs"
+        "url": "https://www.youtube.com/watch?v=DuGv1SeEfzs",
+        "extra": true
       },
       {
         "title": "사순특강 '나에게 돌아오너라' — 재의 수요일 (김재덕 베드로 신부) / 가톨릭신문",
         "videoId": "DCzrRzrRxWQ",
-        "url": "https://www.youtube.com/watch?v=DCzrRzrRxWQ"
+        "url": "https://www.youtube.com/watch?v=DCzrRzrRxWQ",
+        "extra": true
       },
       {
         "title": "사순 묵상 — 우리 마음 어떻게 비울 수 있나요? (박재찬 신부, 왜관수도원) / 가톨릭신문",
         "videoId": "wuBo3WVJUBc",
-        "url": "https://www.youtube.com/watch?v=wuBo3WVJUBc"
+        "url": "https://www.youtube.com/watch?v=wuBo3WVJUBc",
+        "extra": true
       }
     ],
     "advent": [
@@ -380,215 +445,170 @@
         "title": "[대림 제1주일 특강] 주 예수 그리스도를 입으십시오 (황인수 이냐시오 신부) / 가톨릭신문",
         "videoId": "QHIWgamqmQI",
         "url": "https://www.youtube.com/watch?v=QHIWgamqmQI",
+        "extra": true,
         "week": 1
       },
       {
         "title": "[대림 묵상 1] \"나는 나자렛의 작은 여인, 마리아입니다\" / 서울대교구 사목국",
         "videoId": "WmJ6IvBS1rg",
         "url": "https://www.youtube.com/watch?v=WmJ6IvBS1rg",
+        "extra": true,
         "week": 1
       },
       {
         "title": "[대림 제1주] 양승국 신부와 함께하는 대림 묵상 '아래로 좀 내려가 볼까요?' / 가톨릭신문",
         "videoId": "56PtPr0UoDg",
         "url": "https://www.youtube.com/watch?v=56PtPr0UoDg",
+        "extra": true,
         "week": 1
       },
       {
         "title": "대림 시기 묵상 1주차 — 집에서, 직장에서 묵상하는 나만의 성탄 / 가톨릭북",
         "videoId": "UopvDiAITsU",
         "url": "https://www.youtube.com/watch?v=UopvDiAITsU",
+        "extra": true,
         "week": 1
       },
       {
         "title": "[대림 제2주일 특강] 회개하여라, 하늘 나라가 가까이 왔다 (황인수 이냐시오 신부) / 가톨릭신문",
         "videoId": "1Y1-Mo44tcc",
         "url": "https://www.youtube.com/watch?v=1Y1-Mo44tcc",
+        "extra": true,
         "week": 2
       },
       {
         "title": "[대림 묵상 2] \"나는 의로운 사람, 요셉입니다\" / 서울대교구 사목국",
         "videoId": "FdwuNFRStf0",
         "url": "https://www.youtube.com/watch?v=FdwuNFRStf0",
+        "extra": true,
         "week": 2
       },
       {
         "title": "[대림 제2주] 양승국 신부와 함께하는 대림 묵상 '주님이 나를 더 기다리십니다' / 가톨릭신문",
         "videoId": "rkCxLZuYNxg",
         "url": "https://www.youtube.com/watch?v=rkCxLZuYNxg",
+        "extra": true,
         "week": 2
       },
       {
         "title": "대림 시기 묵상 2주차 — 집에서, 직장에서 묵상하는 나만의 성탄 / 가톨릭북",
         "videoId": "VXokTVZtgs8",
         "url": "https://www.youtube.com/watch?v=VXokTVZtgs8",
+        "extra": true,
         "week": 2
       },
       {
         "title": "[대림 제3주일 특강] 오실 분이 선생님이십니까? (황인수 이냐시오 신부) / 가톨릭신문",
         "videoId": "j5HhGKILWxY",
         "url": "https://www.youtube.com/watch?v=j5HhGKILWxY",
+        "extra": true,
         "week": 3
       },
       {
         "title": "[대림 묵상 3] \"나는 양들을 돌보는 목동입니다\" / 서울대교구 사목국",
         "videoId": "0opm8MlJnwQ",
         "url": "https://www.youtube.com/watch?v=0opm8MlJnwQ",
+        "extra": true,
         "week": 3
       },
       {
         "title": "[대림 제3주] 양승국 신부와 함께하는 대림 묵상 '이 또한 지나갑니다' / 가톨릭신문",
         "videoId": "cvxjqpBu_pg",
         "url": "https://www.youtube.com/watch?v=cvxjqpBu_pg",
+        "extra": true,
         "week": 3
       },
       {
         "title": "대림 시기 묵상 3주차 — 집에서, 직장에서 묵상하는 나만의 성탄 / 가톨릭북",
         "videoId": "ysxPfIlzAbI",
         "url": "https://www.youtube.com/watch?v=ysxPfIlzAbI",
+        "extra": true,
         "week": 3
       },
       {
         "title": "[대림 제4주일 특강] 하느님께서 우리와 함께 계시다, 임마누엘 (황인수 이냐시오 신부) / 가톨릭신문",
         "videoId": "8AwODjRX8u0",
         "url": "https://www.youtube.com/watch?v=8AwODjRX8u0",
+        "extra": true,
         "week": 4
       },
       {
         "title": "[대림 묵상 4] \"나는 메시아를 기다려온 베들레헴입니다\" / 서울대교구 사목국",
         "videoId": "v94_C_J9jsc",
         "url": "https://www.youtube.com/watch?v=v94_C_J9jsc",
+        "extra": true,
         "week": 4
       },
       {
         "title": "[대림 제4주] 양승국 신부와 함께하는 대림 묵상 '결국 깨어있는 삶입니다' / 가톨릭신문",
         "videoId": "dLXIFmWN-k8",
         "url": "https://www.youtube.com/watch?v=dLXIFmWN-k8",
+        "extra": true,
         "week": 4
       },
       {
         "title": "대림 시기 묵상 4주차 — 집에서, 직장에서 묵상하는 나만의 성탄 / 가톨릭북",
         "videoId": "I3V-rAqfNm8",
         "url": "https://www.youtube.com/watch?v=I3V-rAqfNm8",
+        "extra": true,
         "week": 4
       },
       {
         "title": "[대림 묵상] 네 번째 동방 박사 '알타반' / 서울대교구 사목국",
         "videoId": "fmP7--YlE5E",
-        "url": "https://www.youtube.com/watch?v=fmP7--YlE5E"
+        "url": "https://www.youtube.com/watch?v=fmP7--YlE5E",
+        "extra": true
       },
       {
         "title": "[대림시기 묵상] '겸손'에 관한 50가지 질문 — 메리 델 발 추기경의 '겸손의 기도' / 서울대교구 사목국",
         "videoId": "EUcCh19E9Zg",
-        "url": "https://www.youtube.com/watch?v=EUcCh19E9Zg"
+        "url": "https://www.youtube.com/watch?v=EUcCh19E9Zg",
+        "extra": true
       },
       {
         "title": "판공성사를 위한 참회기도 묵상 — 하느님을 향한 세 가지 성찰 / 서울대교구 사목국",
         "videoId": "qAbRV95Vyvs",
-        "url": "https://www.youtube.com/watch?v=qAbRV95Vyvs"
+        "url": "https://www.youtube.com/watch?v=qAbRV95Vyvs",
+        "extra": true
       },
       {
         "title": "[프란치스코의 권고와 함께하는 대림 묵상] 아무도 교만하지 말고 주님의 십자가를 자랑할 것입니다 / 작은형제회",
         "videoId": "KN0XAXQn2L0",
-        "url": "https://www.youtube.com/watch?v=KN0XAXQn2L0"
+        "url": "https://www.youtube.com/watch?v=KN0XAXQn2L0",
+        "extra": true
       },
       {
         "title": "[프란치스코의 권고와 함께하는 대림 묵상] 악습을 몰아내는 덕 / 작은형제회",
         "videoId": "UqCVi1tWjjg",
-        "url": "https://www.youtube.com/watch?v=UqCVi1tWjjg"
+        "url": "https://www.youtube.com/watch?v=UqCVi1tWjjg",
+        "extra": true
       },
       {
         "title": "[프란치스코의 권고와 함께하는 대림 묵상] 선을 잃지 않도록 감춥시다 / 작은형제회",
         "videoId": "PGLZIIkHYPg",
-        "url": "https://www.youtube.com/watch?v=PGLZIIkHYPg"
+        "url": "https://www.youtube.com/watch?v=PGLZIIkHYPg",
+        "extra": true
       },
       {
         "title": "의로운 사람, 요셉의 꿈 — 대림 시기 묵상 3분 뮤지컬 / 피앗스튜디오",
         "videoId": "nDoPMfX6Cro",
-        "url": "https://www.youtube.com/watch?v=nDoPMfX6Cro"
+        "url": "https://www.youtube.com/watch?v=nDoPMfX6Cro",
+        "extra": true
       },
       {
         "title": "마니피캇: 소녀 마리아의 노래 — 대림 시기 묵상 3분 뮤지컬 / 피앗스튜디오",
         "videoId": "dZsAyMDJA1A",
-        "url": "https://www.youtube.com/watch?v=dZsAyMDJA1A"
+        "url": "https://www.youtube.com/watch?v=dZsAyMDJA1A",
+        "extra": true
       },
       {
         "title": "대림초의 의미 — 가톨릭은 상식이지! / cpbc",
         "videoId": "XARHlDFMX1s",
-        "url": "https://www.youtube.com/watch?v=XARHlDFMX1s"
+        "url": "https://www.youtube.com/watch?v=XARHlDFMX1s",
+        "extra": true
       }
     ],
     "christmas": [
-      {
-        "title": "성탄의 의미와 유래 / cpbc 뉴스",
-        "videoId": "ND6J88-7HDY",
-        "url": "https://www.youtube.com/watch?v=ND6J88-7HDY",
-        "feast": "christmas",
-        "off": 0
-      },
-      {
-        "title": "미켈란젤로의 「성가정」 — 예수, 마리아, 요셉의 성가정 축일 / 가톨릭튜브",
-        "videoId": "e0-2Zp0WeGs",
-        "url": "https://www.youtube.com/watch?v=e0-2Zp0WeGs",
-        "feast": "holyfamily",
-        "off": 0
-      },
-      {
-        "title": "천주의 성모 마리아 대축일과 한국 교회 / cpbc 뉴스",
-        "videoId": "g7OEVsW33-k",
-        "url": "https://www.youtube.com/watch?v=g7OEVsW33-k",
-        "feast": "marymother",
-        "off": 0
-      },
-      {
-        "title": "동방박사는 누구일까요? — 교리상식 / 아씨시TV",
-        "videoId": "ODdcFjlbf74",
-        "url": "https://www.youtube.com/watch?v=ODdcFjlbf74",
-        "feast": "epiphany",
-        "off": -2
-      },
-      {
-        "title": "동방박사: The Magi — 황금, 유향, 몰약의 의미 (3분 뮤지컬) / 피앗스튜디오",
-        "videoId": "cu-aA1YWKNs",
-        "url": "https://www.youtube.com/watch?v=cu-aA1YWKNs",
-        "feast": "epiphany",
-        "off": -1
-      },
-      {
-        "title": "주님 공현 대축일의 유래와 의미 / cpbc 뉴스",
-        "videoId": "cFS_PVYvWm4",
-        "url": "https://www.youtube.com/watch?v=cFS_PVYvWm4",
-        "feast": "epiphany",
-        "off": 0
-      },
-      {
-        "title": "주님 공현 대축일 — 교리상식 / 아씨시TV",
-        "videoId": "gyybtno9-F0",
-        "url": "https://www.youtube.com/watch?v=gyybtno9-F0",
-        "feast": "epiphany",
-        "off": 1
-      },
-      {
-        "title": "죄 없으신 예수님께서 세례를 받으신 이유는? 주님 세례 축일 / 가톨릭신문",
-        "videoId": "dxfyFJXXdsc",
-        "url": "https://www.youtube.com/watch?v=dxfyFJXXdsc",
-        "feast": "baptism",
-        "off": -2
-      },
-      {
-        "title": "주님 세례 축일 — 교리상식 / 아씨시TV",
-        "videoId": "KSbQwjExMCw",
-        "url": "https://www.youtube.com/watch?v=KSbQwjExMCw",
-        "feast": "baptism",
-        "off": -1
-      },
-      {
-        "title": "주님 세례 축일과 세례성사 / cpbc 뉴스",
-        "videoId": "sdkN7Hjqajg",
-        "url": "https://www.youtube.com/watch?v=sdkN7Hjqajg",
-        "feast": "baptism",
-        "off": 0
-      },
       {
         "title": "크리스마스 구유 이야기 — 그레치오에서 시작된 성탄 구유의 유래와 참된 의미 / 미니다큐 가톨릭발전소",
         "videoId": "VdAesmrkkG0",
@@ -600,69 +620,160 @@
         "url": "https://www.youtube.com/watch?v=ddvuhrFE6Ds"
       },
       {
-        "title": "「고요한 밤 거룩한 밤」 노래의 탄생 비화 / 미니다큐 가톨릭발전소",
-        "videoId": "NCDe2Ut-bPY",
-        "url": "https://www.youtube.com/watch?v=NCDe2Ut-bPY"
-      },
-      {
         "title": "[크리스마스 특집] 오드리 헵번이 크리스마스이브에 아들에게 들려준 이야기 / 미니다큐 가톨릭발전소",
         "videoId": "-igtaORLO7w",
         "url": "https://www.youtube.com/watch?v=-igtaORLO7w"
       },
       {
+        "title": "「고요한 밤 거룩한 밤」 노래의 탄생 비화 / 미니다큐 가톨릭발전소",
+        "videoId": "NCDe2Ut-bPY",
+        "url": "https://www.youtube.com/watch?v=NCDe2Ut-bPY"
+      },
+      {
+        "title": "성탄의 의미와 유래 / cpbc 뉴스",
+        "videoId": "ND6J88-7HDY",
+        "url": "https://www.youtube.com/watch?v=ND6J88-7HDY",
+        "extra": true,
+        "feast": "christmas",
+        "off": 0
+      },
+      {
+        "title": "미켈란젤로의 「성가정」 — 예수, 마리아, 요셉의 성가정 축일 / 가톨릭튜브",
+        "videoId": "e0-2Zp0WeGs",
+        "url": "https://www.youtube.com/watch?v=e0-2Zp0WeGs",
+        "extra": true,
+        "feast": "holyfamily",
+        "off": 0
+      },
+      {
+        "title": "천주의 성모 마리아 대축일과 한국 교회 / cpbc 뉴스",
+        "videoId": "g7OEVsW33-k",
+        "url": "https://www.youtube.com/watch?v=g7OEVsW33-k",
+        "extra": true,
+        "feast": "marymother",
+        "off": 0
+      },
+      {
+        "title": "동방박사는 누구일까요? — 교리상식 / 아씨시TV",
+        "videoId": "ODdcFjlbf74",
+        "url": "https://www.youtube.com/watch?v=ODdcFjlbf74",
+        "extra": true,
+        "feast": "epiphany",
+        "off": -2
+      },
+      {
+        "title": "동방박사: The Magi — 황금, 유향, 몰약의 의미 (3분 뮤지컬) / 피앗스튜디오",
+        "videoId": "cu-aA1YWKNs",
+        "url": "https://www.youtube.com/watch?v=cu-aA1YWKNs",
+        "extra": true,
+        "feast": "epiphany",
+        "off": -1
+      },
+      {
+        "title": "주님 공현 대축일의 유래와 의미 / cpbc 뉴스",
+        "videoId": "cFS_PVYvWm4",
+        "url": "https://www.youtube.com/watch?v=cFS_PVYvWm4",
+        "extra": true,
+        "feast": "epiphany",
+        "off": 0
+      },
+      {
+        "title": "주님 공현 대축일 — 교리상식 / 아씨시TV",
+        "videoId": "gyybtno9-F0",
+        "url": "https://www.youtube.com/watch?v=gyybtno9-F0",
+        "extra": true,
+        "feast": "epiphany",
+        "off": 1
+      },
+      {
+        "title": "죄 없으신 예수님께서 세례를 받으신 이유는? 주님 세례 축일 / 가톨릭신문",
+        "videoId": "dxfyFJXXdsc",
+        "url": "https://www.youtube.com/watch?v=dxfyFJXXdsc",
+        "extra": true,
+        "feast": "baptism",
+        "off": -2
+      },
+      {
+        "title": "주님 세례 축일 — 교리상식 / 아씨시TV",
+        "videoId": "KSbQwjExMCw",
+        "url": "https://www.youtube.com/watch?v=KSbQwjExMCw",
+        "extra": true,
+        "feast": "baptism",
+        "off": -1
+      },
+      {
+        "title": "주님 세례 축일과 세례성사 / cpbc 뉴스",
+        "videoId": "sdkN7Hjqajg",
+        "url": "https://www.youtube.com/watch?v=sdkN7Hjqajg",
+        "extra": true,
+        "feast": "baptism",
+        "off": 0
+      },
+      {
         "title": "예수 성탄 대축일 — 교리상식 / 아씨시TV",
         "videoId": "Z3j-M1UVN3g",
-        "url": "https://www.youtube.com/watch?v=Z3j-M1UVN3g"
+        "url": "https://www.youtube.com/watch?v=Z3j-M1UVN3g",
+        "extra": true
       },
       {
         "title": "성탄 시기 전례 — 교리상식 / 아씨시TV",
         "videoId": "NUd1rOtzkg4",
-        "url": "https://www.youtube.com/watch?v=NUd1rOtzkg4"
+        "url": "https://www.youtube.com/watch?v=NUd1rOtzkg4",
+        "extra": true
       },
       {
         "title": "성탄 시기 전례 안내 / 가톨릭신문",
         "videoId": "YPQfSZIO44M",
-        "url": "https://www.youtube.com/watch?v=YPQfSZIO44M"
+        "url": "https://www.youtube.com/watch?v=YPQfSZIO44M",
+        "extra": true
       },
       {
         "title": "성탄 시기에 관한 A to Z 궁금증 / cpbc 뉴스",
         "videoId": "5WwqM2jCw-o",
-        "url": "https://www.youtube.com/watch?v=5WwqM2jCw-o"
+        "url": "https://www.youtube.com/watch?v=5WwqM2jCw-o",
+        "extra": true
       },
       {
         "title": "성탄 구유는 왜 만드는 건가요? — 가톨릭은 상식이지! / cpbc",
         "videoId": "NNgWsHE9TZ8",
-        "url": "https://www.youtube.com/watch?v=NNgWsHE9TZ8"
+        "url": "https://www.youtube.com/watch?v=NNgWsHE9TZ8",
+        "extra": true
       },
       {
         "title": "'놀라운 표징' — 성탄 구유 안에 담긴 진짜 메시지 / cpbc 뉴스",
         "videoId": "RWNZ6CYr0jk",
-        "url": "https://www.youtube.com/watch?v=RWNZ6CYr0jk"
+        "url": "https://www.youtube.com/watch?v=RWNZ6CYr0jk",
+        "extra": true
       },
       {
         "title": "[프란치스칸 ABC] 성탄 구유 이야기 / 작은형제회",
         "videoId": "3SZsg1T5Nqo",
-        "url": "https://www.youtube.com/watch?v=3SZsg1T5Nqo"
+        "url": "https://www.youtube.com/watch?v=3SZsg1T5Nqo",
+        "extra": true
       },
       {
         "title": "이미 오신 예수님을 왜 또 기다릴까? 성탄의 기념과 재림의 희망 — 가톨릭은 상식이지! / cpbc",
         "videoId": "qiM5jLksrmQ",
-        "url": "https://www.youtube.com/watch?v=qiM5jLksrmQ"
+        "url": "https://www.youtube.com/watch?v=qiM5jLksrmQ",
+        "extra": true
       },
       {
         "title": "부활과 성탄 때만 팔일 축제를 지내는 이유 — 가톨릭은 상식이지! / cpbc",
         "videoId": "c9eD9mtna3k",
-        "url": "https://www.youtube.com/watch?v=c9eD9mtna3k"
+        "url": "https://www.youtube.com/watch?v=c9eD9mtna3k",
+        "extra": true
       },
       {
         "title": "성탄절과 의무 축일의 의미 / cpbc 뉴스",
         "videoId": "sf-_G9Cv6Fc",
-        "url": "https://www.youtube.com/watch?v=sf-_G9Cv6Fc"
+        "url": "https://www.youtube.com/watch?v=sf-_G9Cv6Fc",
+        "extra": true
       },
       {
         "title": "[주님 성탄 대축일] 함께 오신 날 — 아기 예수님 생일 축하해요! (2분 노래) / 피앗스튜디오",
         "videoId": "RrLW5-8wwkU",
-        "url": "https://www.youtube.com/watch?v=RrLW5-8wwkU"
+        "url": "https://www.youtube.com/watch?v=RrLW5-8wwkU",
+        "extra": true
       }
     ],
     "easter": [
@@ -679,123 +790,145 @@
       {
         "title": "부활의 첫 증인 — 사도들의 사도, 성녀 마리아 막달레나 / 미니다큐 가톨릭발전소",
         "videoId": "dsJbzr1Hdyc",
-        "url": "https://www.youtube.com/watch?v=dsJbzr1Hdyc"
+        "url": "https://www.youtube.com/watch?v=dsJbzr1Hdyc",
+        "extra": true
       },
       {
         "title": "예수 부활하셨도다 (Christus Resurrexit!) — 부활 3분 뮤지컬 / 피앗스튜디오",
         "videoId": "MyYLF69BR58",
-        "url": "https://www.youtube.com/watch?v=MyYLF69BR58"
+        "url": "https://www.youtube.com/watch?v=MyYLF69BR58",
+        "extra": true
       },
       {
         "title": "함께 걸어가자 (엠마오 가는 길) — 3분 뮤지컬 / 피앗스튜디오",
         "videoId": "xEgqJCFE0pM",
-        "url": "https://www.youtube.com/watch?v=xEgqJCFE0pM"
+        "url": "https://www.youtube.com/watch?v=xEgqJCFE0pM",
+        "extra": true
       },
       {
         "title": "부활 시기는 며칠 동안 이어지나요? — 가톨릭은 상식이지! / cpbc",
         "videoId": "WG8mqJeQC6c",
-        "url": "https://www.youtube.com/watch?v=WG8mqJeQC6c"
+        "url": "https://www.youtube.com/watch?v=WG8mqJeQC6c",
+        "extra": true
       },
       {
         "title": "부활과 성탄 때만 팔일 축제를 지내는 이유 — 가톨릭은 상식이지! / cpbc",
         "videoId": "c9eD9mtna3k",
         "url": "https://www.youtube.com/watch?v=c9eD9mtna3k",
+        "extra": true,
         "day": 3
       },
       {
         "title": "부활 시기에 제1독서로 신약성경을 읽는 이유 — 가톨릭은 상식이지! / cpbc",
         "videoId": "0wXTSDOhnqA",
-        "url": "https://www.youtube.com/watch?v=0wXTSDOhnqA"
+        "url": "https://www.youtube.com/watch?v=0wXTSDOhnqA",
+        "extra": true
       },
       {
         "title": "예수님의 아마포는 왜 부활의 상징이 되었나요? — 가톨릭은 상식이지! / cpbc",
         "videoId": "UFgGjf_V3hY",
-        "url": "https://www.youtube.com/watch?v=UFgGjf_V3hY"
+        "url": "https://www.youtube.com/watch?v=UFgGjf_V3hY",
+        "extra": true
       },
       {
         "title": "성령 강림 대축일은 어떤 날인가요? — 가톨릭은 상식이지! / cpbc",
         "videoId": "5Nv__TXK9UA",
         "url": "https://www.youtube.com/watch?v=5Nv__TXK9UA",
+        "extra": true,
         "day": 48
       },
       {
         "title": "빛의 예식? 부활초 축복? 부활 성야를 쉽게 알려 드립니다 (김덕재 안드레아 신부) / cpbc",
         "videoId": "7QJk2vKS0j0",
         "url": "https://www.youtube.com/watch?v=7QJk2vKS0j0",
+        "extra": true,
         "day": 1
       },
       {
         "title": "부활 시기 우리의 영성 — 오늘 다시 주님께 / cpbc",
         "videoId": "bOF3mVwsTZI",
-        "url": "https://www.youtube.com/watch?v=bOF3mVwsTZI"
+        "url": "https://www.youtube.com/watch?v=bOF3mVwsTZI",
+        "extra": true
       },
       {
         "title": "주님이 함께하신다는 의미는? 주님 승천 대축일 — 오늘 다시 주님께 / cpbc",
         "videoId": "aOByPSa9HJw",
         "url": "https://www.youtube.com/watch?v=aOByPSa9HJw",
+        "extra": true,
         "day": 42
       },
       {
         "title": "하느님의 성령과 사랑 그리고 은총 — 성령 강림 대축일, 오늘 다시 주님께 / cpbc",
         "videoId": "q4tknZLl554",
         "url": "https://www.youtube.com/watch?v=q4tknZLl554",
+        "extra": true,
         "day": 49
       },
       {
         "title": "기쁨의 축제 '부활 시기' 전례 — 제대로 알고 즐기기 / cpbc 뉴스",
         "videoId": "MHcKbxYqQLk",
-        "url": "https://www.youtube.com/watch?v=MHcKbxYqQLk"
+        "url": "https://www.youtube.com/watch?v=MHcKbxYqQLk",
+        "extra": true
       },
       {
         "title": "부활의 상징물에 담긴 의미는? / cpbc 뉴스",
         "videoId": "I9Rwd8kuabo",
-        "url": "https://www.youtube.com/watch?v=I9Rwd8kuabo"
+        "url": "https://www.youtube.com/watch?v=I9Rwd8kuabo",
+        "extra": true
       },
       {
         "title": "'하느님의 자비 주일'의 의미는? / cpbc 뉴스",
         "videoId": "jD7GC7_N1ZE",
         "url": "https://www.youtube.com/watch?v=jD7GC7_N1ZE",
+        "extra": true,
         "day": 6
       },
       {
         "title": "주님 승천 대축일과 성령 강림 대축일은 어떤 축일인가요? / cpbc 뉴스",
         "videoId": "APz8fZeAv6E",
         "url": "https://www.youtube.com/watch?v=APz8fZeAv6E",
+        "extra": true,
         "day": 41
       },
       {
         "title": "부활 시기 묵상 — 기억: 예수님께서 해 주신 말씀 (명형진 신부) / 가톨릭신문",
         "videoId": "SujfZdAq8AU",
-        "url": "https://www.youtube.com/watch?v=SujfZdAq8AU"
+        "url": "https://www.youtube.com/watch?v=SujfZdAq8AU",
+        "extra": true
       },
       {
         "title": "주님 부활 대축일 — 우리는 왜 신앙생활을 하는가 (신은근 바오로 신부) / 가톨릭신문",
         "videoId": "fyCMZypDk-U",
         "url": "https://www.youtube.com/watch?v=fyCMZypDk-U",
+        "extra": true,
         "day": 0
       },
       {
         "title": "부활 제2주일 — 저의 주님, 저의 하느님! 토마스 사도와 하느님의 자비 (신은근 바오로 신부) / 가톨릭신문",
         "videoId": "hficsJ0udZs",
         "url": "https://www.youtube.com/watch?v=hficsJ0udZs",
+        "extra": true,
         "day": 7
       },
       {
         "title": "부활 제4주일 — 양들은 그를 따른다 (신은근 바오로 신부) / 가톨릭신문",
         "videoId": "7UmrUlqQzCM",
         "url": "https://www.youtube.com/watch?v=7UmrUlqQzCM",
+        "extra": true,
         "day": 21
       },
       {
         "title": "성령 강림 대축일 — 성령칠은의 의미 / 가톨릭신문",
         "videoId": "DXEPRq-ZiZU",
         "url": "https://www.youtube.com/watch?v=DXEPRq-ZiZU",
+        "extra": true,
         "day": 47
       },
       {
         "title": "부활 시기와 부활의 표징 — 교리상식 / 아씨시TV",
         "videoId": "F74MCeELXac",
-        "url": "https://www.youtube.com/watch?v=F74MCeELXac"
+        "url": "https://www.youtube.com/watch?v=F74MCeELXac",
+        "extra": true
       }
     ],
     "general": [
@@ -838,11 +971,6 @@
         "title": "세상에서 가장 아름다운 복음 찬가 / 마리아의 노래 \"마니피캇(Magnificat)\" / 성모의 노래 / 그레고리안 성가 (Eng Sub) / 미니다큐 가톨릭발전소",
         "videoId": "zs_94p130Vo",
         "url": "https://www.youtube.com/watch?v=zs_94p130Vo"
-      },
-      {
-        "title": "주님 부활 대축일 날짜 계산법 / 부활절 날짜에 담긴 뒷 이야기 / 율리우스력 / 그레고리력 (Eng Sub) / 미니다큐 가톨릭발전소",
-        "videoId": "qiaGFMVDhCE",
-        "url": "https://www.youtube.com/watch?v=qiaGFMVDhCE"
       },
       {
         "title": "희년을 잘 살기 위한 7가지 키워드 / 전대사만 기억하는 당신에게 (Eng Sub) / 미니다큐 가톨릭발전소",
@@ -895,11 +1023,6 @@
         "url": "https://www.youtube.com/watch?v=UAJDFPEcH90"
       },
       {
-        "title": "크리스마스 구유 이야기 (feat. 프란치스코 성인, 명동대성당) / 이탈리아 그레치오에서 시작된 성탄 구유의 유래와 참된 의미 (Eng Sub)🌈미니다큐 가톨릭발전소",
-        "videoId": "VdAesmrkkG0",
-        "url": "https://www.youtube.com/watch?v=VdAesmrkkG0"
-      },
-      {
         "title": "\"매듭을 푸시는 성모님\", 프란치스코 교황이 가장 사랑하는 성화, 답답하고 풀기 힘든 문제가 있다면 이 그림을 보며 기도해 보세요! (Eng Sub)🌈미니다큐 가톨릭발전소",
         "videoId": "gKkiq_0l5TU",
         "url": "https://www.youtube.com/watch?v=gKkiq_0l5TU"
@@ -925,19 +1048,9 @@
         "url": "https://www.youtube.com/watch?v=OHQg9mDbU_k"
       },
       {
-        "title": "[주님 부활 대축일 특집] 알아두면 쓸데없는 \"세계의 부활절 풍습\" (Eng Sub)🌈미니다큐 가톨릭발전소",
-        "videoId": "W5pyaQmWQO4",
-        "url": "https://www.youtube.com/watch?v=W5pyaQmWQO4"
-      },
-      {
         "title": "렙톤? 탈렌트? 데나리온? 세켈? 드라크마? 알쏭달쏭 성경 속 화폐 단위 (Eng Sub)🌈미니다큐 가톨릭발전소",
         "videoId": "_RbpZUnRpjM",
         "url": "https://www.youtube.com/watch?v=_RbpZUnRpjM"
-      },
-      {
-        "title": "[크리스마스 특집] 헨델의 \"메시아\" 숨은 이야기 (Eng Sub)🌈미니다큐 가톨릭발전소",
-        "videoId": "ddvuhrFE6Ds",
-        "url": "https://www.youtube.com/watch?v=ddvuhrFE6Ds"
       },
       {
         "title": "착한 목자의 상징 \"팔리움(Pallium)\" (Eng Sub)🌈미니다큐 가톨릭발전소",
@@ -970,11 +1083,6 @@
         "url": "https://www.youtube.com/watch?v=y4LAfzlqtEc"
       },
       {
-        "title": "[크리스마스 특집] 오드리 헵번이 크리스마스이브에 사랑하는 아들에게 들려준 이야기 \"세월이 일러주는 아름다움의 비결\" (Eng Sub)🌈미니다큐 가톨릭발전소",
-        "videoId": "-igtaORLO7w",
-        "url": "https://www.youtube.com/watch?v=-igtaORLO7w"
-      },
-      {
         "title": "당신의 묵주기도는 안녕하십니까? (Eng Sub)🌈미니다큐 가톨릭발전소",
         "videoId": "Pjx85YY5wBg",
         "url": "https://www.youtube.com/watch?v=Pjx85YY5wBg"
@@ -983,11 +1091,6 @@
         "title": "프란치스코 성인의 \"태양의 찬가\" 숨은 이야기, 아름다운 노래에 담긴 진짜 의미는? (Eng Sub)🌈미니다큐 가톨릭발전소",
         "videoId": "oN5ahz-WudY",
         "url": "https://www.youtube.com/watch?v=oN5ahz-WudY"
-      },
-      {
-        "title": "땀의 순교자 최양업 신부, 당신이 몰랐던 24가지 사실 (Eng Sub)🌈미니다큐 가톨릭발전소",
-        "videoId": "rdQdz70ocY4",
-        "url": "https://www.youtube.com/watch?v=rdQdz70ocY4"
       },
       {
         "title": "보기만 해도 면역력 상승? 마더 데레사 효과(The Mother Teresa Effect), 봉사는 그리스도인의 백신입니다 (Eng Sub)🌈미니다큐 가톨릭발전소",
@@ -1023,11 +1126,6 @@
         "title": "존 하워드 페인의 \"즐거운 나의 집(Home, Sweet Home)\" 비하인드 스토리, 가정의 소중함을 일깨우는 감동 실화 (Eng Sub)🌈미니다큐 가톨릭발전소",
         "videoId": "Al-d9aHix6U",
         "url": "https://www.youtube.com/watch?v=Al-d9aHix6U"
-      },
-      {
-        "title": "\"고요한 밤 거룩한 밤\" 노래의 탄생 비화! 가장 사랑받는 크리스마스 캐럴의 비하인드 스토리 (Eng Sub)🌈미니다큐 가톨릭발전소",
-        "videoId": "NCDe2Ut-bPY",
-        "url": "https://www.youtube.com/watch?v=NCDe2Ut-bPY"
       },
       {
         "title": "[성지순례 브이로그] 양주순교성지에 꽃핀 사제서품 동기 신부님들의 따뜻한 우정! (이영제 신부, 최용진 신부, 은성제 신부, 최민호 신부) (Eng Sub)🌈미니다큐 가톨릭발전소",

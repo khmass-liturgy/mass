@@ -240,7 +240,13 @@ footer{max-width:680px;margin:8px auto 0;padding:0 16px;font-size:12px;color:var
   function buildChips(){
     var counts = {};
     songs.forEach(function(s){ if (s.k) counts[s.k] = (counts[s.k] || 0) + 1; });
-    var cats = Object.keys(counts).sort(function(a, b){ return counts[b] - counts[a]; });
+    // 분류 단추는 전례 시기 순서(대림→성탄→사순→부활→성령→연중), 그 뒤에 신심·전례 분류를 둔다.
+    // 축가·참회·미사곡은 단추에서 뺀다 (곡은 '전체'와 검색에서 그대로 찾을 수 있다).
+    var ORDER = ['대림', '성탄', '사순', '부활', '성령', '연중', '성체', '성심', '성모', '성인', '봉헌', '위령'];
+    var HIDE = ['축가', '참회', '미사곡'];
+    var cats = ORDER.filter(function(k){ return counts[k]; }).concat(Object.keys(counts).filter(function(k){
+      return ORDER.indexOf(k) < 0 && HIDE.indexOf(k) < 0;   // 새로 생긴 분류는 맨 뒤에
+    }));
     chipsEl.innerHTML = ['<button class="chip on" type="button" data-k="">전체</button>',
       '<button class="chip fav-chip" type="button" data-k="★" id="favChip"></button>'].concat(cats.map(function(k){
       return '<button class="chip" type="button" data-k="' + esc(k) + '">' + esc(k) + '</button>';

@@ -556,6 +556,8 @@
   /* 카드 제목은 한 줄 — 넘치면 '…' (폰에서는 글자를 조금 줄인다) */
   .link-card .lc-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
   @media (max-width:600px){ .link-card .lc-name{font-size:.86rem;letter-spacing:-.02em;} }
+  /* 오늘의 실천은 끝까지 읽어야 하므로 줄이지 않는다 */
+  .music-duo #laudatoAct{-webkit-line-clamp:unset;line-clamp:unset;}
   /* 카드 설명은 최대 두 줄 — 넘치면 '…'로 줄여 카드 높이를 고르게 한다 */
   .link-card .lc-desc{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;}
   /* 폰(두 칸 배치)에서는 묶음 카드 꼬리표를 설명 위로 올려 설명이 카드 너비를 다 쓰게 한다 */
@@ -2228,13 +2230,18 @@ window.WeatherFx = (function(){
         </a>
       </div>
 
-      <!-- 찬미받으소서 — 날마다 바뀌는 생태 주제와 그 주제의 영상 (아래 '찬미받으소서' 스크립트가 채운다) -->
+      <!-- 찬미받으소서 — 날마다 바뀌는 생태 주제와 오늘의 실천, 그 주제의 영상 (아래 '찬미받으소서' 스크립트가 채운다) -->
       <div class="link-card music-duo" id="laudatoCard">
         <div class="lc-top"><span class="lc-icon">🌿</span></div>
         <div class="lc-name">찬미받으소서</div>
         <a class="duo-row" href="laudato_si.html">
           <span class="duo-tag">오늘의 주제</span>
           <span class="lc-desc" id="laudatoDesc">공동의 집 지구를 돌보는 교황 회칙 요약</span>
+          <span class="duo-go" aria-hidden="true">→</span>
+        </a>
+        <a class="duo-row" href="laudato_si.html">
+          <span class="duo-tag">오늘의 실천</span>
+          <span class="lc-desc" id="laudatoAct">공동의 집을 돌보는 작은 실천 하나</span>
           <span class="duo-go" aria-hidden="true">→</span>
         </a>
         <a class="duo-row" id="laudatoVideo" href="laudato_si.html">
@@ -3259,15 +3266,17 @@ window.WeatherFx = (function(){
       })();
       </script>
 
+      <script src="laudato-topics.js"></script>
       <script>
-      // 찬미받으소서 — 22가지 주제를 하루에 하나씩(laudato_si.html, scripts/fetch_laudato_si.py 와 같은 순서) 보여 준다.
+      // 찬미받으소서 — 22가지 주제를 하루에 하나씩, 오늘의 실천과 함께 보여 준다 (목록은 laudato-topics.js).
       (function(){
         var desc = document.getElementById('laudatoDesc');
-        if (!desc) return;
-        var T = ['🌡️ 지구온난화와 기후위기','🧊 녹아내리는 빙하','♻️ 쓰레기 줄이기','🛒 소비 절제','🕊️ 탐욕에서의 자유','🏡 우리 공동의 집, 지구 살리기','🌫️ 탄소 배출 줄이기','🥤 일회용품 줄이기','🌳 자연 보호와 창조 질서 보전','🐝 모든 생명은 소중합니다','🤝 가난한 이를 돌보는 형제애','🔗 서로를 필요로 하는 우리','✨ 삼위일체와 피조물의 관계','🌅 창조주 하느님을 찬미함','☀️ 아시시의 성 프란치스코','💐 모든 피조물의 모후와 성 요셉','💧 물은 생명입니다','🙏 생태적 회개','🍚 음식 낭비 줄이기','🧳 기후 난민과 이웃','👶 미래 세대를 위한 정의','🍞 주일의 쉼과 감사의 식탁'];
+        if (!desc || !window.LAUDATO_TOPICS) return;
+        var T = window.LAUDATO_TOPICS;
         var p = new Date().toLocaleDateString('sv-SE', { timeZone: 'Asia/Seoul' }).split('-');
         var i = Math.floor(Date.UTC(+p[0], +p[1] - 1, +p[2]) / 86400000) % T.length;
-        desc.textContent = T[i] + ' · 회칙 요약';
+        desc.textContent = T[i].ic + ' ' + T[i].t.replace(/ — .*/, '') + ' · 회칙 요약';
+        document.getElementById('laudatoAct').textContent = T[i].a;
         // 영상 줄: 받아 둔 영상이 오늘 주제의 것일 때만 바로 연결하고, 아니면 찬미받으소서 페이지로 가는 기본 링크를 둔다.
         fetch('data/laudato_si.json', {cache:'no-store'})
           .then(function(r){ return r.json(); })

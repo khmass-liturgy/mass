@@ -1,44 +1,44 @@
 {
-  "updated": "2026-12-26 05:32",
-  "date": "2026-12-26",
-  "topicIndex": 1,
-  "topic": "녹아내리는 빙하",
-  "query": "빙하 기후위기 가톨릭 생태",
+  "updated": "2026-12-27 04:24",
+  "date": "2026-12-27",
+  "topicIndex": 2,
+  "topic": "쓰레기 줄이기",
+  "query": "쓰레기 줄이기 가톨릭 생태 실천",
   "video": {
-    "videoId": "-xfeJLSblwU",
-    "title": "환경문제! 남의 일이 아닙니다 | 북극곰! 어디로 가야하나? | 바오로딸출판사 | 황창연 베네딕토 신부 | 김선경마리로사수녀 | 오늘 다시 주님께 [오늘, 따뜻한 책 한 권]",
-    "channel": "cpbcTV가톨릭콘텐츠의모든것",
-    "duration": 790,
-    "published": "5년 전"
+    "videoId": "29Z69qKldW4",
+    "title": "[환경의 날] 박현동 아빠스 \"지구의 운명을 바꿉시다\"",
+    "channel": "cpbc 뉴스",
+    "duration": 124,
+    "published": "4년 전"
   },
   "more": [
     {
-      "videoId": "R7vyIjuS4QY",
-      "title": "고장난 냉장고가 돼버린 위기의 북극권, 이미 시작된 인류 멸망 시나리오?!  #highlight #벌거벗은세계사 EP.75",
-      "channel": "tvN Joy",
-      "duration": 1245,
-      "published": "4년 전"
+      "videoId": "nR6_xVY16vY",
+      "title": "「찬미받으소서」 주간, 온실가스 줄이려면?",
+      "channel": "cpbc 뉴스",
+      "duration": 160,
+      "published": "6년 전"
     },
     {
-      "videoId": "MlF8IgjGIJg",
-      "title": "날씨 왜 이래? 온난화가 몰고 온 최악 위기, 전 세계 '초비상'..살아남을 수 있을까? [Science PD Pick] / YTN 사이언스",
-      "channel": "YTN 사이언스",
-      "duration": 974,
-      "published": "4개월 전"
+      "videoId": "ENQAe50l1ro",
+      "title": "뿔나팔35호 3면 찬미받으소서   6장 생태 교육과 영성",
+      "channel": "천주교의정부교구정의평화위원회",
+      "duration": 279,
+      "published": "5년 전"
     },
     {
-      "videoId": "L--gW6NljOk",
-      "title": "[신간소개] 찜통지구(HOTHOUSE EARTH)는 당신이 적응해야 할 미래!",
-      "channel": "홍기빈 클럽",
-      "duration": 1808,
-      "published": "4년 전"
+      "videoId": "6QARyNQNGVg",
+      "title": "[교육영상]찬미받으소서 2 스마트폰 사용 줄이기",
+      "channel": "CBCK 한국천주교주교회의",
+      "duration": 181,
+      "published": "9년 전"
     },
     {
-      "videoId": "noyWL_wm6iE",
-      "title": "[#어쩌다어른] 기후 변화가 불러오는 생태계 파괴💥 한반도 침수를 막기 위해 우리가 할 수 있는 것은⁉️",
-      "channel": "tvN D ENT",
-      "duration": 1176,
-      "published": "5개월 전"
+      "videoId": "rKfe1CjI9kU",
+      "title": "「찬미받으소서」 후속 문서 나온다",
+      "channel": "cpbc 뉴스",
+      "duration": 131,
+      "published": "3년 전"
     }
   ],
   "topics": [
@@ -213,29 +213,15 @@
       ]
     },
     "쓰레기 줄이기": {
-      "date": "2026-12-05",
+      "date": "2026-12-27",
       "video": {
-        "videoId": "lNbJcBxF6IM",
-        "title": "찬미받으소서 교리 영상 _ 네 번째",
-        "channel": "천주교 춘천교구",
-        "duration": 515,
+        "videoId": "29Z69qKldW4",
+        "title": "[환경의 날] 박현동 아빠스 \"지구의 운명을 바꿉시다\"",
+        "channel": "cpbc 뉴스",
+        "duration": 124,
         "published": "4년 전"
       },
       "more": [
-        {
-          "videoId": "29Z69qKldW4",
-          "title": "[환경의 날] 박현동 아빠스 \"지구의 운명을 바꿉시다\"",
-          "channel": "cpbc 뉴스",
-          "duration": 124,
-          "published": "4년 전"
-        },
-        {
-          "videoId": "KQjwl9WhNOk",
-          "title": "[교육영상]찬미받으소서 12 기후악당에서 기후천사로",
-          "channel": "CBCK 한국천주교주교회의",
-          "duration": 181,
-          "published": "9년 전"
-        },
         {
           "videoId": "nR6_xVY16vY",
           "title": "「찬미받으소서」 주간, 온실가스 줄이려면?",
@@ -248,7 +234,21 @@
           "title": "뿔나팔35호 3면 찬미받으소서   6장 생태 교육과 영성",
           "channel": "천주교의정부교구정의평화위원회",
           "duration": 279,
-          "published": "4년 전"
+          "published": "5년 전"
+        },
+        {
+          "videoId": "6QARyNQNGVg",
+          "title": "[교육영상]찬미받으소서 2 스마트폰 사용 줄이기",
+          "channel": "CBCK 한국천주교주교회의",
+          "duration": 181,
+          "published": "9년 전"
+        },
+        {
+          "videoId": "rKfe1CjI9kU",
+          "title": "「찬미받으소서」 후속 문서 나온다",
+          "channel": "cpbc 뉴스",
+          "duration": 131,
+          "published": "3년 전"
         }
       ]
     },
@@ -1180,6 +1180,10 @@
     {
       "date": "2026-12-26",
       "videoId": "-xfeJLSblwU"
+    },
+    {
+      "date": "2026-12-27",
+      "videoId": "29Z69qKldW4"
     }
   ]
 }

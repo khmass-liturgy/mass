@@ -319,6 +319,18 @@ async function load(){
       parsed = JSON.parse(snap.data().json);
       baseline = null;
       msg = '✅ 불러오기 완료 — 축일 ';
+      // 저장소의 feast_days.json 을 직접 고쳐 올려 Firebase 것보다 고친 날(meta.updated)이 늦으면
+      // 그 내용으로 채운다. 바뀐 건수가 표시되고 [저장]을 누르면 Firebase 에도 올라간다.
+      try {
+        const res = await fetch('feast_days.json', { cache: 'no-store' });
+        const repo = res.ok ? await res.json() : null;
+        const day = d => (d && d.meta && d.meta.updated) || '';
+        if (repo && day(repo) > day(parsed)) {
+          baseline = JSON.stringify(parsed.saints || parsed);
+          parsed = repo;
+          msg = '⚠️ 저장소 파일(feast_days.json, ' + day(repo) + ')이 Firebase 것보다 새로워 그 내용으로 채웠습니다. [저장]을 누르면 Firebase에 올라갑니다 — 축일 ';
+        }
+      } catch (e) { /* 저장소 파일을 못 읽으면 Firebase 것을 그대로 쓴다 */ }
     } else {
       // Firebase에 아직 아무것도 없으면 저장소의 기존 파일로 채워 둔다
       const res = await fetch('feast_days.json', { cache: 'no-store' });
@@ -330,7 +342,7 @@ async function load(){
     meta = parsed.meta || null;
     saints = (parsed.saints || parsed).slice();
     if (baseline === null) baseline = JSON.stringify(saints);
-    setStatus(msg + saints.length + '건', snap.exists() ? 'ok' : 'busy');
+    setStatus(msg + saints.length + '건', snap.exists() && !msg.startsWith('⚠️') ? 'ok' : 'busy');
     $('tools').style.display = 'flex';
     render();
   } catch(e) {

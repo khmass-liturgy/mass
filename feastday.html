@@ -523,24 +523,32 @@ syncGuide();
 window.addEventListener('resize', syncGuide);
 
 /* ── 초기화: 축일 데이터 불러오기 ── */
-/* 축일 데이터: Firebase(관리 페이지에서 저장한 최신본)를 먼저 읽고,
-   응답이 없거나 비어 있으면 저장소의 feast_days.json 으로 대신한다. */
+/* 축일 데이터: Firebase(관리 페이지에서 저장한 최신본)와 저장소의 feast_days.json 을 함께 읽어
+   meta.updated(고친 날)가 더 늦은 쪽을 쓴다 — 같으면 Firebase. 저장소 파일을 직접 고쳐 올린 내용도
+   관리 페이지에서 다시 저장하기 전부터 바로 보인다. 한쪽을 못 읽으면 다른 쪽을 쓴다. */
 function loadFeastData() {
   var url = 'https://firestore.googleapis.com/v1/projects/khmass-jeonrye/databases/(default)/documents/feastday/data?key=AIzaSyB_XOy_6SqlWptnDRlX7oGESTyjqW2dN3A';
   var ctl = new AbortController();
   var timer = setTimeout(function () { ctl.abort(); }, 4000);
-  return fetch(url, { signal: ctl.signal, cache: 'no-store' })
+  var fromFirebase = fetch(url, { signal: ctl.signal, cache: 'no-store' })
     .then(function (r) { clearTimeout(timer); if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(function (d) {
       var s = d.fields && d.fields.json && d.fields.json.stringValue;
       if (!s) throw new Error('empty');
       return JSON.parse(s);
     })
-    .catch(function () {
-      clearTimeout(timer);
-      return fetch('feast_days.json', { cache: 'no-store' })
-        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
-    });
+    .catch(function () { clearTimeout(timer); return null; });
+  var fromRepo = fetch('feast_days.json', { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .catch(function () { return null; });
+  return Promise.all([fromFirebase, fromRepo]).then(function (v) {
+    var fb = v[0], repo = v[1];
+    if (!fb && !repo) throw new Error('no data');
+    if (!fb) return repo;
+    if (!repo) return fb;
+    var day = function (d) { return (d.meta && d.meta.updated) || ''; };
+    return day(repo) > day(fb) ? repo : fb;
+  });
 }
 
 loadFeastData()

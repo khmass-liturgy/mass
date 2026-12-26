@@ -88,12 +88,12 @@ footer{max-width:680px;margin:8px auto 0;padding:0 16px;font-size:12px;color:var
   <a class="home" href="https://khmass-liturgy.github.io/mass/">⛪ 메인으로</a>
   <div class="cross">✚ ✚ ✚</div>
   <h1>가톨릭 성가집</h1>
-  <p>번호나 제목으로 찾아 듣고 악보를 봅니다 · ▶를 누를 때만 소리가 납니다 · ☆로 즐겨찾기</p>
+  <p>번호나 제목(초성도 됩니다)으로 찾아 듣고 악보를 봅니다 · ▶를 누를 때만 소리가 납니다 · ☆로 즐겨찾기</p>
 </header>
 
 <main>
   <div class="searchbox">
-    <input type="search" id="q" placeholder="성가 번호 또는 제목 (예: 27, 성모)" autocomplete="off">
+    <input type="search" id="q" placeholder="번호·제목·초성 (예: 27, 성모, ㅈㅎㄴㄴ)" autocomplete="off">
     <span class="icon">🔍</span>
   </div>
   <div class="ranges" id="ranges" role="group" aria-label="곡 번호대">
@@ -138,6 +138,26 @@ footer{max-width:680px;margin:8px auto 0;padding:0 16px;font-size:12px;color:var
 
   function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function norm(s){ return String(s).replace(/\s+/g, '').toLowerCase(); }
+
+  // 초성 검색: 'ㅈㅎㄴㄴ' 처럼 초성만, 또는 '주ㅎㄴ' 처럼 글자와 섞어 써도 제목을 찾는다.
+  var CHO = 'ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ';
+  function isCho(c){ return CHO.indexOf(c) >= 0; }
+  function choOf(c){
+    var code = c.charCodeAt(0) - 0xAC00;
+    return code >= 0 && code < 11172 ? CHO.charAt(Math.floor(code / 588)) : c;
+  }
+  function hasCho(q){ for (var i = 0; i < q.length; i++) if (isCho(q.charAt(i))) return true; return false; }
+  function choMatch(t, q){   // t, q 는 norm() 을 거친 문자열
+    for (var i = 0; i + q.length <= t.length; i++) {
+      var ok = true;
+      for (var j = 0; j < q.length && ok; j++) {
+        var a = t.charAt(i + j), b = q.charAt(j);
+        ok = a === b || (isCho(b) && choOf(a) === b);
+      }
+      if (ok) return true;
+    }
+    return false;
+  }
 
   function closeOpen(){
     if (!openEl) return;
@@ -221,7 +241,7 @@ footer{max-width:680px;margin:8px auto 0;padding:0 16px;font-size:12px;color:var
       if (range && (s.n < range || s.n >= (range === 1 ? 100 : range + 100))) return false;
       if (!q) return true;
       if (/^\d+$/.test(q)) return String(s.n).indexOf(q) === 0;
-      return norm(s.t).indexOf(q) >= 0;
+      return hasCho(q) ? choMatch(norm(s.t), q) : norm(s.t).indexOf(q) >= 0;
     });
     // 번호로 찾으면 정확히 그 번호를 맨 위에
     if (/^\d+$/.test(q)) filtered.sort(function(a, b){ return (b.n === +q) - (a.n === +q) || a.n - b.n; });

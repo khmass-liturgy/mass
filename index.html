@@ -2204,10 +2204,10 @@ window.WeatherFx = (function(){
     </div>
     <div class="link-grid">
 
-      <!-- 기도문과 성경 소리로 듣기 (생활성가 · 묵상성가 카드와 같은 모양) -->
+      <!-- 기도문·성경 소리로 듣기·가톨릭 성가집 (생활성가 · 묵상성가 카드와 같은 모양) -->
       <div class="link-card music-duo" id="prayerBibleDuo">
         <div class="lc-top"><span class="lc-icon">🙏</span></div>
-        <div class="lc-name">기도 · 성경 듣기</div>
+        <div class="lc-name">기도 · 성경 듣기 · 성가</div>
         <a class="duo-row" href="https://maria.catholic.or.kr/mobile/prayer/prayer.asp?pgubun=3&amp;ingld=1" target="_blank" rel="noopener">
           <span class="duo-tag">기도서</span>
           <span class="lc-desc">성호경·주님의 기도·묵주기도 등 주요 기도문 모음 (굿뉴스)</span>
@@ -2216,6 +2216,11 @@ window.WeatherFx = (function(){
         <a class="duo-row" href="bible_read.html">
           <span class="duo-tag">성경 듣기</span>
           <span class="lc-desc" id="bibleReadDesc">오늘의 한 장을 본문과 함께 소리로 듣기</span>
+          <span class="duo-go" aria-hidden="true">→</span>
+        </a>
+        <a class="duo-row" id="hymnCard" href="holy_songs.html">
+          <span class="duo-tag">성가집</span>
+          <span class="lc-desc">가톨릭 성가 528곡 찾아 듣기 · 🧾 악보보기</span>
           <span class="duo-go" aria-hidden="true">→</span>
         </a>
       </div>
@@ -2472,13 +2477,6 @@ window.WeatherFx = (function(){
           <span class="duo-go" aria-hidden="true">→</span>
         </a>
       </div>
-
-      <!-- 가톨릭 성가집 (holy_songs.html) — 카드 하나 -->
-      <a class="link-card" id="hymnCard" href="holy_songs.html">
-        <div class="lc-top"><span class="lc-icon">🎶</span><span class="lc-go">→</span></div>
-        <div class="lc-name">가톨릭 성가집</div>
-        <div class="lc-desc">528곡 번호·제목으로 찾아 듣기 · 🧾 악보보기</div>
-      </a>
 
       <!-- 설명(bibleReadDesc)은 아래 '성경' 카드 스크립트가 오늘의 장으로 채운다. -->
 

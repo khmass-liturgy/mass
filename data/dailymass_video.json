@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-26 01:35",
+  "updated": "2026-12-26 10:10",
   "channel": "cpbc TV · 가톨릭평화방송",
   "playlistId": "PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "count": 14,
   "videos": [
+    {
+      "videoId": "1UFVJ2hYDNU",
+      "date": "2026-12-26",
+      "liturgy": "성 스테파노 첫 순교자 축일",
+      "priest": "장우호 야고보 신부",
+      "url": "https://www.youtube.com/watch?v=1UFVJ2hYDNU&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
+    },
     {
       "videoId": "-3p4U0gKOm0",
       "date": "2026-12-25",
@@ -95,13 +102,6 @@
       "liturgy": "대림 제3주일",
       "priest": "여진천 폰시아노 신부",
       "url": "https://www.youtube.com/watch?v=Kv-RNFD3SYQ&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
-    },
-    {
-      "videoId": "1axWeFS_fL0",
-      "date": "2026-12-12",
-      "liturgy": "대림 제2주간 토요일",
-      "priest": "이경수 프란치스코 신부",
-      "url": "https://www.youtube.com/watch?v=1axWeFS_fL0&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
     }
   ]
 }

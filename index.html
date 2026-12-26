@@ -168,6 +168,8 @@
     cursor:pointer; position:relative; z-index:1;
   }
   .missa-feast:hover{color:var(--cream);}
+  .missa-feast-line{display:block;line-height:1.6;}
+  .missa-feast-line b{font-weight:700;}
   .missa-feast .missa-feast-arrow{margin-left:auto; opacity:.6; transition:transform .15s;}
   .missa-feast:hover .missa-feast-arrow{transform:translateX(3px); opacity:1;}
 
@@ -1609,34 +1611,52 @@ window.WeatherFx = (function(){
       if (e.key === 'Enter' || e.key === ' ') goToCalendar(e);
     });
 
-    /* 축일 데이터: Firebase(관리 페이지에서 저장한 최신본)를 먼저 읽고,
-       응답이 없거나 비어 있으면 저장소의 feast_days.json 으로 대신한다. */
+    /* 축일 데이터: Firebase(관리 페이지에서 저장한 최신본)와 저장소의 feast_days.json 을 함께 읽어
+       meta.updated(고친 날)가 더 늦은 쪽을 쓴다 — 같으면 Firebase (feastday.html 과 같은 방식).
+       한쪽을 못 읽으면 다른 쪽을 쓴다. */
     function loadFeastData() {
       var url = 'https://firestore.googleapis.com/v1/projects/khmass-jeonrye/databases/(default)/documents/feastday/data?key=AIzaSyB_XOy_6SqlWptnDRlX7oGESTyjqW2dN3A';
       var ctl = new AbortController();
       var timer = setTimeout(function () { ctl.abort(); }, 4000);
-      return fetch(url, { signal: ctl.signal, cache: 'no-store' })
+      var fromFirebase = fetch(url, { signal: ctl.signal, cache: 'no-store' })
         .then(function (r) { clearTimeout(timer); if (!r.ok) throw new Error(r.status); return r.json(); })
         .then(function (d) {
           var s = d.fields && d.fields.json && d.fields.json.stringValue;
           if (!s) throw new Error('empty');
           return JSON.parse(s);
         })
-        .catch(function () {
-          clearTimeout(timer);
-          return fetch('feast_days.json', { cache: 'no-store' })
-            .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
-        });
+        .catch(function () { clearTimeout(timer); return null; });
+      var fromRepo = fetch('feast_days.json', { cache: 'no-store' })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+        .catch(function () { return null; });
+      return Promise.all([fromFirebase, fromRepo]).then(function (v) {
+        var fb = v[0], repo = v[1];
+        if (!fb && !repo) throw new Error('no data');
+        if (!fb) return repo;
+        if (!repo) return fb;
+        var day = function (d) { return (d.meta && d.meta.updated) || ''; };
+        return day(repo) > day(fb) ? repo : fb;
+      });
     }
 
+    // 오늘과 내일의 축일을 두 줄로 보여 준다. 축일이 없는 날은 그 줄을 '—' 로 둔다.
     loadFeastData()
       .then(function(d){
         var list = d.saints || d;
         var kst = window.kstNow();
-        var k = ('0'+(kst.month+1)).slice(-2)+'-'+('0'+kst.day).slice(-2);
-        var names = [];
-        for (var i = 0; i < list.length; i++) if (list[i].date === k) names.push(list[i].name);
-        if (names.length) textEl.textContent = '오늘의 축일 · ' + names.join(' · ');
+        var key = function(dt){ return ('0'+(dt.getMonth()+1)).slice(-2)+'-'+('0'+dt.getDate()).slice(-2); };
+        var namesOn = function(k){
+          var out = [];
+          for (var i = 0; i < list.length; i++) if (list[i].date === k) out.push(list[i].name);
+          return out;
+        };
+        var today = kst.date, tomorrow = new Date(today.getFullYear(), today.getMonth(), today.getDate() + 1);
+        var t = namesOn(key(today)), n = namesOn(key(tomorrow));
+        if (!t.length && !n.length) return;
+        var esc = function(x){ return String(x).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); };
+        textEl.innerHTML =
+          '<span class="missa-feast-line"><b>오늘의 축일</b> · ' + (t.length ? esc(t.join(' · ')) : '—') + '</span>' +
+          '<span class="missa-feast-line"><b>내일의 축일</b> · ' + (n.length ? esc(n.join(' · ')) : '—') + '</span>';
       })
       .catch(function(){ /* 못 불러와도 기본 문구(달력으로 가는 안내)는 그대로 둔다 */ });
   })();

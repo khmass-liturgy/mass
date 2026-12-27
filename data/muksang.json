@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27 19:00",
-  "cutoff": "2026-12-26",
+  "updated": "2026-12-28 02:57",
+  "cutoff": "2026-12-27",
   "days": 2,
   "names": [
     "김건태",
@@ -17,17 +17,67 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 1,
+  "count": 6,
   "posts": [
     {
-      "id": "2142294",
-      "title": "김건태 신부님_조욱현 신부님 묵상",
-      "author": "최원석",
+      "id": "daum_catholicsb_7508",
+      "title": "전삼용 요셉 신부 / 12월 28일 죄 없는 아기 순교자들 축일 - 누군가의 피의 희생을 빚지고 사는 우리들",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-27",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7508",
+      "mass_date": "2026-12-28",
+      "priest": "전삼용",
+      "excerpt": "전삼용 요셉 신부님 나해 12월28일 죄 없는 아기 순교자들 축일 복음: 마…"
+    },
+    {
+      "id": "daum_bbadaking_8038",
+      "title": "2026년 12월 28일 죄 없는 아기 순교자들 축일",
+      "author": "빠다킹신부",
+      "date": "2026-12-27",
+      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8038",
+      "mass_date": "2026-12-28",
+      "priest": "조명연",
+      "excerpt": "어느 신자가 본당 신부의 말과 행동에 크게 상처받았다고 말합니다."
+    },
+    {
+      "id": "daum_bbadaking_2316",
+      "title": "2026년 12월 28일 죄 없는 아기 순교자들 축일",
+      "author": "박 베로니카",
+      "date": "2026-12-27",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2316",
+      "mass_date": "2026-12-28",
+      "priest": "양승국",
+      "excerpt": "비참한 역사가 반복되지 않기 위해서는..."
+    },
+    {
+      "id": "daum_bbadaking_8037",
+      "title": "2026년 12월 27일 예수, 마리아, 요셉의 성가정 축일",
+      "author": "빠다킹신부",
       "date": "2026-12-26",
-      "url": "https://bbs.catholic.or.kr/bbsm/bbs_view.asp?id=2142294&menu=4770",
-      "mass_date": "2026-12-26",
-      "priest": "김건태",
-      "excerpt": "안녕하세요."
+      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8037",
+      "mass_date": "2026-12-27",
+      "priest": "조명연",
+      "excerpt": "책을 읽다가 오랫동안 머물게 했던 구절이 있습니다."
+    },
+    {
+      "id": "daum_bbadaking_242",
+      "title": "사랑은 복음적 삶의 원동력입니다.",
+      "author": "환희 평화",
+      "date": "2026-12-27",
+      "url": "https://m.cafe.daum.net/bbadaking/LxKw/242",
+      "mass_date": "2026-12-27",
+      "priest": "김경진",
+      "excerpt": ""
+    },
+    {
+      "id": "daum_bbadaking_2315",
+      "title": "2026년 12월 27일 예수, 마리아, 요셉의 성가정 축일",
+      "author": "박 베로니카",
+      "date": "2026-12-27",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2315",
+      "mass_date": "2026-12-27",
+      "priest": "양승국",
+      "excerpt": "그는 하루 1 미터가 아니라 0.01 미리미터씩 성장합니다!"
     }
   ]
 }

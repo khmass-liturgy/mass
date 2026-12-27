@@ -13,11 +13,12 @@ data/vincent.json 으로 저장한다.
        - RSS 로 받을 때는 /shorts/ 링크를 형식으로 배제한다.
 
 이 채널은 같은 날짜로 여러 종류를 올린다.
-  · '가톨릭 매일미사 [독서,복음,묵상] 2026년 8월 22일 …'  ← 전체 매일미사 (원하는 것)
+  · '가톨릭 매일미사 [독서,복음,묵상] 2026년 8월 22일 …'  ← 전체 매일미사 (원하는 것, 2026-12-24 까지)
+  · '매일미사 2026년 12월 25일 … | 독서 · 복음 · 묵상'     ← 전체 매일미사 (2026-12-25 부터 바뀐 형식)
   · '가톨릭 매일미사 [묵상] 2026년 8월 22일 …'            ← 묵상만 담은 쇼츠
   · '매일미사 마태오복음(19,16-22) …'                     ← 성경 구절 클립
-따라서 어느 경로로 받든 제목의 대괄호에 '독서'와 '복음'이 함께 든
-항목만 매일미사로 인정한다.
+따라서 어느 경로로 받든 제목에 '매일미사'와 날짜가 있고 '독서'와 '복음'이 함께 든
+항목만 매일미사로 인정한다. 대괄호·세로줄 같은 꾸밈이나 순서는 따지지 않는다.
 
 GitHub Actions에서 주기적으로 실행됨.
 """
@@ -54,9 +55,9 @@ NS = {
 
 DATE_RE = re.compile(r"(\d{4})\s*년\s*(\d{1,2})\s*월\s*(\d{1,2})\s*일\s*(.*)")
 
-# 전체 매일미사 영상의 표식: 대괄호 안에 '독서'와 '복음'이 함께 들어 있다.
-# 묵상만 담은 쇼츠('[묵상]')와 성경 구절 클립은 이 조건에서 걸러진다.
-MASS_TAG_RE = re.compile(r"\[[^\]]*독서[^\]]*복음[^\]]*\]")
+# 전체 매일미사 영상의 표식: 제목에 이 낱말이 모두 들어 있다.
+# 묵상만 담은 쇼츠('[묵상]')와 성경 구절 클립은 '독서'가 없어 걸러진다.
+MASS_WORDS = ("매일미사", "독서", "복음")
 
 YT_INITIAL_DATA_RE = re.compile(r"ytInitialData\s*=\s*(\{.*?\});</script>", re.S)
 
@@ -66,13 +67,13 @@ def parse_mass_entry(title: str):
 
     예) '가톨릭 매일미사 [독서,복음,묵상] 2026년 8월 22일 복되신 동정 마리아 모후 기념일'
         → ('2026-08-22', '복되신 동정 마리아 모후 기념일')
+        '매일미사 2026년 12월 26일 성 스테파노 첫 순교자 축일 | 제1독서 · 복음 · 오늘의 묵상'
+        → ('2026-12-26', '성 스테파노 첫 순교자 축일')
     매일미사 표식이나 날짜가 없으면 None을 돌려 호출부에서 건너뛰게 한다.
     """
-    m = MASS_TAG_RE.search(title)
-    if not m:
+    if not all(w in title for w in MASS_WORDS):
         return None
-    rest = title[m.end():].strip()
-    d = DATE_RE.match(rest)
+    d = DATE_RE.search(title)
     if not d:
         return None
     y, mo, da, desc = d.groups()
@@ -80,7 +81,7 @@ def parse_mass_entry(title: str):
         date_str = f"{int(y):04d}-{int(mo):02d}-{int(da):02d}"
     except ValueError:
         return None
-    desc = desc.split("#")[0].strip(" ·-—")
+    desc = re.split(r"[#|｜\[]", desc)[0].strip(" ·-—")
     return date_str, desc
 
 
@@ -182,7 +183,7 @@ def main():
             break
 
     if not videos:
-        print("no 매일미사([독서,복음,묵상]) entry found", file=sys.stderr)
+        print("no 매일미사(독서·복음) entry found", file=sys.stderr)
         sys.exit(1)
 
     videos.sort(key=lambda v: v["date"], reverse=True)

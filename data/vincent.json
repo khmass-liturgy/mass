@@ -1,9 +1,33 @@
 {
-  "updated": "2026-12-27 16:09",
+  "updated": "2026-12-27 18:54",
   "channelId": "UC-0yMi0sXeG2HYmKCzwM7sQ",
   "channelUrl": "https://www.youtube.com/channel/UC-0yMi0sXeG2HYmKCzwM7sQ",
   "count": 10,
   "videos": [
+    {
+      "videoId": "Xcve9HRvWgY",
+      "date": "2026-12-28",
+      "title": "죄 없는 아기 순교자들 축일",
+      "url": "https://www.youtube.com/watch?v=Xcve9HRvWgY"
+    },
+    {
+      "videoId": "6d8XQJu4boo",
+      "date": "2026-12-27",
+      "title": "예수, 마리아, 요셉의 성가정 축일",
+      "url": "https://www.youtube.com/watch?v=6d8XQJu4boo"
+    },
+    {
+      "videoId": "j6V--FUGvdU",
+      "date": "2026-12-26",
+      "title": "성 스테파노 첫 순교자 축일",
+      "url": "https://www.youtube.com/watch?v=j6V--FUGvdU"
+    },
+    {
+      "videoId": "NPDBiKdT8rc",
+      "date": "2026-12-25",
+      "title": "주님 성탄 대축일 낮 미사",
+      "url": "https://www.youtube.com/watch?v=NPDBiKdT8rc"
+    },
     {
       "videoId": "Z3_uoTH7LP4",
       "date": "2026-12-24",
@@ -39,30 +63,6 @@
       "date": "2026-12-19",
       "title": "토요일",
       "url": "https://www.youtube.com/watch?v=-ZRM4p0YT_w"
-    },
-    {
-      "videoId": "tq7i-4EVPPQ",
-      "date": "2026-12-18",
-      "title": "금요일",
-      "url": "https://www.youtube.com/watch?v=tq7i-4EVPPQ"
-    },
-    {
-      "videoId": "_gFu7rz1rVo",
-      "date": "2026-12-17",
-      "title": "목요일",
-      "url": "https://www.youtube.com/watch?v=_gFu7rz1rVo"
-    },
-    {
-      "videoId": "Zsv36sy1K7E",
-      "date": "2026-12-16",
-      "title": "대림 제3주간 수요일",
-      "url": "https://www.youtube.com/watch?v=Zsv36sy1K7E"
-    },
-    {
-      "videoId": "OHmCBxmCfw8",
-      "date": "2026-12-15",
-      "title": "대림 제3주간 화요일",
-      "url": "https://www.youtube.com/watch?v=OHmCBxmCfw8"
     }
   ]
 }

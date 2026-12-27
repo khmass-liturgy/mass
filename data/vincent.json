@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 18:54",
+  "updated": "2026-12-27 19:36",
   "channelId": "UC-0yMi0sXeG2HYmKCzwM7sQ",
   "channelUrl": "https://www.youtube.com/channel/UC-0yMi0sXeG2HYmKCzwM7sQ",
   "count": 10,
@@ -63,6 +63,14 @@
       "date": "2026-12-19",
       "title": "토요일",
       "url": "https://www.youtube.com/watch?v=-ZRM4p0YT_w"
+    }
+  ],
+  "campaigns": [
+    {
+      "videoId": "pJnGg79BYTY",
+      "title": "가톨릭 신앙 7330 | 영혼을 지키는 건강한 습관",
+      "url": "https://www.youtube.com/shorts/pJnGg79BYTY",
+      "added": "2026-12-27"
     }
   ]
 }

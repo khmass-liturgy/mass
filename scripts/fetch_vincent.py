@@ -20,6 +20,12 @@ data/vincent.json 으로 저장한다.
 따라서 어느 경로로 받든 제목에 '매일미사'와 날짜가 있고 '독서'와 '복음'이 함께 든
 항목만 매일미사로 인정한다. 대괄호·세로줄 같은 꾸밈이나 순서는 따지지 않는다.
 
+신앙 캠페인 쇼츠 (campaigns)
+---------------------------
+'가톨릭 신앙 7330 | 영혼을 지키는 건강한 습관' 같은 캠페인 쇼츠를 '/shorts' 탭에서 찾아 함께 저장한다.
+캠페인 이름은 그때그때 다르므로, 날마다 올라오는 정해진 쇼츠(매일미사 묵상, 복음 구절, 독서 모니터,
+날짜가 든 것)를 뺀 나머지를 캠페인으로 본다. 쇼츠 탭에서 밀려난 뒤에도 남도록 이전 목록에 이어 붙인다.
+
 GitHub Actions에서 주기적으로 실행됨.
 """
 
@@ -36,7 +42,9 @@ import requests
 CHANNEL_ID = "UC-0yMi0sXeG2HYmKCzwM7sQ"  # 빈첸시오말씀방
 VIDEOS_URL = f"https://www.youtube.com/channel/{CHANNEL_ID}/videos"
 FEED_URL = f"https://www.youtube.com/feeds/videos.xml?channel_id={CHANNEL_ID}"
+SHORTS_URL = f"https://www.youtube.com/channel/{CHANNEL_ID}/shorts"
 MAX_ITEMS = 10
+MAX_CAMPAIGNS = 10
 
 KST = ZoneInfo("Asia/Seoul")
 OUT = Path(__file__).resolve().parent.parent / "data" / "vincent.json"
@@ -58,6 +66,9 @@ DATE_RE = re.compile(r"(\d{4})\s*년\s*(\d{1,2})\s*월\s*(\d{1,2})\s*일\s*(.*)"
 # 전체 매일미사 영상의 표식: 제목에 이 낱말이 모두 들어 있다.
 # 묵상만 담은 쇼츠('[묵상]')와 성경 구절 클립은 '독서'가 없어 걸러진다.
 MASS_WORDS = ("매일미사", "독서", "복음")
+
+# 캠페인이 아닌, 날마다 올라오는 쇼츠: '[묵상]', '매일미사', '루카복음(1,57-66)', '독서 모니터', 날짜가 든 제목
+ROUTINE_SHORT_RE = re.compile(r"\[묵상\]|매일미사|복음\s*\(|독서\s*모니터|전례봉사|\d{4}\s*년\s*\d{1,2}\s*월")
 
 YT_INITIAL_DATA_RE = re.compile(r"ytInitialData\s*=\s*(\{.*?\});</script>", re.S)
 
@@ -157,6 +168,60 @@ def collect_entries():
     return entries
 
 
+def _walk_shorts(node, sink):
+    """ytInitialData 트리에서 쇼츠 카드(shortsLockupViewModel)의 (videoId, title)을 모은다."""
+    if isinstance(node, dict):
+        sv = node.get("shortsLockupViewModel")
+        if isinstance(sv, dict):
+            vid = str(sv.get("entityId", "")).replace("shorts-shelf-item-", "")
+            title = sv.get("overlayMetadata", {}).get("primaryText", {}).get("content")
+            if re.fullmatch(r"[\w-]{11}", vid) and title:
+                sink.append((vid, title))
+        for v in node.values():
+            _walk_shorts(v, sink)
+    elif isinstance(node, list):
+        for v in node:
+            _walk_shorts(v, sink)
+
+
+def is_gone(video_id):
+    """지워지거나 비공개가 된 영상인지 본다. 확인하지 못하면 남아 있는 것으로 친다."""
+    try:
+        r = requests.get("https://www.youtube.com/oembed", headers=HEADERS, timeout=15,
+                         params={"format": "json", "url": f"https://www.youtube.com/watch?v={video_id}"})
+        return r.status_code in (400, 401, 403, 404)
+    except requests.RequestException:
+        return False
+
+
+def collect_campaigns(old, today):
+    """신앙 캠페인 쇼츠를 새것부터 돌려준다. 쇼츠 탭을 못 읽으면 이전 목록을 그대로 쓴다."""
+    try:
+        r = requests.get(SHORTS_URL, headers=HEADERS, timeout=30)
+        r.raise_for_status()
+        found = []
+        _walk_shorts(json.loads(YT_INITIAL_DATA_RE.search(r.text).group(1)), found)
+    except Exception as e:
+        print(f"쇼츠 탭 실패({e}) → 이전 캠페인 목록 유지", file=sys.stderr)
+        return old
+    old_by_id = {c["videoId"]: c for c in old}
+    out, seen = [], set()
+    for vid, title in found:   # 쇼츠 탭은 새것부터 나온다
+        name = title.split("#")[0].strip(" ·-—|")
+        if vid in seen or not name or ROUTINE_SHORT_RE.search(title.split("#")[0]):
+            continue
+        seen.add(vid)
+        out.append({
+            "videoId": vid,
+            "title": name,
+            "url": f"https://www.youtube.com/shorts/{vid}",
+            "added": old_by_id.get(vid, {}).get("added", today),
+        })
+    out += [c for c in old if c["videoId"] not in seen and not is_gone(c["videoId"])]
+    print(f"쇼츠 {len(found)}개 중 캠페인 {len(seen)}개, 보관 {len(out)}개", file=sys.stderr)
+    return out[:MAX_CAMPAIGNS]
+
+
 def main():
     now = datetime.now(KST)
 
@@ -188,12 +253,18 @@ def main():
 
     videos.sort(key=lambda v: v["date"], reverse=True)
 
+    try:
+        old = json.loads(OUT.read_text(encoding="utf-8")).get("campaigns", [])
+    except (OSError, ValueError):
+        old = []
+
     out = {
         "updated": now.strftime("%Y-%m-%d %H:%M"),
         "channelId": CHANNEL_ID,
         "channelUrl": f"https://www.youtube.com/channel/{CHANNEL_ID}",
         "count": len(videos),
         "videos": videos,
+        "campaigns": collect_campaigns(old, now.strftime("%Y-%m-%d")),
     }
 
     OUT.parent.mkdir(parents=True, exist_ok=True)

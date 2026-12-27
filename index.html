@@ -683,6 +683,13 @@
   .vincent-card{background:linear-gradient(135deg,#12352A 0%,#1E5C42 100%);}
   .vincent-card .muksang-all-eyebrow{color:#8FE0B8;}
   .vincent-card .muksang-all-sub{color:#D8EFE2;}
+  .vincent-main{display:block;color:inherit;text-decoration:none;}
+  .vincent-main::after{content:'';position:absolute;inset:0;}
+  .vincent-short{position:relative;z-index:1;display:block;margin-top:9px;padding:7px 10px;border-radius:8px;
+    background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);color:#fff;text-decoration:none;
+    font-size:.74rem;line-height:1.45;word-break:keep-all;}
+  .vincent-short:hover{background:rgba(255,255,255,.28);}
+  .vincent-short b{display:block;font-size:.66rem;font-weight:700;opacity:.9;}
   @media (max-width:380px){
     .video-grid{grid-template-columns:1fr;}
   }
@@ -1741,13 +1748,17 @@ window.WeatherFx = (function(){
 
   <!-- ── 빈첸시오말씀방 (유튜브, 당일→전일 순으로 자동 연결) ── -->
   <section class="missa-section">
-    <a class="muksang-all-card vincent-card" id="vincentCard" href="https://www.youtube.com/@빈첸시오말씀방" target="_blank" rel="noopener">
+    <!-- 카드 전체는 오늘 영상 링크(.vincent-main 을 카드 크기로 펼침), 신앙 캠페인 쇼츠 줄은 그 위에 따로 얹은 링크 -->
+    <div class="muksang-all-card vincent-card">
       <div class="muksang-all-body">
-        <div class="muksang-all-eyebrow">빈첸시오말씀방</div>
-        <div class="muksang-all-title">빈첸시오 말씀방</div>
-        <div class="muksang-all-sub" id="vincentSub">오늘의 묵상 영상</div>
+        <a class="vincent-main" id="vincentCard" href="https://www.youtube.com/@빈첸시오말씀방" target="_blank" rel="noopener">
+          <div class="muksang-all-eyebrow">빈첸시오말씀방</div>
+          <div class="muksang-all-title">빈첸시오 말씀방</div>
+          <div class="muksang-all-sub" id="vincentSub">오늘의 묵상 영상</div>
+        </a>
+        <div id="vincentShorts"></div>
       </div>
-    </a>
+    </div>
     <script>
     (function(){
       var card = document.getElementById('vincentCard');
@@ -1770,6 +1781,20 @@ window.WeatherFx = (function(){
             var md = dp.length === 3 ? (parseInt(dp[1],10) + '월 ' + parseInt(dp[2],10) + '일') : '';
             sub.textContent = (md ? md + ' ' : '') + picked.title;
           }
+          // 신앙 캠페인 쇼츠 — 새로 올라온 것부터 세 편까지
+          var box = document.getElementById('vincentShorts');
+          (d.campaigns || []).slice(0, 3).forEach(function(c){
+            if (!/^[\w-]{11}$/.test(c.videoId || '') || !c.title) return;
+            var a = document.createElement('a');
+            a.className = 'vincent-short';
+            a.href = 'https://www.youtube.com/shorts/' + c.videoId;
+            a.target = '_blank'; a.rel = 'noopener';
+            var b = document.createElement('b');
+            b.textContent = '▶ 신앙 캠페인';
+            a.appendChild(b);
+            a.appendChild(document.createTextNode(c.title));
+            box.appendChild(a);
+          });
         })
         .catch(function(){});
     })();

@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-27 19:14",
+  "updated": "2026-12-28 03:51",
   "channelId": "UCYqj-Z1LhisC9nAXMv-ZBWw",
   "channelUrl": "https://www.youtube.com/channel/UCYqj-Z1LhisC9nAXMv-ZBWw",
-  "videoId": "nhAYs-od3MM",
-  "date": "2026-12-27",
-  "label": "2026년 12월 27일예수, 마리아, 요셉의 성가정 축일",
-  "title": "생활성서 듣는 #소금항아리 [2026년 12월 27일 예수, 마리아, 요셉의 성가정 축일](송승진 사도요한 신부) #매일미사#복음묵상#Gospel#Korean",
+  "videoId": "6e8TTnhKNXs",
+  "date": "2026-12-28",
+  "label": "2026년 12월 28일죄 없는 아기 순교자들 축일",
+  "title": "생활성서 듣는 #소금항아리 [2026년 12월 28일 죄 없는 아기 순교자들 축일](송승진 사도요한 신부) #매일미사#복음묵상#Gospel#Korean",
   "published": "",
-  "url": "https://www.youtube.com/watch?v=nhAYs-od3MM",
+  "url": "https://www.youtube.com/watch?v=6e8TTnhKNXs",
   "count": 10,
   "videos": [
+    {
+      "videoId": "6e8TTnhKNXs",
+      "date": "2026-12-28",
+      "label": "2026년 12월 28일죄 없는 아기 순교자들 축일",
+      "title": "생활성서 듣는 #소금항아리 [2026년 12월 28일 죄 없는 아기 순교자들 축일](송승진 사도요한 신부) #매일미사#복음묵상#Gospel#Korean",
+      "published": "",
+      "url": "https://www.youtube.com/watch?v=6e8TTnhKNXs"
+    },
     {
       "videoId": "nhAYs-od3MM",
       "date": "2026-12-27",
@@ -81,14 +89,6 @@
       "title": "생활성서 듣는 #소금항아리 [2026년 12월 19일](전혜진 요세피나 수녀) #매일미사#복음묵상#Gospel#Korean",
       "published": "",
       "url": "https://www.youtube.com/watch?v=VU2kMiiGH9E"
-    },
-    {
-      "videoId": "1kN5BqFdX8M",
-      "date": "2026-12-18",
-      "label": "2026년 12월 18일",
-      "title": "생활성서 듣는 #소금항아리 [2026년 12월 18일](전혜진 요세피나 수녀) #매일미사#복음묵상#Gospel#Korean",
-      "published": "",
-      "url": "https://www.youtube.com/watch?v=1kN5BqFdX8M"
     }
   ]
 }

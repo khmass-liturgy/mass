@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-27 00:41",
+  "updated": "2026-12-27 09:48",
   "channel": "cpbc TV · 가톨릭평화방송",
   "playlistId": "PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "count": 14,
   "videos": [
+    {
+      "videoId": "MrGBht2IIuw",
+      "date": "2026-12-27",
+      "liturgy": "예수, 마리아, 요셉의 성가정 축일",
+      "priest": "조승현 베드로 신부",
+      "url": "https://www.youtube.com/watch?v=MrGBht2IIuw&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
+    },
     {
       "videoId": "1UFVJ2hYDNU",
       "date": "2026-12-26",
@@ -95,13 +102,6 @@
       "liturgy": "십자가의 성 요한 사제 학자 기념일",
       "priest": "구본용 안토니오 신부",
       "url": "https://www.youtube.com/watch?v=n5KNKRnsths&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
-    },
-    {
-      "videoId": "Kv-RNFD3SYQ",
-      "date": "2026-12-13",
-      "liturgy": "대림 제3주일",
-      "priest": "여진천 폰시아노 신부",
-      "url": "https://www.youtube.com/watch?v=Kv-RNFD3SYQ&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
     }
   ]
 }

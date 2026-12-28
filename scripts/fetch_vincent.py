@@ -207,7 +207,7 @@ def collect_campaigns(old, today):
     old_by_id = {c["videoId"]: c for c in old}
     out, seen = [], set()
     for vid, title in found:   # 쇼츠 탭은 새것부터 나온다
-        name = title.split("#")[0].strip(" ·-—|")
+        name = re.sub(r"\(\s*빈첸시오\s*말씀방\s*\)", "", title.split("#")[0]).strip(" ·-—|")
         if vid in seen or not name or ROUTINE_SHORT_RE.search(title.split("#")[0]):
             continue
         seen.add(vid)

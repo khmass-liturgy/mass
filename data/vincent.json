@@ -1,9 +1,15 @@
 {
-  "updated": "2026-12-28 10:01",
+  "updated": "2026-12-28 17:03",
   "channelId": "UC-0yMi0sXeG2HYmKCzwM7sQ",
   "channelUrl": "https://www.youtube.com/channel/UC-0yMi0sXeG2HYmKCzwM7sQ",
   "count": 10,
   "videos": [
+    {
+      "videoId": "IHRJfjrONh8",
+      "date": "2026-12-29",
+      "title": "성탄 팔일 축제 제5일",
+      "url": "https://www.youtube.com/watch?v=IHRJfjrONh8"
+    },
     {
       "videoId": "Xcve9HRvWgY",
       "date": "2026-12-28",
@@ -57,12 +63,6 @@
       "date": "2026-12-20",
       "title": "대림 제4주일",
       "url": "https://www.youtube.com/watch?v=TjYe9PvGMxE"
-    },
-    {
-      "videoId": "-ZRM4p0YT_w",
-      "date": "2026-12-19",
-      "title": "토요일",
-      "url": "https://www.youtube.com/watch?v=-ZRM4p0YT_w"
     }
   ],
   "campaigns": [

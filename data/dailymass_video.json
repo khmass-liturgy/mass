@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-29 05:00",
+  "updated": "2026-12-29 12:42",
   "channel": "cpbc TV · 가톨릭평화방송",
   "playlistId": "PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "count": 14,
   "videos": [
+    {
+      "videoId": "n0VIT3hGfSw",
+      "date": "2026-12-29",
+      "liturgy": "성탄 팔일 축제 제5일",
+      "priest": "장우호 야고보 신부",
+      "url": "https://www.youtube.com/watch?v=n0VIT3hGfSw&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
+    },
     {
       "videoId": "sD8QpB-IKZw",
       "date": "2026-12-28",
@@ -95,13 +102,6 @@
       "liturgy": "대림 제3주간 수요일",
       "priest": "이경수 프란치스코 신부",
       "url": "https://www.youtube.com/watch?v=eh7_3MbWF4g&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
-    },
-    {
-      "videoId": "ecVCcxdGjso",
-      "date": "2026-12-15",
-      "liturgy": "대림 제3주간 화요일",
-      "priest": "함영수 가브리엘 신부",
-      "url": "https://www.youtube.com/watch?v=ecVCcxdGjso&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
     }
   ]
 }

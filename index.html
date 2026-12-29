@@ -2455,6 +2455,11 @@ window.WeatherFx = (function(){
             // 쓰지 않는다 — 다시 섞어 보이려면 ONLY_FACTORY 를 false 로 두면 아래의 예전 방식이 그대로 돈다.
             // 시기(순교자 성월·사순·대림·성탄·부활)가 시작되면 그 시기 영상을 첫날부터 하루 한 편씩 차례로
             // 보여 주고, 다 보여 준 뒤에는 일반 영상을 하루 한 편씩 돌려 보여 준다.
+            // 평소에는 수집기가 짜 둔 상영표(schedule)를 따른다 — 한 번도 안 나온 영상이 먼저, 그다음은 나온 지
+            // 오래된 것부터. 상영표에 오늘이 없을 때만(수집이 오래 멈췄을 때) 아래 방식으로 고른다.
+            var kstToday = new Date().toLocaleDateString('sv-SE', { timeZone: 'Asia/Seoul' });
+            var plan = ((d && d.schedule) || []).filter(function(x){ return x.date === kstToday; })[0];
+            if (plan && plan.url && plan.title) { card.href = plan.url; desc.textContent = plan.title; return; }
             var ONLY_FACTORY = true;
             if (ONLY_FACTORY) {
               var own = function(list){ return (list || []).filter(function(x){ return !x.extra && x.title; }); };

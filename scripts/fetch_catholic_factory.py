@@ -11,9 +11,10 @@ data/catholic_factory.json 으로 저장한다.
 보여 줄 때, 지금이 어느 전례 시기인지에 따라 그 시기에 맞는 영상을
 우선 보여 주고 싶어서, 제목에 적힌 시기 표시로 미리 분류해 둔다.
 
-분류는 여기서 하고, '그중 오늘은 어떤 영상을 보여 줄지'는 화면
-(index.html) 쪽에서 한국 날짜를 기준으로 고른다 (가톨릭신문
-기획특집·오늘의 떼제 음악 카드와 같은 방식).
+날마다 어떤 영상을 보여 줄지도 여기서 상영표(schedule)로 짜 두고, 화면은
+오늘 날짜의 것을 보여 준다. 축일·시기 영상이 먼저이고, 나머지 날에는 한 번도
+안 나온 영상부터, 그다음은 나온 지 오래된 영상부터 하루 한 편씩 나온다.
+영상별 마지막으로 나온 날(shown)은 이전 상영표를 이어받아 쌓는다.
 
 GitHub Actions에서 주기적으로 실행됨.
 """
@@ -21,7 +22,7 @@ GitHub Actions에서 주기적으로 실행됨.
 import json
 import re
 import sys
-from datetime import datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -281,6 +282,97 @@ def fetch_playlist() -> list:
     return items
 
 
+# 축일이 정해진 영상 — 그 축일에만 보여 준다 (MM-DD)
+FEAST_DAYS = {
+    "01-17": "y4LAfzlqtEc",  # 성 안토니오 아빠스
+    "01-25": "UAJDFPEcH90",  # 성 바오로 사도의 회심
+    "05-01": "LKwEC-zgDGk",  # 성모성월 특집
+    "07-22": "dsJbzr1Hdyc",  # 성녀 마리아 막달레나
+    "08-10": "Xy8UeZ2zhMg",  # 성 라우렌시오
+    "09-29": "_TRk816LxS8",  # 성 미카엘·가브리엘·라파엘 대천사
+    "10-09": "i3tHmwTGnpE",  # 성 디오니시오
+    "11-01": "w71sqhmwDJE",  # 핼러윈과 모든 성인 대축일
+}
+SCHEDULE_DAYS = 60   # 상영표를 며칠 앞까지 짜 둘지
+
+
+def easter_of(year: int) -> date:
+    a, b, c = year % 19, year // 100, year % 100
+    h = (19 * a + b - b // 4 - (b - (b + 8) // 25 + 1) // 3 + 15) % 30
+    w = (32 + 2 * (b % 4) + 2 * (c // 4) - h - c % 4) % 7
+    m = (a + 11 * h + 22 * w) // 451
+    n = h + w - 7 * m + 114
+    return date(year, n // 31, n % 31 + 1)
+
+
+def season_of(d: date):
+    """그날의 시기 묶음 이름과 시기가 시작한 날. 시기 영상이 없는 때는 (None, None).
+
+    시작일은 liturgy-lib.js 의 seasonAt 과 같다. 9월은 순교자 성월로 친다.
+    """
+    if d.month == 9:
+        return "martyrs", date(d.year, 9, 1)
+    if d.month == 1:   # 성탄 시기는 주님 세례 축일까지
+        epiphany = next(x for x in (date(d.year, 1, n) for n in range(2, 9)) if x.weekday() == 6)
+        baptism = epiphany + timedelta(1 if epiphany.day >= 7 else 7)
+        return ("christmas", date(d.year - 1, 12, 25)) if d <= baptism else (None, None)
+    christmas = date(d.year, 12, 25)
+    if d >= christmas:
+        return "christmas", christmas
+    advent = christmas - timedelta(christmas.isoweekday() + 21)
+    if d >= advent:
+        return "advent", advent
+    easter = easter_of(d.year)
+    if easter <= d < easter + timedelta(50):
+        return "easter", easter
+    if easter - timedelta(46) <= d < easter:
+        return "lent", easter - timedelta(46)
+    return None, None
+
+
+def build_schedule(groups: dict, prev: dict, today: date):
+    """날짜별 상영표와 '영상별 마지막으로 나온 날'을 만든다.
+
+    ① 축일 영상은 그 축일에, ② 시기 영상은 그 시기가 시작되면 한 편씩,
+    ③ 나머지 날은 일반 영상 — 언제나 한 번도 안 나온 것이 먼저고, 그다음은 나온 지 오래된 것부터.
+    """
+    own = {k: [x for x in v if not x.get("extra")] for k, v in groups.items()}
+    by_id = {x["videoId"]: x for v in own.values() for x in v}
+    shown = dict(prev.get("shown", {}))
+    fixed = {}   # 이미 지나간 날과 오늘은 그대로 둔다
+    for e in prev.get("schedule", []):
+        if e["date"] <= today.isoformat():
+            shown[e["videoId"]] = max(shown.get(e["videoId"], ""), e["date"])
+            if e["videoId"] in by_id:
+                fixed[e["date"]] = e["videoId"]
+
+    last = dict(shown)   # 앞날까지 이어서 셈하기 위한 사본
+    feast_ids = set(FEAST_DAYS.values())
+
+    def oldest(items):   # 같은 날짜(한 번도 안 나옴 포함)면 재생목록 순서, 곧 새 영상부터
+        return min(items, key=lambda x: last.get(x["videoId"], ""))["videoId"] if items else None
+
+    schedule = []
+    for i in range(SCHEDULE_DAYS):
+        d = today + timedelta(i)
+        ds = d.isoformat()
+        vid = fixed.get(ds)
+        if not vid:
+            vid = FEAST_DAYS.get(ds[5:])
+            vid = vid if vid in by_id else None
+        if not vid:
+            key, start = season_of(d)
+            if key:
+                vid = oldest([x for x in own[key] if last.get(x["videoId"], "") < start.isoformat()])
+        if not vid:
+            vid = oldest([x for x in own["general"] if x["videoId"] not in feast_ids])
+        if not vid:
+            continue
+        last[vid] = ds
+        schedule.append({"date": ds, "videoId": vid, "title": by_id[vid]["title"], "url": by_id[vid]["url"]})
+    return schedule, dict(sorted(shown.items(), key=lambda kv: kv[1]))
+
+
 def main() -> int:
     try:
         items = fetch_playlist()
@@ -310,10 +402,19 @@ def main() -> int:
                     item["feast"], item["off"] = more[0]   # 기준 축일(성탄 시기·순교자 성월)과 며칠 앞뒤
                 groups[key].append(item)
 
+    try:
+        prev = json.loads(OUT.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        prev = {}
+    schedule, shown = build_schedule(groups, prev, datetime.now(KST).date())
+
     data = {
         "updated": datetime.now(KST).strftime("%Y-%m-%d %H:%M"),
         "source": PLAYLIST_URL,
         "count": len(items),
+        # 화면은 이 상영표에서 오늘 날짜의 영상을 보여 준다. shown 은 영상별 마지막으로 나온 날.
+        "schedule": schedule,
+        "shown": shown,
         "groups": groups,
         # 사순 금요일 십자가의 길 — 화면이 이 순서로 이어 보기 주소(watch_videos)를 만든다.
         "stations": {"title": "예수님과 함께 걷는 십자가의 길", "by": "서울대교구 사목국",

@@ -1,7 +1,421 @@
 {
-  "updated": "2026-12-29 07:42",
+  "updated": "2026-12-29 17:07",
   "source": "https://www.youtube.com/playlist?list=PL3MR_mHrWxazXvh82RdqRF774UdygRE0q",
   "count": 70,
+  "schedule": [
+    {
+      "date": "2026-12-29",
+      "videoId": "VdAesmrkkG0",
+      "title": "크리스마스 구유 이야기 — 그레치오에서 시작된 성탄 구유의 유래와 참된 의미 / 미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=VdAesmrkkG0"
+    },
+    {
+      "date": "2026-12-30",
+      "videoId": "nrLFiqhqnMk",
+      "title": "당신이 몰랐던 십자가 이야기 / 십자가 종류 40개 총정리 (Eng Sub) / 미니다큐 가톨릭발전소 feat. CLOVA Dubbing",
+      "url": "https://www.youtube.com/watch?v=nrLFiqhqnMk"
+    },
+    {
+      "date": "2026-12-31",
+      "videoId": "hW9HPYbYXd8",
+      "title": "레오 14세 교황의 꿈 / In Illo Uno Unum (Eng Sub) / 미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=hW9HPYbYXd8"
+    },
+    {
+      "date": "2027-01-01",
+      "videoId": "P51vsP2qcNY",
+      "title": "도레미파솔라시도 계이름의 기원이 된 그레고리안 성가 \"Ut queant laxis\" / 베네딕도 수도회 음악가 \"귀도 다레초\" 이야기 (Eng Sub) / 미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=P51vsP2qcNY"
+    },
+    {
+      "date": "2027-01-02",
+      "videoId": "2oy4wHWQeQY",
+      "title": "착한 목자의 상징 \"팔리움(Pallium)\" (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=2oy4wHWQeQY"
+    },
+    {
+      "date": "2027-01-03",
+      "videoId": "NTk1TvfpyWY",
+      "title": "과학으로 검증된 경이로운 진실, \"부에노스아이레스 성체기적\" (feat.프란치스코 교황) (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=NTk1TvfpyWY"
+    },
+    {
+      "date": "2027-01-04",
+      "videoId": "sjy9eciAOJw",
+      "title": "미얀마와 부르는 노래 \"임을 위한 행진곡\", 광주를 닮은 미얀마 민주화운동을 응원합니다! (English, Myanmar subtitles, ဗမာ)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=sjy9eciAOJw"
+    },
+    {
+      "date": "2027-01-05",
+      "videoId": "E7aOPbXKoG0",
+      "title": "[성지순례 브이로그] 양주순교성지에 꽃핀 사제서품 동기 신부님들의 따뜻한 우정! (이영제 신부, 최용진 신부, 은성제 신부, 최민호 신부) (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=E7aOPbXKoG0"
+    },
+    {
+      "date": "2027-01-06",
+      "videoId": "agu_qDarXfs",
+      "title": "[기적 실화] 란치아노 성체의 기적! 미사 중 성체와 성혈이 사람의 실제 살과 피로 변했다? 성체성사에 현존하는 예수님의 사랑과 은총! (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=agu_qDarXfs"
+    },
+    {
+      "date": "2027-01-07",
+      "videoId": "eUadVs1-IXU",
+      "title": "엘리자베스 퀴블러 로스 \"인생수업\", 죽음을 앞둔 사람들의 마지막 소원, 호스피스 운동의 선구자인 그녀가 전하는 묵직한 메시지 (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=eUadVs1-IXU"
+    },
+    {
+      "date": "2027-01-08",
+      "videoId": "x7tbIeZH_JU",
+      "title": "[감동실화] 죽어가는 어머니가 아기에게 남긴 마지막 문자메시지, 세상에서 가장 아름다운 단어 '어머니', 대륙을 울린 감동실화 (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=x7tbIeZH_JU"
+    },
+    {
+      "date": "2027-01-09",
+      "videoId": "ZRPXfsPf50I",
+      "title": "원숭이를 잡는 가장 쉬운 방법 (feat. 조롱박) (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=ZRPXfsPf50I"
+    },
+    {
+      "date": "2027-01-10",
+      "videoId": "_XYtTbvh4AI",
+      "title": "[그리스 신화] 뒷머리가 대머리인 이유? 기회의 신 카이로스(Kairos), 이탈리아 토리노 고고학 박물관의 우스꽝스런 조각상의 정체! (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=_XYtTbvh4AI"
+    },
+    {
+      "date": "2027-01-11",
+      "videoId": "VbdkU5UXR38",
+      "title": "뼈 때리는 \"주님의 기도(Oratio Domini)\", 하늘에 계신? 우리? 아버지? 우루과이의 어느 작은 성당 벽에 적힌 기도문! #미니다큐 #다큐멘터리 #가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=VbdkU5UXR38"
+    },
+    {
+      "date": "2027-01-12",
+      "videoId": "_qHwJysWbLc",
+      "title": "시계 광고와 김수환 추기경의 공통점? 시계들의 시각이 10시 10분인 진짜 이유? 당신은 10시 10분? 혹시 4시 40분? #미니다큐 #다큐멘터리 #가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=_qHwJysWbLc"
+    },
+    {
+      "date": "2027-01-13",
+      "videoId": "lvBhvCANNkA",
+      "title": "(소름주의) 결혼식 하객들이 반으로 나눠 앉는 이유? 혼인서약의 숨겨진 진짜 의미? \"서약\"을 뜻하는 히브리어 단어 \"브리트\"의 어원적 유래? #미니다큐 #다큐멘터리 #가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=lvBhvCANNkA"
+    },
+    {
+      "date": "2027-01-14",
+      "videoId": "lNwN_mYICn4",
+      "title": "암호명 \"익투스 ΙΧθΥΣ\" 물고기 심벌의 은밀한 비밀, (feat.청년성서모임, 쿼바디스) (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=lNwN_mYICn4"
+    },
+    {
+      "date": "2027-01-15",
+      "videoId": "Al-d9aHix6U",
+      "title": "존 하워드 페인의 \"즐거운 나의 집(Home, Sweet Home)\" 비하인드 스토리, 가정의 소중함을 일깨우는 감동 실화 (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=Al-d9aHix6U"
+    },
+    {
+      "date": "2027-01-16",
+      "videoId": "NfBclQRDn14",
+      "title": "해악적 수치심을 극복하는 방법 (송봉모 신부의 저서 \"비참과 자비의 만남\" 참고) (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=NfBclQRDn14"
+    },
+    {
+      "date": "2027-01-17",
+      "videoId": "y4LAfzlqtEc",
+      "title": "\"성 안토니오와 새끼돼지\", 사막의 교부 안토니오 아빠스 성인의 숨은 이야기 (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=y4LAfzlqtEc"
+    },
+    {
+      "date": "2027-01-18",
+      "videoId": "bTrvDaT2sS0",
+      "title": "AI 시대에 전하는 교황 레오 14세의 첫 번째 회칙 「고귀한 인류(Magnifica Humanitas)」/ \"인공지능을 무장 해제하라!\" (Eng Sub)/ 미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=bTrvDaT2sS0"
+    },
+    {
+      "date": "2027-01-19",
+      "videoId": "eWuTZVlJPec",
+      "title": "[2027 서울 세계청년대회] 홈스테이? 됩니다! (Eng Sub) / 미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=eWuTZVlJPec"
+    },
+    {
+      "date": "2027-01-20",
+      "videoId": "_6lSn83uwXc",
+      "title": "미사에 관한 30가지 명언 / 성인들이 고백하는 미사의 참된 의미와 가치 (Eng Sub) / 미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=_6lSn83uwXc"
+    },
+    {
+      "date": "2027-01-21",
+      "videoId": "38iRyZg7kho",
+      "title": "프란치스코 교황이 가르친 기도 \"다섯 손가락 기도\" Pope Francis' 5 Finger Prayer (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=38iRyZg7kho"
+    },
+    {
+      "date": "2027-01-22",
+      "videoId": "5ly64ejjJ0E",
+      "title": "당신이 몰랐던 가슴 뭉클한 이야기 / 조선 대목구 초대 교구장 “브뤼기에르 주교” / Bishop Barthélemy Bruguière (Eng Sub) / 미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=5ly64ejjJ0E"
+    },
+    {
+      "date": "2027-01-23",
+      "videoId": "D50IYp0Ym7I",
+      "title": "교회의 아름다운 전통 \"레프리제리움\", \"앗 리미나\" (feat. 故 김수환 추기경) (Eng Sub) / 미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=D50IYp0Ym7I"
+    },
+    {
+      "date": "2027-01-24",
+      "videoId": "oN5ahz-WudY",
+      "title": "프란치스코 성인의 \"태양의 찬가\" 숨은 이야기, 아름다운 노래에 담긴 진짜 의미는? (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=oN5ahz-WudY"
+    },
+    {
+      "date": "2027-01-25",
+      "videoId": "UAJDFPEcH90",
+      "title": "구원 역사의 결정적 장면, \"사도 바오로의 회심(回心)\" / 예수님의 교회를 박해하던 바리사이가 이방인의 사도로 거듭난 이야기 (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=UAJDFPEcH90"
+    },
+    {
+      "date": "2027-01-26",
+      "videoId": "Pjx85YY5wBg",
+      "title": "당신의 묵주기도는 안녕하십니까? (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=Pjx85YY5wBg"
+    },
+    {
+      "date": "2027-01-27",
+      "videoId": "v2V0H-1RRz0",
+      "title": "보기만 해도 면역력 상승? 마더 데레사 효과(The Mother Teresa Effect), 봉사는 그리스도인의 백신입니다 (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=v2V0H-1RRz0"
+    },
+    {
+      "date": "2027-01-28",
+      "videoId": "_txgQz7Uzrc",
+      "title": "분도패와 성 베네딕토의 구마기도 / 그레고리안 성가 “Crux Sacra Sit Mihi Lux” (거룩한 십자가여, 저의 빛이 되소서) (Eng Sub) / 미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=_txgQz7Uzrc"
+    },
+    {
+      "date": "2027-01-29",
+      "videoId": "uEPohSn2mto",
+      "title": "프란치스코 교황의 21가지 명언, 파파 프란치스코 사랑의 어록, 프란치스코 교황님을 위해 기도합니다! (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=uEPohSn2mto"
+    },
+    {
+      "date": "2027-01-30",
+      "videoId": "g1DVH1XscBU",
+      "title": "[붉은 여왕 효과] 죽을 힘을 다해 뛰어야 하는 이유! 루이스 캐럴 소설 \"거울나라의 앨리스\"의 명장면! 리 반 베일른의 진화법칙! (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=g1DVH1XscBU"
+    },
+    {
+      "date": "2027-01-31",
+      "videoId": "pbBc3qIl6gs",
+      "title": "예수님이 만든 탁자에 그린 그림, \"로마 백성의 수호자\" 성모 이콘 (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=pbBc3qIl6gs"
+    },
+    {
+      "date": "2027-02-01",
+      "videoId": "RB-brO_GunY",
+      "title": "사랑에 관한 40가지 명언 / 성인들이 고백하는 사랑의 참된 의미와 가치 (Eng Sub) / 미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=RB-brO_GunY"
+    },
+    {
+      "date": "2027-02-02",
+      "videoId": "g9htqMn8aAM",
+      "title": "프로크루스테스의 침대, 편견과 이기주의를 상징하는 그리스신화의 악명높은 강도 이야기 (Procrustes, Procrustean bed) #미니다큐 #다큐멘터리 #가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=g9htqMn8aAM"
+    },
+    {
+      "date": "2027-02-03",
+      "videoId": "juiGOSQWnUU",
+      "title": "렘브란트의 성화 \"돌아온 탕자\" 숨은 이야기 (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=juiGOSQWnUU"
+    },
+    {
+      "date": "2027-02-04",
+      "videoId": "P1MW-Y6mSV4",
+      "title": "이 아이는 커서 전설이 됩니다🎤시각장애를 극복한 가수 스티비 원더(Stevie Wonder)👍그의 인생을 바꾼 좋은 말 한마디의 힘 (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=P1MW-Y6mSV4"
+    },
+    {
+      "date": "2027-02-05",
+      "videoId": "vpYVM3eT1Ig",
+      "title": "사제가 대형면허를? A지T(아지트) 아이들을 지켜주는 트럭! 은성제 신부의 훈훈한 이야기! (서울가톨릭청소년회, 가톨릭 청소년 이동쉼터) #미니다큐 #다큐멘터리 #가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=vpYVM3eT1Ig"
+    },
+    {
+      "date": "2027-02-06",
+      "videoId": "zs_94p130Vo",
+      "title": "세상에서 가장 아름다운 복음 찬가 / 마리아의 노래 \"마니피캇(Magnificat)\" / 성모의 노래 / 그레고리안 성가 (Eng Sub) / 미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=zs_94p130Vo"
+    },
+    {
+      "date": "2027-02-07",
+      "videoId": "gKkiq_0l5TU",
+      "title": "\"매듭을 푸시는 성모님\", 프란치스코 교황이 가장 사랑하는 성화, 답답하고 풀기 힘든 문제가 있다면 이 그림을 보며 기도해 보세요! (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=gKkiq_0l5TU"
+    },
+    {
+      "date": "2027-02-08",
+      "videoId": "_RbpZUnRpjM",
+      "title": "렙톤? 탈렌트? 데나리온? 세켈? 드라크마? 알쏭달쏭 성경 속 화폐 단위 (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=_RbpZUnRpjM"
+    },
+    {
+      "date": "2027-02-09",
+      "videoId": "8Z2AL-WFITs",
+      "title": "칠죄종? 칠극? 7가지 마음의 병을 치유하는 방법(feat.웃긴 동물사진) (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=8Z2AL-WFITs"
+    },
+    {
+      "date": "2027-02-10",
+      "videoId": "fAFTWipjQW0",
+      "title": "[사순시기 묵상] 성령칠은에 관한 49가지 체크리스트 / 고해성사 양심성찰 / 내레이션 - 최연준 신부 (Eng Sub) / 미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=fAFTWipjQW0"
+    },
+    {
+      "date": "2027-02-11",
+      "videoId": "mAYv1MCjA5s",
+      "title": "다윗의 반지에 새긴 글귀! 유대 미드라시 이야기 \"Hoc quoque transibit\" (이것 또한 지나가리라), 코로나19에 지친 그대에게 #미니다큐 #다큐멘터리 #가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=mAYv1MCjA5s"
+    },
+    {
+      "date": "2027-02-12",
+      "videoId": "-C3K4FGLcoE",
+      "title": "당신이 몰랐던 성경 속 악기 이야기 / 수금, 비파, 십현금, 삼각금, 현악기, 나팔, 피리, 풍적, 손북, 요령, 자바라, 징, 꽹과리 (Eng Sub) / 미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=-C3K4FGLcoE"
+    },
+    {
+      "date": "2027-02-13",
+      "videoId": "OHQg9mDbU_k",
+      "title": "아는 만큼 보이는 신비한 그림, 안드레이 루블료프 \"삼위일체\" 이콘 (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=OHQg9mDbU_k"
+    },
+    {
+      "date": "2027-02-14",
+      "videoId": "G3bxP1XktUw",
+      "title": "아메림노스! 걱정을 없애는 유일한 방법? 초대 교회 신자들의 또 하나의 이름? 바오로 사도가 아메림노스? #미니다큐 #다큐멘터리 #가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=G3bxP1XktUw"
+    },
+    {
+      "date": "2027-02-15",
+      "videoId": "xw-x5dFlP6Q",
+      "title": "성경 속 숫자의 비밀 / 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 40, 50, 1000 / 숫자의 상징과 의미 (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=xw-x5dFlP6Q"
+    },
+    {
+      "date": "2027-02-16",
+      "videoId": "IaH6WJmL-kU",
+      "title": "희년을 잘 살기 위한 7가지 키워드 / 전대사만 기억하는 당신에게 (Eng Sub) / 미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=IaH6WJmL-kU"
+    },
+    {
+      "date": "2027-02-17",
+      "videoId": "MBh2Phd_Zao",
+      "title": "문재인 대통령 공유 묵상글 \"무명 목사의 소박한 바람\" (안중덕 목사, 개신교 부산 샘터교회), 코로나 시대가 전해주는 메시지 (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=MBh2Phd_Zao"
+    },
+    {
+      "date": "2027-02-18",
+      "videoId": "awN8B22j9fQ",
+      "title": "성경에도 꼰대가 있다? 내 이름은 바리사이! 엄격한 율법으로 예수님을 공격했던 바리사이! 그들의 안식일에 관한 황당한 이야기 #미니다큐 #다큐멘터리 #가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=awN8B22j9fQ"
+    },
+    {
+      "date": "2027-02-19",
+      "videoId": "FC34lhicoVw",
+      "title": "[감동실화] 프로레슬러가 된 신부님? 프라이 토르멘타(Fray Tormenta), 멕시코 영웅 세르지오 구티에레스 신부의 실제 이야기 (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=FC34lhicoVw"
+    },
+    {
+      "date": "2027-02-20",
+      "videoId": "nrLFiqhqnMk",
+      "title": "당신이 몰랐던 십자가 이야기 / 십자가 종류 40개 총정리 (Eng Sub) / 미니다큐 가톨릭발전소 feat. CLOVA Dubbing",
+      "url": "https://www.youtube.com/watch?v=nrLFiqhqnMk"
+    },
+    {
+      "date": "2027-02-21",
+      "videoId": "hW9HPYbYXd8",
+      "title": "레오 14세 교황의 꿈 / In Illo Uno Unum (Eng Sub) / 미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=hW9HPYbYXd8"
+    },
+    {
+      "date": "2027-02-22",
+      "videoId": "P51vsP2qcNY",
+      "title": "도레미파솔라시도 계이름의 기원이 된 그레고리안 성가 \"Ut queant laxis\" / 베네딕도 수도회 음악가 \"귀도 다레초\" 이야기 (Eng Sub) / 미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=P51vsP2qcNY"
+    },
+    {
+      "date": "2027-02-23",
+      "videoId": "2oy4wHWQeQY",
+      "title": "착한 목자의 상징 \"팔리움(Pallium)\" (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=2oy4wHWQeQY"
+    },
+    {
+      "date": "2027-02-24",
+      "videoId": "NTk1TvfpyWY",
+      "title": "과학으로 검증된 경이로운 진실, \"부에노스아이레스 성체기적\" (feat.프란치스코 교황) (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=NTk1TvfpyWY"
+    },
+    {
+      "date": "2027-02-25",
+      "videoId": "sjy9eciAOJw",
+      "title": "미얀마와 부르는 노래 \"임을 위한 행진곡\", 광주를 닮은 미얀마 민주화운동을 응원합니다! (English, Myanmar subtitles, ဗမာ)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=sjy9eciAOJw"
+    },
+    {
+      "date": "2027-02-26",
+      "videoId": "E7aOPbXKoG0",
+      "title": "[성지순례 브이로그] 양주순교성지에 꽃핀 사제서품 동기 신부님들의 따뜻한 우정! (이영제 신부, 최용진 신부, 은성제 신부, 최민호 신부) (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=E7aOPbXKoG0"
+    }
+  ],
+  "shown": {
+    "ZzE1YqSBK8k": "2026-09-28",
+    "CwUKtYiU1sY": "2026-09-29",
+    "HdQIqx5PPsQ": "2026-09-30",
+    "UAJDFPEcH90": "2026-10-03",
+    "lNwN_mYICn4": "2026-10-06",
+    "Al-d9aHix6U": "2026-10-07",
+    "w71sqhmwDJE": "2026-10-10",
+    "NfBclQRDn14": "2026-10-12",
+    "bTrvDaT2sS0": "2026-10-15",
+    "Xy8UeZ2zhMg": "2026-10-18",
+    "eWuTZVlJPec": "2026-10-19",
+    "_6lSn83uwXc": "2026-10-20",
+    "38iRyZg7kho": "2026-10-21",
+    "5ly64ejjJ0E": "2026-10-22",
+    "D50IYp0Ym7I": "2026-10-23",
+    "oN5ahz-WudY": "2026-10-24",
+    "Pjx85YY5wBg": "2026-10-27",
+    "v2V0H-1RRz0": "2026-10-28",
+    "_txgQz7Uzrc": "2026-10-30",
+    "uEPohSn2mto": "2026-10-31",
+    "g1DVH1XscBU": "2026-11-01",
+    "pbBc3qIl6gs": "2026-11-04",
+    "RB-brO_GunY": "2026-11-05",
+    "g9htqMn8aAM": "2026-11-07",
+    "juiGOSQWnUU": "2026-11-08",
+    "P1MW-Y6mSV4": "2026-11-09",
+    "vpYVM3eT1Ig": "2026-11-10",
+    "LKwEC-zgDGk": "2026-11-11",
+    "zs_94p130Vo": "2026-11-12",
+    "i3tHmwTGnpE": "2026-11-13",
+    "gKkiq_0l5TU": "2026-11-14",
+    "_RbpZUnRpjM": "2026-11-15",
+    "8Z2AL-WFITs": "2026-11-16",
+    "_TRk816LxS8": "2026-11-17",
+    "mAYv1MCjA5s": "2026-11-19",
+    "rdQdz70ocY4": "2026-11-21",
+    "-C3K4FGLcoE": "2026-11-22",
+    "W5pyaQmWQO4": "2026-11-23",
+    "G3bxP1XktUw": "2026-11-24",
+    "OHQg9mDbU_k": "2026-11-24",
+    "xw-x5dFlP6Q": "2026-11-25",
+    "IaH6WJmL-kU": "2026-11-26",
+    "MBh2Phd_Zao": "2026-11-27",
+    "awN8B22j9fQ": "2026-11-28",
+    "oEWbjzHlG_o": "2026-12-10",
+    "CYgn1vTdGjE": "2026-12-18",
+    "ddvuhrFE6Ds": "2026-12-26",
+    "-igtaORLO7w": "2026-12-27",
+    "NCDe2Ut-bPY": "2026-12-28",
+    "FC34lhicoVw": "2026-12-29"
+  },
   "groups": {
     "martyrs": [
       {

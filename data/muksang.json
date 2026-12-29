@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29 07:16",
+  "updated": "2026-12-29 19:42",
   "cutoff": "2026-12-28",
   "days": 2,
   "names": [
@@ -17,8 +17,18 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 6,
+  "count": 8,
   "posts": [
+    {
+      "id": "daum_catholicsb_7510",
+      "title": "전삼용 요셉 신부 / 성탄 팔일 축제 제6일 - 인생의 방향을 알려줄 예언자를 빨리 찾아주라",
+      "author": "효재마리아(수풀)",
+      "date": "2026-12-29",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7510",
+      "mass_date": "2026-12-29",
+      "priest": "전삼용",
+      "excerpt": "전삼용 요셉 신부님 나해 성탄 팔일 축제 제6일 복음: 루카 2,36-40…"
+    },
     {
       "id": "daum_bbadaking_8039",
       "title": "2026년 12월 29일 성탄 팔일 축제 제5일",
@@ -28,6 +38,16 @@
       "mass_date": "2026-12-29",
       "priest": "조명연",
       "excerpt": "초등학생 때, 여름이면 본당에서는 여름 신앙 학교에 갔습니다."
+    },
+    {
+      "id": "daum_bbadaking_243",
+      "title": "시메온의 예언은 포대기에 싸여있는 아기 예수님을 통해 이미 '십자가'에 달리…",
+      "author": "환희 평화",
+      "date": "2026-12-29",
+      "url": "https://m.cafe.daum.net/bbadaking/LxKw/243",
+      "mass_date": "2026-12-29",
+      "priest": "김경진",
+      "excerpt": ""
     },
     {
       "id": "daum_bbadaking_2317",

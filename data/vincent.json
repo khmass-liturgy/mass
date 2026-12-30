@@ -1,9 +1,15 @@
 {
-  "updated": "2026-12-30 10:51",
+  "updated": "2026-12-31 01:58",
   "channelId": "UC-0yMi0sXeG2HYmKCzwM7sQ",
   "channelUrl": "https://www.youtube.com/channel/UC-0yMi0sXeG2HYmKCzwM7sQ",
   "count": 10,
   "videos": [
+    {
+      "videoId": "P6BU8ICSgtU",
+      "date": "2026-12-31",
+      "title": "성탄 팔일 축제 제7일",
+      "url": "https://www.youtube.com/watch?v=P6BU8ICSgtU"
+    },
     {
       "videoId": "mrdkw7Fcubk",
       "date": "2026-12-30",
@@ -57,15 +63,15 @@
       "date": "2026-12-22",
       "title": "화요일",
       "url": "https://www.youtube.com/watch?v=76RGQ7Qscf4"
-    },
-    {
-      "videoId": "j2rmMweD7P4",
-      "date": "2026-12-21",
-      "title": "월요일",
-      "url": "https://www.youtube.com/watch?v=j2rmMweD7P4"
     }
   ],
   "campaigns": [
+    {
+      "videoId": "mhhcbCMQkuU",
+      "title": "가톨릭 신앙 캠페인 5탄 | 우리 구역 함께해요",
+      "url": "https://www.youtube.com/shorts/mhhcbCMQkuU",
+      "added": "2026-12-31"
+    },
     {
       "videoId": "BuzchMLGUTI",
       "title": "가톨릭 신앙 캠페인 4탄 | 우리 10분 일찍 만나요",

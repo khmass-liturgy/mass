@@ -1,44 +1,44 @@
 {
-  "updated": "2026-12-30 06:50",
-  "date": "2026-12-30",
-  "topicIndex": 5,
-  "topic": "우리 공동의 집, 지구 살리기",
-  "query": "우리 공동의 집 찬미받으소서",
+  "updated": "2026-12-31 06:20",
+  "date": "2026-12-31",
+  "topicIndex": 6,
+  "topic": "탄소 배출 줄이기",
+  "query": "탄소중립 가톨릭 생태",
   "video": {
-    "videoId": "4heRv2yZtdA",
-    "title": "태양의 찬가 합창",
-    "channel": "올리베따노 성 베네딕도 수녀회 JPIC",
-    "duration": 213,
-    "published": "5년 전"
+    "videoId": "M2N_N-PtdHo",
+    "title": "\"생태적 회개는 각자의 생활양식을 바꾸는 실천\"",
+    "channel": "cpbc 뉴스",
+    "duration": 251,
+    "published": "3년 전"
   },
   "more": [
     {
-      "videoId": "CnnWFTz3CVg",
-      "title": "#프란치스코교황 #찬미받으소서공동기도문 #태양의찬가",
-      "channel": "* 생명의 샘 *",
-      "duration": 202,
+      "videoId": "PWT0jkIB7Ok",
+      "title": "수원교구, 7월부터 탄소 제로 캠페인",
+      "channel": "cpbc 뉴스",
+      "duration": 243,
+      "published": "6년 전"
+    },
+    {
+      "videoId": "8jTZ2LEnAXs",
+      "title": "3년 차 '찬미받으소서 7년 여정'…교구, 본당, 신자까지 '한뜻'",
+      "channel": "cpbc 뉴스",
+      "duration": 189,
+      "published": "3년 전"
+    },
+    {
+      "videoId": "E0Z1NY9mdno",
+      "title": "9월 1일 피조물 보호를 위한 기도의 날",
+      "channel": "천주교 서울대교구 사회사목국",
+      "duration": 95,
+      "published": "8년 전"
+    },
+    {
+      "videoId": "fLu4G3mziyA",
+      "title": "어서 오세요 | 2050 탄소중립 시나리오 문제점은?···양기석 신부",
+      "channel": "cpbc 뉴스",
+      "duration": 488,
       "published": "5년 전"
-    },
-    {
-      "videoId": "6OPddpM5lrI",
-      "title": "공동의 집 돌보기: 인도네시아 SND 유기서원자들을 위한 ‘찬미받으소서’ 활동 주간",
-      "channel": "노틀담 수녀회 국제소식",
-      "duration": 251,
-      "published": "11개월 전"
-    },
-    {
-      "videoId": "hntWZ9ulK-8",
-      "title": "[굿모닝!지구] special 황창연 신부 낭독과 바오로딸 노래 4_건강한 식탁",
-      "channel": "성바오로딸",
-      "duration": 494,
-      "published": "4년 전"
-    },
-    {
-      "videoId": "fcVeb-0PHUc",
-      "title": "[소리 회칙] 찬미받으소서 (17-26항)",
-      "channel": "정우석사무엘 신부",
-      "duration": 801,
-      "published": "스트리밍 시간: 6년 전"
     }
   ],
   "topics": [
@@ -352,42 +352,42 @@
       ]
     },
     "탄소 배출 줄이기": {
-      "date": "2026-12-09",
+      "date": "2026-12-31",
       "video": {
-        "videoId": "D6zhZMuWaXU",
-        "title": "| 가톨릭신문 | 서울대교구-기후에너지환경부기후행동 실천 확산 MOU 체결 |",
-        "channel": "가톨릭신문",
-        "duration": 154,
-        "published": "2개월 전"
+        "videoId": "M2N_N-PtdHo",
+        "title": "\"생태적 회개는 각자의 생활양식을 바꾸는 실천\"",
+        "channel": "cpbc 뉴스",
+        "duration": 251,
+        "published": "3년 전"
       },
       "more": [
+        {
+          "videoId": "PWT0jkIB7Ok",
+          "title": "수원교구, 7월부터 탄소 제로 캠페인",
+          "channel": "cpbc 뉴스",
+          "duration": 243,
+          "published": "6년 전"
+        },
+        {
+          "videoId": "8jTZ2LEnAXs",
+          "title": "3년 차 '찬미받으소서 7년 여정'…교구, 본당, 신자까지 '한뜻'",
+          "channel": "cpbc 뉴스",
+          "duration": 189,
+          "published": "3년 전"
+        },
+        {
+          "videoId": "E0Z1NY9mdno",
+          "title": "9월 1일 피조물 보호를 위한 기도의 날",
+          "channel": "천주교 서울대교구 사회사목국",
+          "duration": 95,
+          "published": "8년 전"
+        },
         {
           "videoId": "fLu4G3mziyA",
           "title": "어서 오세요 | 2050 탄소중립 시나리오 문제점은?···양기석 신부",
           "channel": "cpbc 뉴스",
           "duration": 488,
           "published": "5년 전"
-        },
-        {
-          "videoId": "M2N_N-PtdHo",
-          "title": "\"생태적 회개는 각자의 생활양식을 바꾸는 실천\"",
-          "channel": "cpbc 뉴스",
-          "duration": 251,
-          "published": "3년 전"
-        },
-        {
-          "videoId": "TRfcz6gqF_0",
-          "title": "20220926 2040 탄소중립 선언미사 02 탄소중립 선언과 7가지목표 봉헌",
-          "channel": "대전교구 생태환경위원회",
-          "duration": 481,
-          "published": "4년 전"
-        },
-        {
-          "videoId": "ja3-08_zUmg",
-          "title": "20220926 2040 탄소중립 선언미사 03 탄소중립 취지와 방향 설명",
-          "channel": "대전교구 생태환경위원회",
-          "duration": 705,
-          "published": "4년 전"
         }
       ]
     },
@@ -1196,6 +1196,10 @@
     {
       "date": "2026-12-30",
       "videoId": "4heRv2yZtdA"
+    },
+    {
+      "date": "2026-12-31",
+      "videoId": "M2N_N-PtdHo"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 04:50",
+  "updated": "2026-12-30 10:49",
   "cutoff": "2026-12-29",
   "days": 2,
   "names": [
@@ -17,7 +17,7 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 5,
+  "count": 6,
   "posts": [
     {
       "id": "daum_bbadaking_8040",
@@ -28,6 +28,16 @@
       "mass_date": "2026-12-30",
       "priest": "조명연",
       "excerpt": "갓 태어난 아기의 시력은 그리 좋지 않습니다."
+    },
+    {
+      "id": "daum_bbadaking_2318",
+      "title": "2026년 12월 30일 성탄 팔일 축제 제6일",
+      "author": "박 베로니카",
+      "date": "2026-12-30",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2318",
+      "mass_date": "2026-12-30",
+      "priest": "양승국",
+      "excerpt": "영원할 것 같았던 이 세상, 결코 영원하지 않더군요!"
     },
     {
       "id": "daum_catholicsb_7510",

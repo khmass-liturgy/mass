@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-30 19:42",
+  "updated": "2026-12-31 05:46",
   "channelId": "UCYqj-Z1LhisC9nAXMv-ZBWw",
   "channelUrl": "https://www.youtube.com/channel/UCYqj-Z1LhisC9nAXMv-ZBWw",
-  "videoId": "xGsWsIBRGY0",
-  "date": "2026-12-30",
-  "label": "2026년 12월 30일성탄 팔일 축제 제6일",
-  "title": "생활성서 듣는 #소금항아리 [2026년 12월 30일  성탄 팔일 축제 제6일](송승진 사도요한 신부) #매일미사#복음묵상#Gospel#Korean",
+  "videoId": "Hin4eKfBLjQ",
+  "date": "2026-12-31",
+  "label": "2026년 12월 31일성탄 팔일 축제 제7일",
+  "title": "생활성서 듣는 #소금항아리 [2026년 12월 31일 성탄 팔일 축제 제7일](송승진 사도요한 신부) #매일미사#복음묵상#Gospel#Korean",
   "published": "",
-  "url": "https://www.youtube.com/watch?v=xGsWsIBRGY0",
+  "url": "https://www.youtube.com/watch?v=Hin4eKfBLjQ",
   "count": 10,
   "videos": [
+    {
+      "videoId": "Hin4eKfBLjQ",
+      "date": "2026-12-31",
+      "label": "2026년 12월 31일성탄 팔일 축제 제7일",
+      "title": "생활성서 듣는 #소금항아리 [2026년 12월 31일 성탄 팔일 축제 제7일](송승진 사도요한 신부) #매일미사#복음묵상#Gospel#Korean",
+      "published": "",
+      "url": "https://www.youtube.com/watch?v=Hin4eKfBLjQ"
+    },
     {
       "videoId": "xGsWsIBRGY0",
       "date": "2026-12-30",
@@ -81,14 +89,6 @@
       "title": "생활성서 듣는 #소금항아리 [2026년 12월 22일](송승진 사도요한 신부) #매일미사#복음묵상#Gospel#Korean",
       "published": "",
       "url": "https://www.youtube.com/watch?v=FtsTEYf5Rxk"
-    },
-    {
-      "videoId": "jdvH_k1mcEQ",
-      "date": "2026-12-21",
-      "label": "2026년 12월 21일",
-      "title": "생활성서 듣는 #소금항아리 [2026년 12월 21일](송승진 사도요한 신부) #매일미사#복음묵상#Gospel#Korean",
-      "published": "",
-      "url": "https://www.youtube.com/watch?v=jdvH_k1mcEQ"
     }
   ]
 }

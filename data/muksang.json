@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30 19:30",
-  "cutoff": "2026-12-29",
+  "updated": "2026-12-31 04:20",
+  "cutoff": "2026-12-30",
   "days": 2,
   "names": [
     "김건태",
@@ -17,8 +17,28 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 7,
+  "count": 5,
   "posts": [
+    {
+      "id": "daum_bbadaking_8041",
+      "title": "2026년 12월 31일 성탄 팔일 축제 제7일",
+      "author": "빠다킹신부",
+      "date": "2026-12-30",
+      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8041",
+      "mass_date": "2026-12-31",
+      "priest": "조명연",
+      "excerpt": "2003년, 갑곶순교성지에 처음 갔을 때, 아무런 개발이 이루어지지 않은 상…"
+    },
+    {
+      "id": "daum_bbadaking_2319",
+      "title": "2026년 12월 31일 성탄 팔일 축제 제7일",
+      "author": "박 베로니카",
+      "date": "2026-12-30",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2319",
+      "mass_date": "2026-12-31",
+      "priest": "양승국",
+      "excerpt": "우리가 함께라면 풍요롭고 충만해집니다!"
+    },
     {
       "id": "daum_catholicsb_7511",
       "title": "전삼용 요셉 신부 / 성탄 팔일 축제 제7일 -빛의 자녀: 달콤 쌉쌀한 캡슐 약",
@@ -48,46 +68,6 @@
       "mass_date": "2026-12-30",
       "priest": "양승국",
       "excerpt": "영원할 것 같았던 이 세상, 결코 영원하지 않더군요!"
-    },
-    {
-      "id": "daum_catholicsb_7510",
-      "title": "전삼용 요셉 신부 / 성탄 팔일 축제 제6일 - 인생의 방향을 알려줄 예언자를 빨리 찾아주라",
-      "author": "효재마리아(수풀)",
-      "date": "2026-12-29",
-      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7510",
-      "mass_date": "2026-12-29",
-      "priest": "전삼용",
-      "excerpt": "전삼용 요셉 신부님 나해 성탄 팔일 축제 제6일 복음: 루카 2,36-40…"
-    },
-    {
-      "id": "daum_bbadaking_8039",
-      "title": "2026년 12월 29일 성탄 팔일 축제 제5일",
-      "author": "빠다킹신부",
-      "date": "2026-12-28",
-      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8039",
-      "mass_date": "2026-12-29",
-      "priest": "조명연",
-      "excerpt": "초등학생 때, 여름이면 본당에서는 여름 신앙 학교에 갔습니다."
-    },
-    {
-      "id": "daum_bbadaking_243",
-      "title": "시메온의 예언은 포대기에 싸여있는 아기 예수님을 통해 이미 '십자가'에 달리…",
-      "author": "환희 평화",
-      "date": "2026-12-29",
-      "url": "https://m.cafe.daum.net/bbadaking/LxKw/243",
-      "mass_date": "2026-12-29",
-      "priest": "김경진",
-      "excerpt": ""
-    },
-    {
-      "id": "daum_bbadaking_2317",
-      "title": "2026년 12월 29일 성탄 팔일 축제 제5일",
-      "author": "박 베로니카",
-      "date": "2026-12-29",
-      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2317",
-      "mass_date": "2026-12-29",
-      "priest": "양승국",
-      "excerpt": "성령 안에 살아가는 사람들에게 주어지는 축복!"
     }
   ]
 }

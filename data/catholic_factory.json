@@ -1,26 +1,8 @@
 {
-  "updated": "2026-12-29 17:07",
+  "updated": "2027-01-01 04:58",
   "source": "https://www.youtube.com/playlist?list=PL3MR_mHrWxazXvh82RdqRF774UdygRE0q",
   "count": 70,
   "schedule": [
-    {
-      "date": "2026-12-29",
-      "videoId": "VdAesmrkkG0",
-      "title": "크리스마스 구유 이야기 — 그레치오에서 시작된 성탄 구유의 유래와 참된 의미 / 미니다큐 가톨릭발전소",
-      "url": "https://www.youtube.com/watch?v=VdAesmrkkG0"
-    },
-    {
-      "date": "2026-12-30",
-      "videoId": "nrLFiqhqnMk",
-      "title": "당신이 몰랐던 십자가 이야기 / 십자가 종류 40개 총정리 (Eng Sub) / 미니다큐 가톨릭발전소 feat. CLOVA Dubbing",
-      "url": "https://www.youtube.com/watch?v=nrLFiqhqnMk"
-    },
-    {
-      "date": "2026-12-31",
-      "videoId": "hW9HPYbYXd8",
-      "title": "레오 14세 교황의 꿈 / In Illo Uno Unum (Eng Sub) / 미니다큐 가톨릭발전소",
-      "url": "https://www.youtube.com/watch?v=hW9HPYbYXd8"
-    },
     {
       "date": "2027-01-01",
       "videoId": "P51vsP2qcNY",
@@ -362,6 +344,24 @@
       "videoId": "E7aOPbXKoG0",
       "title": "[성지순례 브이로그] 양주순교성지에 꽃핀 사제서품 동기 신부님들의 따뜻한 우정! (이영제 신부, 최용진 신부, 은성제 신부, 최민호 신부) (Eng Sub)🌈미니다큐 가톨릭발전소",
       "url": "https://www.youtube.com/watch?v=E7aOPbXKoG0"
+    },
+    {
+      "date": "2027-02-27",
+      "videoId": "agu_qDarXfs",
+      "title": "[기적 실화] 란치아노 성체의 기적! 미사 중 성체와 성혈이 사람의 실제 살과 피로 변했다? 성체성사에 현존하는 예수님의 사랑과 은총! (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=agu_qDarXfs"
+    },
+    {
+      "date": "2027-02-28",
+      "videoId": "eUadVs1-IXU",
+      "title": "엘리자베스 퀴블러 로스 \"인생수업\", 죽음을 앞둔 사람들의 마지막 소원, 호스피스 운동의 선구자인 그녀가 전하는 묵직한 메시지 (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=eUadVs1-IXU"
+    },
+    {
+      "date": "2027-03-01",
+      "videoId": "x7tbIeZH_JU",
+      "title": "[감동실화] 죽어가는 어머니가 아기에게 남긴 마지막 문자메시지, 세상에서 가장 아름다운 단어 '어머니', 대륙을 울린 감동실화 (Eng Sub)🌈미니다큐 가톨릭발전소",
+      "url": "https://www.youtube.com/watch?v=x7tbIeZH_JU"
     }
   ],
   "shown": {
@@ -414,7 +414,11 @@
     "ddvuhrFE6Ds": "2026-12-26",
     "-igtaORLO7w": "2026-12-27",
     "NCDe2Ut-bPY": "2026-12-28",
-    "FC34lhicoVw": "2026-12-29"
+    "FC34lhicoVw": "2026-12-29",
+    "VdAesmrkkG0": "2026-12-29",
+    "nrLFiqhqnMk": "2026-12-30",
+    "hW9HPYbYXd8": "2026-12-31",
+    "P51vsP2qcNY": "2027-01-01"
   },
   "groups": {
     "martyrs": [

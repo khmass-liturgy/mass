@@ -1,44 +1,44 @@
 {
-  "updated": "2026-12-31 06:20",
-  "date": "2026-12-31",
-  "topicIndex": 6,
-  "topic": "탄소 배출 줄이기",
-  "query": "탄소중립 가톨릭 생태",
+  "updated": "2027-01-01 06:23",
+  "date": "2027-01-01",
+  "topicIndex": 7,
+  "topic": "일회용품 줄이기",
+  "query": "일회용품 줄이기 가톨릭",
   "video": {
-    "videoId": "M2N_N-PtdHo",
-    "title": "\"생태적 회개는 각자의 생활양식을 바꾸는 실천\"",
-    "channel": "cpbc 뉴스",
-    "duration": 251,
+    "videoId": "Ku3Ux8nCsKc",
+    "title": "DCU도 '1회용품 제로 챌린지'에 동참합니다😊",
+    "channel": "대구가톨릭대학교",
+    "duration": 119,
     "published": "3년 전"
   },
   "more": [
     {
-      "videoId": "PWT0jkIB7Ok",
-      "title": "수원교구, 7월부터 탄소 제로 캠페인",
-      "channel": "cpbc 뉴스",
-      "duration": 243,
+      "videoId": "XJ7_rbBrF98",
+      "title": "텀블러를 사용해 환경을 보호해요~",
+      "channel": "원주가톨릭종합사회복지관",
+      "duration": 75,
+      "published": "4년 전"
+    },
+    {
+      "videoId": "CzQU5GXG8kc",
+      "title": "2020년 환경의 날 담화",
+      "channel": "CBCK 한국천주교주교회의",
+      "duration": 382,
       "published": "6년 전"
     },
     {
-      "videoId": "8jTZ2LEnAXs",
-      "title": "3년 차 '찬미받으소서 7년 여정'…교구, 본당, 신자까지 '한뜻'",
+      "videoId": "rGgbZJvSoZs",
+      "title": "\"당신의 용기력, 얼마인가요?\"…플라스틱 사용 자가 진단 인기",
       "channel": "cpbc 뉴스",
       "duration": 189,
-      "published": "3년 전"
+      "published": "4년 전"
     },
     {
-      "videoId": "E0Z1NY9mdno",
-      "title": "9월 1일 피조물 보호를 위한 기도의 날",
-      "channel": "천주교 서울대교구 사회사목국",
-      "duration": 95,
-      "published": "8년 전"
-    },
-    {
-      "videoId": "fLu4G3mziyA",
-      "title": "어서 오세요 | 2050 탄소중립 시나리오 문제점은?···양기석 신부",
+      "videoId": "Lvm8n8LD38g",
+      "title": "일회용품 안 쓰는 장례식장이 있다?",
       "channel": "cpbc 뉴스",
-      "duration": 488,
-      "published": "5년 전"
+      "duration": 140,
+      "published": "4년 전"
     }
   ],
   "topics": [
@@ -392,35 +392,21 @@
       ]
     },
     "일회용품 줄이기": {
-      "date": "2026-12-10",
+      "date": "2027-01-01",
       "video": {
-        "videoId": "hsM15lqii-U",
-        "title": "2025년3월 - 금주의 녹색순교(3無실천-일회용품 없는, 자원낭비 없는, 음식물쓰레기 없는 가정, 성당, 기관 만들기)",
-        "channel": "천주교 인천교구 영종성당 생태환경분과",
-        "duration": 300,
-        "published": "1년 전"
+        "videoId": "Ku3Ux8nCsKc",
+        "title": "DCU도 '1회용품 제로 챌린지'에 동참합니다😊",
+        "channel": "대구가톨릭대학교",
+        "duration": 119,
+        "published": "3년 전"
       },
       "more": [
         {
-          "videoId": "eBXMQdq1-Jk",
-          "title": "2025년 6월 금주의 녹색순교 - 비닐사용 줄이",
-          "channel": "천주교 인천교구 영종성당 생태환경분과",
-          "duration": 275,
-          "published": "1년 전"
-        },
-        {
-          "videoId": "-t-dgMDAxC0",
-          "title": "플라스틱 다이어트 함께해요! 작은 실천이 세상을 바꿉니다. [가톨릭대 Save-GG]",
-          "channel": "한국소비자원 대학생 서포터즈",
-          "duration": 267,
-          "published": "5년 전"
-        },
-        {
-          "videoId": "qVoHET-O524",
-          "title": "[환경의 날] 성당에서 발생한 쓰레기 처리법은?",
-          "channel": "cpbc 뉴스",
-          "duration": 180,
-          "published": "6년 전"
+          "videoId": "XJ7_rbBrF98",
+          "title": "텀블러를 사용해 환경을 보호해요~",
+          "channel": "원주가톨릭종합사회복지관",
+          "duration": 75,
+          "published": "4년 전"
         },
         {
           "videoId": "CzQU5GXG8kc",
@@ -428,6 +414,20 @@
           "channel": "CBCK 한국천주교주교회의",
           "duration": 382,
           "published": "6년 전"
+        },
+        {
+          "videoId": "rGgbZJvSoZs",
+          "title": "\"당신의 용기력, 얼마인가요?\"…플라스틱 사용 자가 진단 인기",
+          "channel": "cpbc 뉴스",
+          "duration": 189,
+          "published": "4년 전"
+        },
+        {
+          "videoId": "Lvm8n8LD38g",
+          "title": "일회용품 안 쓰는 장례식장이 있다?",
+          "channel": "cpbc 뉴스",
+          "duration": 140,
+          "published": "4년 전"
         }
       ]
     },
@@ -1200,6 +1200,10 @@
     {
       "date": "2026-12-31",
       "videoId": "M2N_N-PtdHo"
+    },
+    {
+      "date": "2027-01-01",
+      "videoId": "Ku3Ux8nCsKc"
     }
   ]
 }

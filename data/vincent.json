@@ -1,9 +1,15 @@
 {
-  "updated": "2026-12-31 10:41",
+  "updated": "2027-01-01 02:08",
   "channelId": "UC-0yMi0sXeG2HYmKCzwM7sQ",
   "channelUrl": "https://www.youtube.com/channel/UC-0yMi0sXeG2HYmKCzwM7sQ",
   "count": 10,
   "videos": [
+    {
+      "videoId": "ejSzUDs6BSU",
+      "date": "2027-01-01",
+      "title": "천주의 성모 마리아 대축일",
+      "url": "https://www.youtube.com/watch?v=ejSzUDs6BSU"
+    },
     {
       "videoId": "P6BU8ICSgtU",
       "date": "2026-12-31",
@@ -57,12 +63,6 @@
       "date": "2026-12-23",
       "title": "수요일",
       "url": "https://www.youtube.com/watch?v=WTBd3mM4G98"
-    },
-    {
-      "videoId": "76RGQ7Qscf4",
-      "date": "2026-12-22",
-      "title": "화요일",
-      "url": "https://www.youtube.com/watch?v=76RGQ7Qscf4"
     }
   ],
   "campaigns": [

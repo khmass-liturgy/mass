@@ -1,15 +1,23 @@
 {
-  "updated": "2026-12-31 19:51",
+  "updated": "2027-01-01 05:55",
   "channelId": "UCYqj-Z1LhisC9nAXMv-ZBWw",
   "channelUrl": "https://www.youtube.com/channel/UCYqj-Z1LhisC9nAXMv-ZBWw",
-  "videoId": "Hin4eKfBLjQ",
-  "date": "2026-12-31",
-  "label": "2026년 12월 31일성탄 팔일 축제 제7일",
-  "title": "생활성서 듣는 #소금항아리 [2026년 12월 31일 성탄 팔일 축제 제7일](송승진 사도요한 신부) #매일미사#복음묵상#Gospel#Korean",
+  "videoId": "ufRa92pUuxU",
+  "date": "2027-01-01",
+  "label": "2027년 1월 1일천주의 성모 마리아 대축일(세계 평화의 날)",
+  "title": "생활성서 듣는 #소금항아리 [2027년 1월 1일 천주의 성모 마리아 대축일(세계 평화의 날)](허규진 메르쿠리오 신부) #매일미사#복음묵상#Gospel#Korean",
   "published": "",
-  "url": "https://www.youtube.com/watch?v=Hin4eKfBLjQ",
+  "url": "https://www.youtube.com/watch?v=ufRa92pUuxU",
   "count": 10,
   "videos": [
+    {
+      "videoId": "ufRa92pUuxU",
+      "date": "2027-01-01",
+      "label": "2027년 1월 1일천주의 성모 마리아 대축일(세계 평화의 날)",
+      "title": "생활성서 듣는 #소금항아리 [2027년 1월 1일 천주의 성모 마리아 대축일(세계 평화의 날)](허규진 메르쿠리오 신부) #매일미사#복음묵상#Gospel#Korean",
+      "published": "",
+      "url": "https://www.youtube.com/watch?v=ufRa92pUuxU"
+    },
     {
       "videoId": "Hin4eKfBLjQ",
       "date": "2026-12-31",
@@ -81,14 +89,6 @@
       "title": "생활성서 듣는 #소금항아리 [2026년 12월 23일](송승진 사도요한 신부) #매일미사#복음묵상#Gospel#Korean",
       "published": "",
       "url": "https://www.youtube.com/watch?v=1L8K8mSv8S8"
-    },
-    {
-      "videoId": "FtsTEYf5Rxk",
-      "date": "2026-12-22",
-      "label": "2026년 12월 22일",
-      "title": "생활성서 듣는 #소금항아리 [2026년 12월 22일](송승진 사도요한 신부) #매일미사#복음묵상#Gospel#Korean",
-      "published": "",
-      "url": "https://www.youtube.com/watch?v=FtsTEYf5Rxk"
     }
   ]
 }

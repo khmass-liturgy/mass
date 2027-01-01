@@ -1,16 +1,18 @@
 # -*- coding: utf-8 -*-
 """
 data/pope_intentions.json 을 채우고 갱신한다.
-- 교황 기도 네트워크 공식 사이트(www.popesprayer.va)에 해마다 올라오는 한국어 PDF
-  「YYYY년 교황님 기도지향」에서, 아직 데이터가 없는 달을 채운다.
+- 첫째 출처: 한국천주교주교회의 「교황님의 기도지향」(cbck.or.kr/pope/prayer/연도, robots.txt 에서 허용한 경로).
+- 둘째 출처: 교황 기도 네트워크(www.popesprayer.va)에 해마다 올라오는 한국어 PDF 「YYYY년 교황님 기도지향」.
+  주교회의에 아직 없을 때만 쓰고 "src": "popesprayer" 로 표시해 두었다가, 주교회의 것이 올라오면 그 번역으로 바꾼다.
   (예전 출처였던 thepopevideo.org 는 2026년 말 이 사이트로 합쳐져 더는 연도별 목록이 없다.)
-- 이미 채워진 항목은 절대 덮어쓰지 않는다 (수동으로 다듬은 값이 있어도 안전).
-- CBCK 공식 사이트(cbck.or.kr)는 로봇 접근을 막아두고 있어 사용하지 않는다.
+- 그 밖에 이미 채워진 항목은 절대 덮어쓰지 않는다 (수동으로 다듬은 값이 있어도 안전).
+- 올해와 내년을 확인하므로, 다음 해 자료가 언제 올라오든 자동으로 들어온다.
 
 `--check` 를 붙이면 받지 않고, 이번 달과 다음 달 지향이 있는지만 확인해 없으면 실패(1)로 끝낸다.
 새해 자료가 빠진 것을 카드가 사라진 뒤에야 알게 되는 일을 막는다.
 """
 
+import html
 import io
 import json
 import re
@@ -30,6 +32,7 @@ HEADERS = {
 
 KST = ZoneInfo("Asia/Seoul")
 OUT = Path(__file__).resolve().parent.parent / "data" / "pope_intentions.json"
+CBCK_URL = "https://cbck.or.kr/pope/prayer/{year}"
 MEDIA_API = "https://www.popesprayer.va/wp-json/wp/v2/media"
 
 
@@ -38,6 +41,29 @@ def load_existing():
         with open(OUT, encoding="utf-8") as f:
             return json.load(f)
     return {}
+
+
+def from_cbck(year):
+    """주교회의 페이지에서 {달: {title, body}} 를 뽑는다. 아직 등록 전이면 빈 dict."""
+    r = requests.get(CBCK_URL.format(year=year), headers=HEADERS, timeout=30)
+    r.raise_for_status()
+    r.encoding = "utf-8"
+    if "교황님의 기도지향" not in r.text or not re.search(rf'class="year">\s*{year}\b', r.text):
+        raise ValueError("페이지 형식이 다릅니다")
+    if "등록된 기도 지향 내역이 없습니다" in r.text:
+        return {}
+    out = {}
+    for block in r.text.split('<div class="bs-callout">')[1:]:
+        m = re.search(r'class="highlight[^"]*">\s*(\d{1,2})\s*월\s*<.*?<h4>(.*?)</h4>.*?class="tagcloud">\s*<a[^>]*>(.*?)</a>',
+                      block, re.S)
+        if not m:
+            raise ValueError("달 형식이 다릅니다: " + re.sub(r"\s+", " ", block)[:80])
+        body, title = (re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", x))).strip() for x in m.group(2, 3))
+        # 제목은 '…을 위하여 기도합시다' 꼴이라 본문과 겹치는 끝말을 뺀다.
+        title = re.sub(r"\s*기도합시다\.?$", "", title)
+        if title and body:
+            out[int(m[1])] = {"title": title, "body": body}
+    return out
 
 
 def find_pdfs(year):
@@ -75,41 +101,47 @@ def parse_text(text, year):
     return out
 
 
-def try_fill_year(data, year):
-    """해당 연도의 비어 있는 달들을 채운다."""
-    year_data = data.get(str(year), {})
-    missing = [m for m in range(1, 13) if str(m) not in year_data]
-    if not missing:
-        print(f"[{year}] 이미 12개월 모두 채워져 있어 건너뜀")
-        return False
-
+def from_network(year):
+    """교황 기도 네트워크의 한국어 PDF 에서 뽑는다. 아직 올라오기 전이면 빈 dict."""
     from pypdf import PdfReader
-    try:
-        urls = find_pdfs(year)
-    except Exception as e:
-        print(f"[{year}] 목록 조회 실패:", repr(e), file=sys.stderr)
-        return False
-    if not urls:
-        print(f"[{year}] 한국어 문서가 아직 올라오지 않음")
-        return False
-
-    for url in urls:
+    error = None
+    for url in find_pdfs(year):
         try:
             r = requests.get(url, headers=HEADERS, timeout=60)
             r.raise_for_status()
             text = "\n".join(p.extract_text() for p in PdfReader(io.BytesIO(r.content)).pages)
-            months = parse_text(text, year)
+            return {m: {**x, "src": "popesprayer"} for m, x in parse_text(text, year).items()}
         except Exception as e:
-            print(f"[{year}] 문서를 읽지 못함 {url}:", repr(e), file=sys.stderr)
+            error = e
+    if error:
+        raise error
+    return {}
+
+
+def try_fill_year(data, year):
+    """해당 연도의 비어 있는 달들을 채운다."""
+    months = dict(data.get(str(year), {}))
+    before = json.dumps(months, ensure_ascii=False, sort_keys=True)
+    for name, fetch in (("주교회의", from_cbck), ("교황 기도 네트워크", from_network)):
+        # 주교회의 번역은 빈 달과 둘째 출처로 채워 둔 달에, 둘째 출처는 빈 달에만 넣는다.
+        want = [m for m in range(1, 13) if str(m) not in months
+                or (fetch is from_cbck and months[str(m)].get("src") == "popesprayer")]
+        if not want:
             continue
-        new = [m for m in missing if m in months]
-        if new:
-            for m in new:
-                year_data[str(m)] = months[m]
-                print(f"  [{year}-{m}] 저장됨: {months[m]['title']}")
-            data[str(year)] = {k: year_data[k] for k in sorted(year_data, key=int)}
-            return True
-    return False
+        try:
+            found = fetch(year)
+        except Exception as e:
+            print(f"[{year}] {name} 조회 실패:", repr(e), file=sys.stderr)
+            continue
+        print(f"[{year}] {name}: {len(found)}개월 게시됨")
+        for m in want:
+            if m in found:
+                months[str(m)] = found[m]
+                print(f"  [{year}-{m}] 저장됨: {found[m]['title']}")
+    if json.dumps(months, ensure_ascii=False, sort_keys=True) == before:
+        return False
+    data[str(year)] = {k: months[k] for k in sorted(months, key=int)}
+    return True
 
 
 def check(data, now):

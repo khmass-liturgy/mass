@@ -1,15 +1,23 @@
 {
-  "updated": "2027-01-01 20:01",
+  "updated": "2027-01-02 06:19",
   "channelId": "UCYqj-Z1LhisC9nAXMv-ZBWw",
   "channelUrl": "https://www.youtube.com/channel/UCYqj-Z1LhisC9nAXMv-ZBWw",
-  "videoId": "ufRa92pUuxU",
-  "date": "2027-01-01",
-  "label": "2027년 1월 1일천주의 성모 마리아 대축일(세계 평화의 날)",
-  "title": "생활성서 듣는 #소금항아리 [2027년 1월 1일 천주의 성모 마리아 대축일(세계 평화의 날)](허규진 메르쿠리오 신부) #매일미사#복음묵상#Gospel#Korean",
+  "videoId": "ccgC_wmGTZc",
+  "date": "2027-01-02",
+  "label": "2027년 1월 2일성 대 바실리오와 나지안조의 성 그레고리오 주교 학자 기념일",
+  "title": "생활성서 듣는 #소금항아리 [2027년 1월 2일 성 대 바실리오와 나지안조의 성 그레고리오 주교 학자 기념일](허규진 메르쿠리오 신부) #매일미사#복음Gospel#Korean",
   "published": "",
-  "url": "https://www.youtube.com/watch?v=ufRa92pUuxU",
+  "url": "https://www.youtube.com/watch?v=ccgC_wmGTZc",
   "count": 10,
   "videos": [
+    {
+      "videoId": "ccgC_wmGTZc",
+      "date": "2027-01-02",
+      "label": "2027년 1월 2일성 대 바실리오와 나지안조의 성 그레고리오 주교 학자 기념일",
+      "title": "생활성서 듣는 #소금항아리 [2027년 1월 2일 성 대 바실리오와 나지안조의 성 그레고리오 주교 학자 기념일](허규진 메르쿠리오 신부) #매일미사#복음Gospel#Korean",
+      "published": "",
+      "url": "https://www.youtube.com/watch?v=ccgC_wmGTZc"
+    },
     {
       "videoId": "ufRa92pUuxU",
       "date": "2027-01-01",
@@ -81,14 +89,6 @@
       "title": "생활성서 듣는 #소금항아리 [2026년 12월 24일](송승진 사도요한 신부) #매일미사#복음묵상#Gospel#Korean#Daily",
       "published": "",
       "url": "https://www.youtube.com/watch?v=k7rtKBOLWdE"
-    },
-    {
-      "videoId": "1L8K8mSv8S8",
-      "date": "2026-12-23",
-      "label": "2026년 12월 23일",
-      "title": "생활성서 듣는 #소금항아리 [2026년 12월 23일](송승진 사도요한 신부) #매일미사#복음묵상#Gospel#Korean",
-      "published": "",
-      "url": "https://www.youtube.com/watch?v=1L8K8mSv8S8"
     }
   ]
 }

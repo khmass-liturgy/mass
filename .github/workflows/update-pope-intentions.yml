@@ -28,7 +28,7 @@ jobs:
           python-version: '3.12'
 
       - name: Install dependencies
-        run: pip install requests beautifulsoup4
+        run: pip install requests pypdf
 
       - name: Fill in missing Pope's prayer intention months
         run: python scripts/update_pope_intentions.py
@@ -37,3 +37,7 @@ jobs:
         run: |
           bash scripts/commit_and_push.sh "chore: update Pope's prayer intentions ($(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M KST'))" \
             data/pope_intentions.json
+
+      # 이번 달이나 다음 달 지향이 없으면 실패로 표시해 알림이 가게 한다(새해 자료가 빠진 것을 2주 전에 안다).
+      - name: Check this month and next month are present
+        run: python scripts/update_pope_intentions.py --check

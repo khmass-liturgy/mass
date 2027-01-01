@@ -1731,6 +1731,7 @@ window.WeatherFx = (function(){
         document.getElementById('popeEyebrow').textContent = '이달의 교황님 기도지향 · ' + y + '년 ' + m + '월';
         document.getElementById('popeTitle').textContent = entry.title;
         document.getElementById('popeIntention').textContent = entry.body;
+        document.getElementById('popeCard').href = 'https://cbck.or.kr/Pope/Prayer/' + y;   // 주교회의의 그 해 기도지향 목록
         document.getElementById('popeCard').style.display = 'flex';
       })
       .catch(function(){ /* 데이터를 못 불러오면 카드를 숨긴 채로 둔다 */ });

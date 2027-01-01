@@ -1,9 +1,15 @@
 {
-  "updated": "2027-01-01 11:48",
+  "updated": "2027-01-02 02:20",
   "channelId": "UC-0yMi0sXeG2HYmKCzwM7sQ",
   "channelUrl": "https://www.youtube.com/channel/UC-0yMi0sXeG2HYmKCzwM7sQ",
   "count": 10,
   "videos": [
+    {
+      "videoId": "JxCBINYYeD4",
+      "date": "2027-01-02",
+      "title": "복되신 동정 마리아 신심 미사",
+      "url": "https://www.youtube.com/watch?v=JxCBINYYeD4"
+    },
     {
       "videoId": "ejSzUDs6BSU",
       "date": "2027-01-01",
@@ -57,18 +63,12 @@
       "date": "2026-12-24",
       "title": "목요일 주님 성탄 대축일 전야 미사",
       "url": "https://www.youtube.com/watch?v=Z3_uoTH7LP4"
-    },
-    {
-      "videoId": "WTBd3mM4G98",
-      "date": "2026-12-23",
-      "title": "수요일",
-      "url": "https://www.youtube.com/watch?v=WTBd3mM4G98"
     }
   ],
   "campaigns": [
     {
       "videoId": "BN2r-eQSrlc",
-      "title": "『성경 드라마』 제1화 — 창세기 3,9-15 “너 어디 있느냐?”",
+      "title": "『성경 드라마』창세기 3,9-15 “너 어디 있느냐?”",
       "url": "https://www.youtube.com/shorts/BN2r-eQSrlc",
       "added": "2027-01-01",
       "thumb": "oar2"

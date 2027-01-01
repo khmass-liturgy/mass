@@ -1811,10 +1811,14 @@ window.WeatherFx = (function(){
           th.className = 'campaign-thumb';
           var img = document.createElement('img');
           img.loading = 'lazy'; img.alt = '';
-          // 세로 그림(frame0)을 쓰고, 없으면 일반 그림, 그것도 없으면 ▶ 만 보인다
-          var base = 'https://i.ytimg.com/vi/' + c.videoId;
-          img.onerror = function(){ img.onerror = function(){ img.remove(); }; img.src = base + '/hqdefault.jpg'; };
-          img.src = base + '/frame0.jpg';
+          // 수집기가 고른 세로 그림(보통 첫 장면 frame0, 첫 장면이 까마면 대표 그림 oar2)을 쓰고,
+          // 없으면 다음 그림으로 넘어가며, 다 없으면 ▶ 만 보인다. (없는 그림에는 유튜브가 120px 회색 그림을 준다)
+          var base = 'https://i.ytimg.com/vi/' + c.videoId + '/';
+          var names = [/^\w+$/.test(c.thumb || '') ? c.thumb : 'frame0', 'oar2', 'hqdefault'];
+          var next = function(){ var n = names.shift(); if (n) img.src = base + n + '.jpg'; else img.remove(); };
+          img.onerror = next;
+          img.onload = function(){ if (img.naturalWidth <= 120) next(); };
+          next();
           th.appendChild(img);
           var tx = document.createElement('span');
           tx.className = 'campaign-text';

@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 10:53",
+  "updated": "2027-01-01 11:48",
   "channelId": "UC-0yMi0sXeG2HYmKCzwM7sQ",
   "channelUrl": "https://www.youtube.com/channel/UC-0yMi0sXeG2HYmKCzwM7sQ",
   "count": 10,
@@ -70,37 +70,43 @@
       "videoId": "BN2r-eQSrlc",
       "title": "『성경 드라마』 제1화 — 창세기 3,9-15 “너 어디 있느냐?”",
       "url": "https://www.youtube.com/shorts/BN2r-eQSrlc",
-      "added": "2027-01-01"
+      "added": "2027-01-01",
+      "thumb": "oar2"
     },
     {
       "videoId": "mhhcbCMQkuU",
       "title": "가톨릭 신앙 캠페인 5탄 | 우리 구역 함께해요",
       "url": "https://www.youtube.com/shorts/mhhcbCMQkuU",
-      "added": "2026-12-31"
+      "added": "2026-12-31",
+      "thumb": "frame0"
     },
     {
       "videoId": "BuzchMLGUTI",
       "title": "가톨릭 신앙 캠페인 4탄 | 우리 10분 일찍 만나요",
       "url": "https://www.youtube.com/shorts/BuzchMLGUTI",
-      "added": "2026-12-29"
+      "added": "2026-12-29",
+      "thumb": "frame0"
     },
     {
       "videoId": "qhTGRzZI5mk",
       "title": "가톨릭 신앙 캠페인 3탄 | 우리 서로 인사해요",
       "url": "https://www.youtube.com/shorts/qhTGRzZI5mk",
-      "added": "2026-12-29"
+      "added": "2026-12-29",
+      "thumb": "frame0"
     },
     {
       "videoId": "aiBNRmNpZ6A",
       "title": "가톨릭 신앙 7330 캠페인 | 두 번째 이야기 — 일주일에 3번, 30분 성경·묵상·기도",
       "url": "https://www.youtube.com/shorts/aiBNRmNpZ6A",
-      "added": "2026-12-29"
+      "added": "2026-12-29",
+      "thumb": "frame0"
     },
     {
       "videoId": "bp66pRIAb9o",
       "title": "가톨릭 신앙 7330 캠페인 | 일주일에 3번, 미사와 영성체",
       "url": "https://www.youtube.com/shorts/bp66pRIAb9o",
-      "added": "2026-12-29"
+      "added": "2026-12-29",
+      "thumb": "frame0"
     }
   ]
 }

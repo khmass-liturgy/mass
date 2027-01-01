@@ -29,6 +29,7 @@ data/vincent.json 으로 저장한다.
 GitHub Actions에서 주기적으로 실행됨.
 """
 
+import io
 import json
 import re
 import sys
@@ -45,6 +46,7 @@ FEED_URL = f"https://www.youtube.com/feeds/videos.xml?channel_id={CHANNEL_ID}"
 SHORTS_URL = f"https://www.youtube.com/channel/{CHANNEL_ID}/shorts"
 MAX_ITEMS = 10
 MAX_CAMPAIGNS = 10
+DARK_THUMB = 20        # 썸네일 평균 밝기(0~255)가 이보다 낮으면 까만 화면으로 본다
 
 KST = ZoneInfo("Asia/Seoul")
 OUT = Path(__file__).resolve().parent.parent / "data" / "vincent.json"
@@ -194,6 +196,25 @@ def is_gone(video_id):
         return False
 
 
+def pick_thumb(video_id):
+    """쇼츠의 세로 썸네일 이름을 고른다. 첫 장면(frame0)이 가볍고 깔끔해 먼저 쓰되,
+    까만 화면에서 시작하는 영상이면 유튜브가 고른 대표 그림(oar2)을 쓴다. 확인하지 못하면 None."""
+    from PIL import Image, ImageStat
+    for name in ("frame0", "oar2", "hqdefault"):
+        try:
+            r = requests.get(f"https://i.ytimg.com/vi/{video_id}/{name}.jpg", headers=HEADERS, timeout=15)
+            if r.status_code != 200:
+                continue
+            light = ImageStat.Stat(Image.open(io.BytesIO(r.content)).convert("L")).mean[0]
+        except (requests.RequestException, OSError) as e:
+            print(f"썸네일 확인 실패 {video_id}/{name}: {e}", file=sys.stderr)
+            return None
+        if light >= DARK_THUMB:
+            return name
+        print(f"어두운 썸네일 {video_id}/{name} (밝기 {light:.0f})", file=sys.stderr)
+    return None
+
+
 def collect_campaigns(old, today):
     """신앙 캠페인 쇼츠를 새것부터 돌려준다. 쇼츠 탭을 못 읽으면 이전 목록을 그대로 쓴다."""
     try:
@@ -216,10 +237,17 @@ def collect_campaigns(old, today):
             "title": name,
             "url": f"https://www.youtube.com/shorts/{vid}",
             "added": old_by_id.get(vid, {}).get("added", today),
+            **({"thumb": old_by_id[vid]["thumb"]} if old_by_id.get(vid, {}).get("thumb") else {}),
         })
     out += [c for c in old if c["videoId"] not in seen and not is_gone(c["videoId"])]
     print(f"쇼츠 {len(found)}개 중 캠페인 {len(seen)}개, 보관 {len(out)}개", file=sys.stderr)
-    return out[:MAX_CAMPAIGNS]
+    out = out[:MAX_CAMPAIGNS]
+    for c in out:
+        if not c.get("thumb"):
+            thumb = pick_thumb(c["videoId"])
+            if thumb:
+                c["thumb"] = thumb
+    return out
 
 
 def main():

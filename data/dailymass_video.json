@@ -1,10 +1,17 @@
 {
-  "updated": "2027-01-01 02:12",
+  "updated": "2027-01-01 10:54",
   "channel": "cpbc TV · 가톨릭평화방송",
   "playlistId": "PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "count": 14,
   "videos": [
+    {
+      "videoId": "Q10Xkc73mCQ",
+      "date": "2027-01-01",
+      "liturgy": "천주의 성모 마리아 대축일",
+      "priest": "구요비 욥 주교",
+      "url": "https://www.youtube.com/watch?v=Q10Xkc73mCQ&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
+    },
     {
       "videoId": "mlEshaWkE7c",
       "date": "2026-12-31",
@@ -95,13 +102,6 @@
       "liturgy": "",
       "priest": "장성진 그레고리오 신부",
       "url": "https://www.youtube.com/watch?v=LMos7HAesd8&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
-    },
-    {
-      "videoId": "-zLrVuXPdVw",
-      "date": "2026-12-18",
-      "liturgy": "",
-      "priest": "이정우 도미니코 신부",
-      "url": "https://www.youtube.com/watch?v=-zLrVuXPdVw&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
     }
   ]
 }

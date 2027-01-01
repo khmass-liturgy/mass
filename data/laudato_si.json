@@ -1,44 +1,44 @@
 {
-  "updated": "2027-01-01 06:23",
-  "date": "2027-01-01",
-  "topicIndex": 7,
-  "topic": "일회용품 줄이기",
-  "query": "일회용품 줄이기 가톨릭",
+  "updated": "2027-01-02 06:41",
+  "date": "2027-01-02",
+  "topicIndex": 8,
+  "topic": "자연 보호와 창조 질서 보전",
+  "query": "창조질서 보전 가톨릭",
   "video": {
-    "videoId": "Ku3Ux8nCsKc",
-    "title": "DCU도 '1회용품 제로 챌린지'에 동참합니다😊",
-    "channel": "대구가톨릭대학교",
-    "duration": 119,
-    "published": "3년 전"
+    "videoId": "bMaXCI6FmFw",
+    "title": "정의․평화․창조보전 양성학교 개설 신입생 모집 26일까지",
+    "channel": "cpbc 뉴스",
+    "duration": 66,
+    "published": "7년 전"
   },
   "more": [
     {
-      "videoId": "XJ7_rbBrF98",
-      "title": "텀블러를 사용해 환경을 보호해요~",
-      "channel": "원주가톨릭종합사회복지관",
-      "duration": 75,
-      "published": "4년 전"
-    },
-    {
-      "videoId": "CzQU5GXG8kc",
-      "title": "2020년 환경의 날 담화",
-      "channel": "CBCK 한국천주교주교회의",
-      "duration": 382,
-      "published": "6년 전"
-    },
-    {
-      "videoId": "rGgbZJvSoZs",
-      "title": "\"당신의 용기력, 얼마인가요?\"…플라스틱 사용 자가 진단 인기",
+      "videoId": "xIkk0VH-E10",
+      "title": "제18회 가톨릭 환경상 공모",
       "channel": "cpbc 뉴스",
-      "duration": 189,
-      "published": "4년 전"
+      "duration": 74,
+      "published": "3년 전"
     },
     {
-      "videoId": "Lvm8n8LD38g",
-      "title": "일회용품 안 쓰는 장례식장이 있다?",
+      "videoId": "k_s24s6soC8",
+      "title": "가톨릭 환경상 후보자 공모 접수",
       "channel": "cpbc 뉴스",
-      "duration": 140,
-      "published": "4년 전"
+      "duration": 88,
+      "published": "7년 전"
+    },
+    {
+      "videoId": "_ImQp8aQhBc",
+      "title": "2023 창조시기를 준비하며: 정의와 평화를 흐르게 하여라 (Prepare for Season of Creation 2023: Let Justice and Peace Flow)",
+      "channel": "가톨릭기후행동 LSM KOREA",
+      "duration": 109,
+      "published": "3년 전"
+    },
+    {
+      "videoId": "4M0-_BVtgpQ",
+      "title": "주식말고 영성투자 수익률도 100배 내보자!!!",
+      "channel": "[KMCC-TV] 애틀랜타 한국순교자 천주교회",
+      "duration": 922,
+      "published": "3년 전"
     }
   ],
   "topics": [
@@ -432,29 +432,15 @@
       ]
     },
     "자연 보호와 창조 질서 보전": {
-      "date": "2026-12-11",
+      "date": "2027-01-02",
       "video": {
-        "videoId": "CFqW7iyr13E",
-        "title": "김유정유스티노 : 2024년 9월 1일 연중 제22주일 ＜창조 질서 보전을 위한 세계 기도의 날＞",
-        "channel": "김유정 유스티노 신부님의  \"오늘의 강론\"",
-        "duration": 651,
-        "published": "2년 전"
+        "videoId": "bMaXCI6FmFw",
+        "title": "정의․평화․창조보전 양성학교 개설 신입생 모집 26일까지",
+        "channel": "cpbc 뉴스",
+        "duration": 66,
+        "published": "7년 전"
       },
       "more": [
-        {
-          "videoId": "bMaXCI6FmFw",
-          "title": "정의․평화․창조보전 양성학교 개설 신입생 모집 26일까지",
-          "channel": "cpbc 뉴스",
-          "duration": 66,
-          "published": "7년 전"
-        },
-        {
-          "videoId": "_ImQp8aQhBc",
-          "title": "2023 창조시기를 준비하며: 정의와 평화를 흐르게 하여라 (Prepare for Season of Creation 2023: Let Justice and Peace Flow)",
-          "channel": "가톨릭기후행동 LSM KOREA",
-          "duration": 109,
-          "published": "3년 전"
-        },
         {
           "videoId": "xIkk0VH-E10",
           "title": "제18회 가톨릭 환경상 공모",
@@ -468,6 +454,20 @@
           "channel": "cpbc 뉴스",
           "duration": 88,
           "published": "7년 전"
+        },
+        {
+          "videoId": "_ImQp8aQhBc",
+          "title": "2023 창조시기를 준비하며: 정의와 평화를 흐르게 하여라 (Prepare for Season of Creation 2023: Let Justice and Peace Flow)",
+          "channel": "가톨릭기후행동 LSM KOREA",
+          "duration": 109,
+          "published": "3년 전"
+        },
+        {
+          "videoId": "4M0-_BVtgpQ",
+          "title": "주식말고 영성투자 수익률도 100배 내보자!!!",
+          "channel": "[KMCC-TV] 애틀랜타 한국순교자 천주교회",
+          "duration": 922,
+          "published": "3년 전"
         }
       ]
     },
@@ -1204,6 +1204,10 @@
     {
       "date": "2027-01-01",
       "videoId": "Ku3Ux8nCsKc"
+    },
+    {
+      "date": "2027-01-02",
+      "videoId": "bMaXCI6FmFw"
     }
   ]
 }

@@ -567,6 +567,24 @@
     .music-duo .duo-go{order:2;margin-left:auto;}
     .music-duo .duo-row .lc-desc{order:3;flex:0 0 100%;}
   }
+  /* 성경 왕초보 탈출하기 — 한 줄을 다 쓰는 넓은 카드: 왼쪽 그림, 오른쪽에 오늘의 강좌 */
+  .link-grid .beginner-card{grid-column:1/-1;}
+  .beginner-today{display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit;position:relative;z-index:1;}
+  .beginner-thumb{position:relative;flex:0 0 200px;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#FF97CB;}
+  .beginner-thumb img{width:100%;height:100%;object-fit:cover;display:block;}
+  .beginner-thumb::after{content:'▶';position:absolute;left:6px;bottom:6px;width:26px;height:26px;border-radius:50%;
+    background:rgba(0,0,0,.55);color:#fff;font-size:.66rem;line-height:26px;text-align:center;padding-left:2px;box-sizing:border-box;}
+  .beginner-text{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:4px;}
+  .beginner-no{font-size:.7rem;font-weight:700;line-height:1.7;color:#fff;background:#B23A72;border-radius:9px;padding:0 9px;}
+  .beginner-q{font-size:1rem;font-weight:700;line-height:1.45;color:var(--text);}
+  .beginner-today:hover .beginner-q{text-decoration:underline;text-underline-offset:3px;}
+  @media (max-width:600px){
+    .beginner-today{gap:11px;}
+    .beginner-thumb{flex-basis:118px;}
+    .beginner-q{font-size:.92rem;}
+    .link-grid .beginner-card .duo-row{flex-wrap:nowrap;gap:7px;}   /* 넓은 카드라 꼬리표와 설명을 한 줄에 */
+    .link-grid .beginner-card .duo-row .lc-desc{order:1;flex:1;}
+  }
   .music-duo .duo-go{flex:0 0 auto;font-size:.8rem;color:#C8C0AE;transition:transform .2s, color .2s;}
   .music-duo .duo-row:hover .duo-go{color:var(--navy);transform:translateX(3px);}
 
@@ -3112,6 +3130,7 @@ window.WeatherFx = (function(){
         '<span>✦ <strong>생활성가·묵상성가</strong> 사랑받는 생활성가와 시기에 맞는 묵상 성가를 날마다 한 곡씩 골라 줍니다</span>',
         '<span>✦ <strong>가톨릭 성가집</strong> 528곡을 번호·제목으로 찾아 듣고 🧾 악보보기로 악보를 봅니다</span>',
         '<span>✦ <strong>미니다큐 가톨릭발전소</strong> 시기에 맞는 가톨릭 미니 다큐멘터리 영상을 한 편씩 골라 줍니다</span>',
+        '<span>✦ <strong>성경 왕초보 탈출하기 (새 카드)</strong> 로사 수녀님의 쉬운 성경 강좌를 성경공부 칸에서 하루 한 강좌씩 보여 줍니다</span>',
         '<span>✦ <strong>성경공부</strong> 구약·신약 성경과 성경과외 해주는 신부 자료를 모아 두었습니다</span>',
         '<span>✦ <strong>오늘의 성경 라틴어·히브리어</strong> 성경 속 라틴어 구절과 히브리어 낱말을 날마다 하나씩 쉽게 풀어 줍니다</span>',
         '<span>✦ <strong>축일 달력</strong> 축일 목록을 날짜별로 보며, 계절에 따라 색이 바뀝니다</span>',
@@ -3441,6 +3460,49 @@ window.WeatherFx = (function(){
       <span class="group-sub">구약·신약을 영상으로 공부해요</span>
     </div>
     <div class="link-grid">
+
+      <!-- 성경 왕초보 탈출하기 — 바오로딸성경학교 로사 수녀의 성경 Q&A 16강을 1강부터 하루 한 강좌씩 (data/bible_beginner.json) -->
+      <div class="link-card music-duo beginner-card" id="beginnerDuo">
+        <a class="beginner-today" id="beginnerToday" href="https://www.youtube.com/playlist?list=PLY2b4iF_IWFba2X0VwaAmAp-h1ri6uyZk" target="_blank" rel="noopener">
+          <span class="beginner-thumb"><img id="beginnerImg" src="https://i.ytimg.com/vi/C02jKs4NRp4/mqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"></span>
+          <span class="beginner-text">
+            <span class="lc-name">🐣 성경 왕초보 탈출하기</span>
+            <span class="beginner-no" id="beginnerNo">하루 한 강좌</span>
+            <span class="beginner-q" id="beginnerQ">성경이 처음이어도 괜찮아요</span>
+            <span class="lc-desc" id="beginnerBy">로사 수녀님 · 바오로딸성경학교</span>
+          </span>
+        </a>
+        <a class="duo-row" href="https://www.youtube.com/playlist?list=PLY2b4iF_IWFba2X0VwaAmAp-h1ri6uyZk" target="_blank" rel="noopener">
+          <span class="duo-tag">전체</span>
+          <span class="lc-desc">1~16강 모두 보기 (바오로딸성경학교)</span>
+          <span class="duo-go" aria-hidden="true">→</span>
+        </a>
+      </div>
+      <script>
+      // 성경 왕초보 탈출하기 — start(KST) 날이 1강이고 하루에 한 강좌씩 차례로, 16강 다음 날에는 다시 1강.
+      // 재생목록은 새 강좌가 위라 목록 안에서 열면 거꾸로 이어지므로, 오늘 강좌는 그 영상만 연다.
+      (function(){
+        var a = document.getElementById('beginnerToday');
+        if (!a) return;
+        fetch('data/bible_beginner.json', {cache:'no-store'})
+          .then(function(r){ return r.json(); })
+          .then(function(d){
+            var items = (d && d.items) || [], n = items.length;
+            if (!n) return;
+            var num = function(ymd){ var p = ymd.split('-'); return Math.round(Date.UTC(+p[0], +p[1] - 1, +p[2]) / 86400000); };
+            var day = num(new Date().toLocaleDateString('sv-SE', { timeZone: 'Asia/Seoul' })) - num(d.start);
+            var it = items[((day % n) + n) % n];
+            a.href = 'https://www.youtube.com/watch?v=' + it.videoId;
+            document.getElementById('beginnerNo').textContent = '오늘의 강좌 · ' + it.no + '강 / ' + n + '강';
+            document.getElementById('beginnerQ').textContent = it.title;
+            document.getElementById('beginnerBy').textContent = '로사 수녀님 · ' +
+              Math.floor(it.duration / 60) + '분' + (it.duration % 60 ? ' ' + it.duration % 60 + '초' : '');
+            var img = document.getElementById('beginnerImg');
+            if (img) img.src = 'https://i.ytimg.com/vi/' + it.videoId + '/mqdefault.jpg';
+          })
+          .catch(function(){ /* 못 불러오면 재생목록 링크를 그대로 둔다 */ });
+      })();
+      </script>
 
       <!-- 오늘의 라틴어 — 성경 속 라틴어 구절과 단어를 날마다 하나씩 (latin.html, data/latin.json) -->
       <div class="link-card music-duo" id="latinDuo">

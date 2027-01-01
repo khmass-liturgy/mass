@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01 19:53",
-  "cutoff": "2026-12-31",
+  "updated": "2027-01-02 04:42",
+  "cutoff": "2027-01-01",
   "days": 2,
   "names": [
     "김건태",
@@ -17,8 +17,28 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 6,
+  "count": 3,
   "posts": [
+    {
+      "id": "daum_bbadaking_8043",
+      "title": "2027년 1월 2일 성 대 바실리오와 성 그레고리오 주교 학자 기념일",
+      "author": "빠다킹신부",
+      "date": "2027-01-01",
+      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8043",
+      "mass_date": "2027-01-02",
+      "priest": "조명연",
+      "excerpt": "자기 스스로 능력도 또 재주도 없다면서 한숨짓는 분이 계십니다."
+    },
+    {
+      "id": "daum_bbadaking_2321",
+      "title": "2027년 1월 2일 성 대 바실리오와 성 그레고리오 주교 학자 기념일",
+      "author": "박 베로니카",
+      "date": "2027-01-01",
+      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2321",
+      "mass_date": "2027-01-02",
+      "priest": "양승국",
+      "excerpt": "당신은 누구요?"
+    },
     {
       "id": "daum_bbadaking_2320",
       "title": "2027년 1월 1일 천주의 성모 마리아 대축일",
@@ -28,56 +48,6 @@
       "mass_date": "2027-01-01",
       "priest": "양승국",
       "excerpt": "인간의 비참과 하느님의 자비가 교차하는 날!"
-    },
-    {
-      "id": "daum_catholicsb_7513",
-      "title": "전삼용 요셉 신부 / 성 대 바실리오와 나지안조의 성 그레고리오 주교 학자 기념일 - 나는 그리스도가 아니다",
-      "author": "효재마리아(수풀)",
-      "date": "2026-12-31",
-      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7513",
-      "mass_date": "2026-12-31",
-      "priest": "전삼용",
-      "excerpt": "전삼용 요셉 신부님 성 대 바실리오와 나지안조의 성 그레고리오 주교 학자 기…"
-    },
-    {
-      "id": "daum_catholicsb_7512",
-      "title": "전삼용 요셉 신부 / 1월1일 천주의 성모 마리아 대축일 - 성모 마리아의 일생은 “찬미 예수님!”이었다",
-      "author": "효재마리아(수풀)",
-      "date": "2026-12-31",
-      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7512",
-      "mass_date": "2026-01-01",
-      "priest": "전삼용",
-      "excerpt": "전삼용 요셉 신부님 천주의 성모 마리아 대축일 민수기 6,22-27 갈라티아…"
-    },
-    {
-      "id": "daum_bbadaking_8042",
-      "title": "2027년 1월 1일 천주의 성모 마리아 대축일",
-      "author": "빠다킹신부",
-      "date": "2026-12-31",
-      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8042",
-      "mass_date": "2026-01-01",
-      "priest": "조명연",
-      "excerpt": "요즘에는 초등학생도 연애 중이라는 말을 합니다."
-    },
-    {
-      "id": "daum_bbadaking_8041",
-      "title": "2026년 12월 31일 성탄 팔일 축제 제7일",
-      "author": "빠다킹신부",
-      "date": "2026-12-30",
-      "url": "https://m.cafe.daum.net/bbadaking/4Zol/8041",
-      "mass_date": "2026-12-31",
-      "priest": "조명연",
-      "excerpt": "2003년, 갑곶순교성지에 처음 갔을 때, 아무런 개발이 이루어지지 않은 상…"
-    },
-    {
-      "id": "daum_bbadaking_2319",
-      "title": "2026년 12월 31일 성탄 팔일 축제 제7일",
-      "author": "박 베로니카",
-      "date": "2026-12-30",
-      "url": "https://m.cafe.daum.net/bbadaking/LgBn/2319",
-      "mass_date": "2026-12-31",
-      "priest": "양승국",
-      "excerpt": "우리가 함께라면 풍요롭고 충만해집니다!"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02 10:54",
+  "updated": "2027-01-02 19:07",
   "cutoff": "2027-01-01",
   "days": 2,
   "names": [
@@ -17,8 +17,18 @@
     "https://m.cafe.daum.net/bbadaking/LgBn",
     "https://m.cafe.daum.net/catholicsb/Iir1"
   ],
-  "count": 3,
+  "count": 5,
   "posts": [
+    {
+      "id": "daum_catholicsb_7514",
+      "title": "전삼용 요셉 신부 / 주님 공현 대축일 - 거짓말만 안 하면 절대 외로울 일 없다",
+      "author": "효재마리아(수풀)",
+      "date": "2027-01-02",
+      "url": "https://m.cafe.daum.net/catholicsb/Iir1/7514",
+      "mass_date": "2027-01-02",
+      "priest": "전삼용",
+      "excerpt": "마태오 2,1-12 거짓말만 안 하면 절대 외로울 일 없다 오늘은 주님 공현…"
+    },
     {
       "id": "daum_bbadaking_8043",
       "title": "2027년 1월 2일 성 대 바실리오와 성 그레고리오 주교 학자 기념일",
@@ -28,6 +38,16 @@
       "mass_date": "2027-01-02",
       "priest": "조명연",
       "excerpt": "자기 스스로 능력도 또 재주도 없다면서 한숨짓는 분이 계십니다."
+    },
+    {
+      "id": "daum_bbadaking_244",
+      "title": "우리는 얼마나 자주 우리의 신원 의식을 일깨우고 있는지, 그리고 내 자신의…",
+      "author": "환희 평화",
+      "date": "2027-01-02",
+      "url": "https://m.cafe.daum.net/bbadaking/LxKw/244",
+      "mass_date": "2027-01-02",
+      "priest": "김경진",
+      "excerpt": ""
     },
     {
       "id": "daum_bbadaking_2321",

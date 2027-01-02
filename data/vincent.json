@@ -1,9 +1,15 @@
 {
-  "updated": "2027-01-02 10:58",
+  "updated": "2027-01-03 01:14",
   "channelId": "UC-0yMi0sXeG2HYmKCzwM7sQ",
   "channelUrl": "https://www.youtube.com/channel/UC-0yMi0sXeG2HYmKCzwM7sQ",
   "count": 10,
   "videos": [
+    {
+      "videoId": "j7N0Oe4VacA",
+      "date": "2027-01-03",
+      "title": "주님 공현 대축일",
+      "url": "https://www.youtube.com/watch?v=j7N0Oe4VacA"
+    },
     {
       "videoId": "JxCBINYYeD4",
       "date": "2027-01-02",
@@ -57,15 +63,16 @@
       "date": "2026-12-25",
       "title": "주님 성탄 대축일 낮 미사",
       "url": "https://www.youtube.com/watch?v=NPDBiKdT8rc"
-    },
-    {
-      "videoId": "Z3_uoTH7LP4",
-      "date": "2026-12-24",
-      "title": "목요일 주님 성탄 대축일 전야 미사",
-      "url": "https://www.youtube.com/watch?v=Z3_uoTH7LP4"
     }
   ],
   "campaigns": [
+    {
+      "videoId": "3smdSC0b0qw",
+      "title": "『성경 드라마』마태오 2,1-12 “우리는 동방에서 임금님께 경배하러 왔습니다.”",
+      "url": "https://www.youtube.com/shorts/3smdSC0b0qw",
+      "added": "2027-01-03",
+      "thumb": "frame0"
+    },
     {
       "videoId": "BN2r-eQSrlc",
       "title": "『성경 드라마』창세기 3,9-15 “너 어디 있느냐?”",

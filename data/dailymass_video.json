@@ -1,10 +1,17 @@
 {
-  "updated": "2027-01-02 02:24",
+  "updated": "2027-01-02 10:58",
   "channel": "cpbc TV · 가톨릭평화방송",
   "playlistId": "PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C",
   "count": 14,
   "videos": [
+    {
+      "videoId": "y2uV3BwSrvM",
+      "date": "2027-01-02",
+      "liturgy": "성 대 바실리오와 나지안조의 성 그레고리오 주교 학자 기념일",
+      "priest": "이준혁 바오로 신부",
+      "url": "https://www.youtube.com/watch?v=y2uV3BwSrvM&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
+    },
     {
       "videoId": "Q10Xkc73mCQ",
       "date": "2027-01-01",
@@ -95,13 +102,6 @@
       "liturgy": "대림 제4주일",
       "priest": "반유성 안드레아 신부",
       "url": "https://www.youtube.com/watch?v=I0O_skviNH8&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
-    },
-    {
-      "videoId": "LMos7HAesd8",
-      "date": "2026-12-19",
-      "liturgy": "",
-      "priest": "장성진 그레고리오 신부",
-      "url": "https://www.youtube.com/watch?v=LMos7HAesd8&list=PLpB9z9SOeZQfGRsNAtfExml1MP8zwjc0C"
     }
   ]
 }
